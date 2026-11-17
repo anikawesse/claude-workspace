@@ -220,3 +220,35 @@ Anika ändert die Headline direkt im laufenden Ads-Webinar (6af1c1e107cb49888539
 - Nachher: „In 90 Minuten erfährst du, wie dein Pferd dir so sehr vertraut, dass es sich ruhig und fein von dir führen lässt. Und dir später sogar frei überallhin folgt."
 - Vergleichswert vorher: Opt-in 11 bis 15 % (Export 16.11.: Broad Gesucht 11 %, Interessen Gesucht 15 %, Interessen Vertrauen 14 %). Ziel mindestens 20 bis 25 %.
 - Ab jetzt in jeder Auswertung die Opt-in-Quote vor und nach der Umstellung ausweisen (pro Tag und pro Anzeige). Frühestens nach 3 bis 4 Tagen bewerten.
+
+---
+
+# Auswertung 17.11.2026, 10 Uhr (Tag 8, Export registrants.csv 9:59)
+
+| Kennzahl | Wert |
+|---|---|
+| Ausgegeben | 373,49 € |
+| Anmeldungen aus Ads (Export, eindeutig, ohne Test) | 68 → **5,49 € pro Anmeldung** |
+| Verkäufe Traumteam | 0 (ThriveCart seit 15.11. nur 2× VIP-Paket Gelände) |
+
+Pro Anzeige gesamt: Broad Gesucht 178,89 € / 32 → 5,59 € (Opt-in 11 %) · Interessen Gesucht 95,59 € / 18 → 5,31 € (15 %) · Interessen Vertrauen 92,34 € / 19 → 4,86 € (17 %) · Broad Vertrauen 6,67 € / 1.
+
+**Seit 16.11.:** Interessen Vertrauen 7 Anmeldungen bei 25 Seitenaufrufen (28 %), Broad Gesucht nur 3 bei 43 (7 %), Interessen Gesucht 1 bei 10.
+
+## Opt-in vor/nach neuer Headline (16.11. 12:25)
+| | Seitenaufrufe | Anmeldungen | Quote |
+|---|---|---|---|
+| 16.11. vor 12 Uhr | 18 | 3 | 17 % |
+| ab 16.11. 12 Uhr bis 17.11. 10 Uhr | 61 | 8 | **13 %** |
+| Vergleich vorher (09.–15.11.) | 450 | 59 | 13 % |
+Noch kein Effekt sichtbar, aber erst 61 Seitenaufrufe. Urteil frühestens ab ca. 150 Aufrufen (Do/Fr).
+
+## Live-Quote vorher/nachher (Änderungen 14./15.11.)
+| | vorher | nachher |
+|---|---|---|
+| Personen mit vergangenem Termin | 48 | 22 (Lo doppelt angemeldet, 1× gezählt) |
+| live im Raum | 20 (42 %) | 12 (55 %) |
+| sofort wieder weg (0 %) | 6 | 0 |
+| bis 75 % geschaut | 7 | 5 |
+| Angebot geklickt | 3 | 2 (Rainer, Heike 98 %) |
+Seit dem 16.11. 9:20 nur 4 von 10 live (Theresia 15 %, Anna 100 %, Maria 20 %, Lo 73 %). Nicht gekommen: Kallai, Angelika, Femke, Doreen, Anne (Anmeldung 2:34 Uhr), Furrer (3:14 Uhr, Name wirkt unecht). Heike: 98 %, Angebot geklickt, nicht gekauft.
