@@ -278,3 +278,13 @@ Gesamtquote unverändert 13 % (vorher 13 %). Die Headline hat bisher keinen mess
 
 ## Live-Quote nach den Änderungen vom 14./15.11.
 26 Personen mit vergangenem Termin, 15 live (**58 %**), niemand sofort weg. Seit 16.11. früh 7 von 13 live (54 %). Neu: Annett 34 %, Martin 59 %, Sabine 59 %, Bente läuft gerade (5 %).
+
+## 18.11.2026: Neue Kampagne mit CBO, alte pausiert
+Grund: ABO zwang 24,87 €/Tag in Broad, dort fast alles zu Gesucht (seit 14.11. laut Meta 14,25 € pro Anmeldung), während Interessen Vertrauen bei 4,50 € lag.
+- Alte Kampagne „Videotraining Sandbox Nov 26" (120254217116270111): pausiert 18.11. vormittags.
+- Neue Kampagne „Videotraining Sandbox Nov 18.11.26" (120254342113520111), CBO 50,51 €/Tag, gestartet 18.11. ca. 8:40.
+  - Broad 120254342113570111: Gesucht 120254342113530111 · Vertrauen 120254342113540111
+  - Interessen 120254342113580111: Gesucht 120254342113560111 · Vertrauen 120254342113550111
+- Gleiche Beiträge wie vorher (Post-IDs …561232296195 Gesucht, …560752296195 Vertrauen), Likes und Kommentare bleiben.
+- UTMs: keine eigenen URL-Parameter eingetragen, Meta hängt utm_source/medium/id/content/term/campaign automatisch an (war bei der alten Kampagne genauso). Neue IDs kommen also automatisch im WebinarKit-Export an.
+- Lernphase: 18. bis ca. 20.11. nicht bewerten.
