@@ -252,3 +252,29 @@ Noch kein Effekt sichtbar, aber erst 61 Seitenaufrufe. Urteil frühestens ab ca.
 | bis 75 % geschaut | 7 | 5 |
 | Angebot geklickt | 3 | 2 (Rainer, Heike 98 %) |
 Seit dem 16.11. 9:20 nur 4 von 10 live (Theresia 15 %, Anna 100 %, Maria 20 %, Lo 73 %). Nicht gekommen: Kallai, Angelika, Femke, Doreen, Anne (Anmeldung 2:34 Uhr), Furrer (3:14 Uhr, Name wirkt unecht). Heike: 98 %, Angebot geklickt, nicht gekauft.
+
+---
+
+# Auswertung 18.11.2026, 8:30 Uhr (Tag 9, Export registrants.csv 8:25)
+
+Hinweis: Der WebinarKit-Export enthält nur noch Anmeldungen ab 11.11. Gesamtzahl = 68 (Export 17.11.) + 7 neue seit 17.11. 10 Uhr.
+
+| Kennzahl | Wert |
+|---|---|
+| Ausgegeben | 421,04 € |
+| Anmeldungen aus Ads | 75 → **5,61 € pro Anmeldung** |
+| Verkäufe Traumteam | 0 (ThriveCart seit 17.11. keine Buchung) |
+
+Pro Anzeige gesamt: Broad Gesucht 201,60 € / 33 → 6,11 € (Opt-in 10 %) · Interessen Gesucht 100,64 € / 20 → 5,03 € (16 %) · Interessen Vertrauen 111,55 € / 23 → 4,85 € (18 %) · Broad Vertrauen 7,25 € / 1.
+
+## Opt-in nach neuer Headline (ab 16.11. 12 Uhr)
+| Anzeige | Seitenaufrufe | Anmeldungen | Quote | Kosten | pro Anmeldung |
+|---|---|---|---|---|---|
+| Broad Gesucht | 66 | 4 | **6 %** | 42,41 € | 10,60 € |
+| Interessen Gesucht | 13 | 2 | 15 % | 11,37 € | 5,69 € |
+| Interessen Vertrauen | 32 | 9 | **28 %** | 34,05 € | **3,78 €** |
+| Gesamt | 113 | 15 | 13 % | | |
+Gesamtquote unverändert 13 % (vorher 13 %). Die Headline hat bisher keinen messbaren Effekt. Großer Unterschied zwischen den Anzeigen: Anzeigentext von Gesucht und Vertrauen ist identisch, der Unterschied liegt also im Bild/Video und in der Zielgruppe. Meta gibt Broad Gesucht trotzdem das meiste Budget.
+
+## Live-Quote nach den Änderungen vom 14./15.11.
+26 Personen mit vergangenem Termin, 15 live (**58 %**), niemand sofort weg. Seit 16.11. früh 7 von 13 live (54 %). Neu: Annett 34 %, Martin 59 %, Sabine 59 %, Bente läuft gerade (5 %).
