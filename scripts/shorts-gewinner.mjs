@@ -109,7 +109,7 @@ async function einplanen(datum, feedDatum, zeit) {
   const upd = path.join(TMP, 'upd.json');
   fs.writeFileSync(upd, JSON.stringify([{ col: 'shorts', id: e.karte.id, set: {
     gewinner: `${g.datei.replace('.mp4', '')} (${g.views} Aufrufe)`, gewinnerFeedDatum: `${feedDatum} ${zeit}`,
-    gewinnerDevinePostId: res.postId, freigabe: 'Geplant' } }]));
+    gewinnerDevinePostId: res.postId, freigabe: 'Geplant', status: 'Gepostet Feed' } }]));
   db('update', upd);
   console.log(`✅ ${g.datei} eingeplant für ${feedDatum} ${zeit} (Instagram + Facebook, ohne Musik), Devine-ID ${res.postId}`);
   return true;

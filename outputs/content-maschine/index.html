@@ -926,7 +926,8 @@ function renderTodo(){
     if(y.postDatumKarussell&&!g.karussell&&!yapKarussell(y))tasks.push({date:y.postDatumKarussell,icon:'🎠',label:`Karussell zu „${(y.frage||'').slice(0,50)}" posten`,col:'yapping',id:y.id});
     if(y.postDatumBroll&&!g.broll)tasks.push({date:y.postDatumBroll,icon:'📼',label:`Lange B-Roll-Variante zu „${(y.frage||'').slice(0,45)}" in den Feed`,col:'yapping',id:y.id});
   });
-  (DB.shorts||[]).forEach(s=>{if(s.postDatum&&!shortPosted(s))tasks.push({date:s.postDatum,icon:'🎞',label:`Besten B-Roll Short „${(s.titel||'(ohne Titel)').slice(0,45)}" neu im Feed hochladen`,type:'short',col:'shorts',id:s.id});});
+  // Shorts: Anika postet nur die 5 Testreels, den Gewinner plant scripts/shorts-gewinner.mjs automatisch ins Feed
+  (DB.shorts||[]).forEach(s=>{if(s.postDatum&&!s.status?.startsWith('Gepostet')&&!shortPosted(s))tasks.push({date:s.postDatum,icon:'🎞',label:`5 Testreels „${(s.titel||'(ohne Titel)').slice(0,45)}" posten`,type:'short',col:'shorts',id:s.id});});
   const heute=tasks.filter(t=>t.date<=today).sort((a,b)=>a.date.localeCompare(b.date));
   const woche=tasks.filter(t=>t.date>today&&t.date<=addDays(today,7)).sort((a,b)=>a.date.localeCompare(b.date));
   const oc=t=>t.type==='broll'?`showBroll('${t.id}')`:t.type==='short'?`showShort('${t.id}')`:`openModal('${t.col}','${t.id}')`;
