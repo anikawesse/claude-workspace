@@ -288,3 +288,5 @@ Grund: ABO zwang 24,87 €/Tag in Broad, dort fast alles zu Gesucht (seit 14.11.
 - Gleiche Beiträge wie vorher (Post-IDs …561232296195 Gesucht, …560752296195 Vertrauen), Likes und Kommentare bleiben.
 - UTMs: keine eigenen URL-Parameter eingetragen, Meta hängt utm_source/medium/id/content/term/campaign automatisch an (war bei der alten Kampagne genauso). Neue IDs kommen also automatisch im WebinarKit-Export an.
 - Lernphase: 18. bis ca. 20.11. nicht bewerten.
+- 18.11. 15:58 Verteilung neue Kampagne (17,63 €): Broad 67 % (Gesucht 44 %, Vertrauen 23 %), Interessen 33 % (Gesucht 29 %, Vertrauen 4 %). Erste Anmeldung neue Kampagne: Sindy 13:32 über Broad Vertrauen (Meta zählte sie bis 16 Uhr nicht).
+- **18.11. ca. 16:00: Mindestbetrag 30 €/Tag für Anzeigengruppe Interessen** (daily_min_spend_target 3000, per API bestätigt). ⏭️ 19.11. prüfen, ob sich die Verteilung verschiebt.
