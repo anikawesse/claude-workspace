@@ -800,3 +800,15 @@ Volltext: `reference/meta-ads-guide-2027-speedscaling.md`.
 - Voraussetzungen: Business Manager mit Werbekonto, **verifizierte Domain**, **Meta Pixel + Conversion API** auf allen Seiten. Ab ca. 10.000 € Werbebudget im Monat zusätzlich ein externes Tracking-Tool (z. B. Hyros, Onetrack). Für Anika aktuell noch nicht nötig.
 - Meta-Tracking weicht **bis 30 %** ab. Für Entscheidungen zählen die echten Leads und Käufe in Devine, WebinarKit und ThriveCart.
 - Neue Funnel-Domains immer auf die Pixel-Positivliste setzen (siehe Ads-Team-Wissen 09.11.26).
+
+---
+
+## Devine-Workflow: relativer Wait VOR einem "X Tage vorher"-Anker (17.11.2026)
+
+Beim Webinar-Reminder-Workflow „Gelände Webinar" stand die Frage, ob ein relativer `Wait` (z.B. 24 Std) zwischen zwei Mail-Schritten überflüssig ist, wenn direkt danach wieder ein fester Anker „Wait X Tage vorher" kommt.
+
+**Regel:**
+- Für **Früh-Anmelderinnen** ist so ein relativer Wait tatsächlich wirkungslos: Der nächste feste Anker („X Tage vorher") hält sowieso alle bis zum fixen Zeitpunkt, überschreibt den relativen Wait.
+- Für **Spät-Anmelderinnen** ist er aber nötig: Wer sich anmeldet, wenn die „vorher"-Anker schon in der Vergangenheit liegen (letzte Tage vor dem Webinar), bei dem feuern mehrere Schritte sofort hintereinander. Der relative Wait ist dann der einzige Abstand zwischen zwei Mails, sonst landen sie fast gleichzeitig im Postfach.
+
+**Fazit:** Während einer laufenden Anmeldephase den relativen Wait NICHT entfernen, er ist der Kollisionsschutz für Last-Minute-Anmeldungen. Die Zahl am Schritt (Kontakte, die dort gerade warten) zeigt, dass er aktiv arbeitet. Aufräumen höchstens nach dem Launch. Und wie immer: relativer Wait nie auf „24 h + Exact", nur die reine Dauer.

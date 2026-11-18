@@ -107,3 +107,26 @@ Volltext: `reference/meta-ads-guide-2027-speedscaling.md`.
 - Ads sollen **echt und unperfekt** aussehen: keine Filter, Handy-Look, verschiedene Blickwinkel. Profi-Schnitt erst, wenn ein Hook als schwarzes Text-Bild und als Handy-Reel schon funktioniert hat.
 - Formate für Ads: Hochformat für Reels/Stories, **Untertitel immer einbrennen** (es wird oft ohne Ton geschaut).
 - Ein Dreh liefert mehrere Ads: denselben Hook in verschiedenen Settings oder mit verschiedenen Anfängen schneiden. Aber: Varianten mit gleicher Message zählen für Meta als ähnliche Ads (Gegenauktion), also nicht alle gleichzeitig schalten.
+
+---
+
+## Live-Workshop in Zoom: Setup + Warte-Video (16.11.2026)
+
+**Warte-/Willkommensvideo am Anfang** (gegen die stille Anfangsphase): Loop, der läuft, während die Leute reintröpfeln. Anika mit ihren Pferden, leise Musik, Textkarten in Marken-Look (Beige/Rot/Gold, Montserrat). Wichtigster Stimmungsmacher sind **Chat-Fragen** (von wo schaust du zu, wie heißt dein Pferd), dann ist der Raum nicht still. Länge = **Länge der Musik** (hier 3 Min), dann hat der Loop keinen abgehackten Musik-Übergang. Konzept + 8 Textkarten standen in diesem Chat; Folien baute Anika selbst in Canva.
+
+**Zoom-Ablauf am Tag** (damit sie startbereit ist, bevor die Leute reinkommen):
+1. Früh rein, **Bildschirm teilen** mit dem Video. ⚠️ Unbedingt **„Ton teilen" + „Für Videoclip optimieren"** anhaken, sonst fehlt die Musik.
+2. Bei Teilnehmer **„Alle einlassen"** (Warteraum muss im Meeting aktiviert sein).
+3. Danach **Warteraum ausschalten** (Sicherheit → Haken weg, zeigt „Warteraum stillgelegt"), sonst landen Nachzügler wieder im Vorraum.
+4. Zum Start: Teilen beenden, **eigene** Stummschaltung aufheben, Kamera an. Teilnehmer bleiben stumm (Interaktion über Chat).
+
+**Dauerhafte Einstellungen (einmal, gelten für alle Meetings):**
+- Roter-Strich-Problem = **Anmerkungen der Teilnehmer**, NICHT Whiteboard. Fix im Webportal: Einstellungen → Meeting → In Meeting (Grundlagen) → **Anmerkung** → Haken „Nur der Benutzer, der die Bildschirmfreigabe durchführt, kann Anmerkungen machen". Dann kann nur Anika markieren.
+- **„Sich selbst die Stummschaltung aufheben" aus** + „Teilnehmer bei Eintritt stumm schalten" an → ruhiger Raum, Anika führt.
+- Geplantes Meeting = feste ID, Link ist beliebig oft wiederverwendbar (Testlauf verbraucht ihn nicht). ⚠️ Auto-Cloud-Aufzeichnung läuft beim Test mit → Test-Aufnahme danach löschen.
+
+## Canva-Video unscharf = Auflösungs-Mismatch (16.11.2026)
+Video, das auf dem Desktop gut aussieht, wird in einer **Canva-Präsentation (1920x1080)** unscharf, wenn es **nur 720p** ist: Canva skaliert es hoch. Canvas „Zeigen"-Modus hilft dann auch nicht, es liegt an der Quelle, nicht an Canvas Kompression.
+- **Fix:** Video in **1080p** neu exportieren. In Premiere Elements übernimmt das Projekt oft die 720p der Handy-Clips → erst **Projekt/Sequenz auf 1920x1080** stellen, dann „Exportieren und Freigeben → Computer → MP4/H.264 → 1920x1080".
+- Sind die Clips selbst 720p, bleiben die Aufnahmen leicht weich, aber **Text wird scharf** und der Mismatch ist weg.
+- Auflösung einer Datei schnell prüfen (ohne ffmpeg, Windows): `Shell.Application` → GetDetailsOf „Bildbreite"/„Bildhöhe". ffmpeg liegt nicht auf dem PATH, sondern unter `C:/Users/Olive/ffmpeg-tool/.../bin/`.
