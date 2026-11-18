@@ -1049,3 +1049,7 @@ Wochenbericht-Abgleich Videotraining 09.–15.11.: Meta `lead` 58, neue Devine-K
 
 ### On-Demand-Webinar: Opt-in-Ziel mindestens 20–25 % (Anika, 16.11.26)
 Anmeldequote auf der Anmeldeseite (Anmeldungen ÷ Seitenaufrufe laut Meta landing_page_view) soll bei On-Demand-Webinaren **mindestens 20–25 %** sein. Videotraining-Ads liegen bei ca. 11–15 % (Tiefpunkt 6 % am 14.11.) → **aktuell der größte Engpass im Funnel**, nicht Klickpreis und (nach den Änderungen vom 14./15.11.) nicht mehr die Live-Quote. Bei jeder Videotraining-Auswertung die Opt-in-Quote pro Tag gegen 20–25 % ausweisen.
+
+### ABO kann Budget in die falsche Anzeige zwingen (18.11.26)
+Videotraining-Sandbox lief mit ABO (je 24,87 €/Tag für Broad und Interessen). Meta steckte in Broad fast alles in „Gesucht“ (seit 14.11. 14,25 € pro Anmeldung), konnte aber nichts zu „Interessen Vertrauen“ (4,50 €) verschieben. Lösung von Anika: Kampagne duplizieren, auf CBO umstellen, alte pausieren (keine Gegenauktion). Beim Duplizieren Anzeigen nicht ändern, dann bleiben Post-IDs und Social Proof.
+**UTMs:** In Anikas Meta-Anzeigen sind keine eigenen URL-Parameter eingetragen. Meta hängt utm_source/medium/id/content(=Ad-ID)/term(=Adset-ID)/campaign automatisch an. Bei neuen Kampagnen nichts nachtragen, nur neue IDs in der Auswertung zuordnen.
