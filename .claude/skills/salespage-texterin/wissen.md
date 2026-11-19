@@ -206,3 +206,6 @@ Volltext: `reference/meta-ads-guide-2027-speedscaling.md`.
 - Da 20 bis 30 sehr verschiedene Hooks auf dieselbe Opt-in-Seite führen, muss die Seite das **Kernversprechen** tragen, nicht nur einen einzelnen Hook. Bei einem klaren Gewinner-Hook lohnt eine eigene Variante der Seite, die diesen Hook aufgreift.
 - Steigt der CPL, wird laut Guide **erst ganz zuletzt** an LP und Angebot gedreht. Vorher Gegenauktion, Aufmerksamkeit (Watchtime, CTR) und Ad-Müdigkeit prüfen.
 - Das Creative muss klar machen, für wen das Angebot ist. Das gilt genauso für die Headline der Seite.
+
+### Test: Headline Videotraining-Anmeldeseite (16.–19.11.26)
+Headline von Traumbild („Verlassteam … frei überallhin folgen") auf Alltags-Ergebnis („ruhig und fein von dir führen lässt. Und dir später sogar frei überallhin folgt.") umgestellt. Ergebnis nach ca. 190 Seitenaufrufen: Opt-in 12 % statt 13 %, kein Effekt. Learning: Bei kaltem Ads-Traffic auf WebinarKit-Seiten ist die Headline-Nuance nicht der Engpass. Zuerst Aufbau prüfen (Button im ersten Handy-Bildschirm, keine Verweise auf fremde Inhalte) und die Traffic-Qualität (Länder). Danach erst Versprechen testen, dann aber mit deutlich anderem Winkel, nicht mit einer Variante desselben Versprechens.
