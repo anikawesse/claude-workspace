@@ -290,3 +290,22 @@ Grund: ABO zwang 24,87 €/Tag in Broad, dort fast alles zu Gesucht (seit 14.11.
 - Lernphase: 18. bis ca. 20.11. nicht bewerten.
 - 18.11. 15:58 Verteilung neue Kampagne (17,63 €): Broad 67 % (Gesucht 44 %, Vertrauen 23 %), Interessen 33 % (Gesucht 29 %, Vertrauen 4 %). Erste Anmeldung neue Kampagne: Sindy 13:32 über Broad Vertrauen (Meta zählte sie bis 16 Uhr nicht).
 - **18.11. ca. 16:00: Mindestbetrag 30 €/Tag für Anzeigengruppe Interessen** (daily_min_spend_target 3000, per API bestätigt). ⏭️ 19.11. prüfen, ob sich die Verteilung verschiebt.
+
+---
+
+# Auswertung 19.11.2026, 12:20 Uhr (Tag 10, neue Kampagne Tag 2)
+
+| Kennzahl | Wert |
+|---|---|
+| Ausgegeben gesamt | 485,68 € (alt 421,86 € + neu 63,82 €) |
+| Anmeldungen aus Ads | 82 → **5,92 € pro Anmeldung** |
+| Neue Kampagne | 63,82 € → 7 Anmeldungen (9,12 €), Opt-in 9 % (7/74), Meta zählt 7 ✅ |
+| Verkäufe Traumteam | 0 (ThriveCart 18./19.11. nur 3× VIP-Paket Gelände) |
+
+Neue Kampagne pro Anzeige (18.+19.11.): Interessen Gesucht 33,54 € / 50 Aufrufe / 4 Anm. · Broad Gesucht 17,37 € / 14 / 0 · Broad Vertrauen 9,80 € / 5 / 2 · Interessen Vertrauen 3,11 € / 5 / 1. Mindestbetrag 30 € für Interessen greift (19.11. vormittags 17,49 € von 24,94 € in Interessen), Meta schiebt es aber in Interessen Gesucht statt Vertrauen.
+
+**Angebot geklickt am 18.11.:** Nina 98 % (Int Gesucht neu), Aylén 88 % (Broad Vertrauen neu), Tina 93 % (Int Vertrauen alt). Insgesamt jetzt 8 Angebotsklicks, 1 Kauf (erstattet).
+
+**Live-Quote nach den Änderungen vom 14./15.11.:** 23 von 38 Terminen live (ca. 60 %), keine 0-%-Abbrüche, 9 bis 75 %.
+
+**Länder (Ausrichtung: Europa, Nord-/Südamerika, Australien, Sprache Deutsch):** Alte Kampagne DACH 260 € / 273 Aufrufe / 43 Meta-Leads (16 %), Südamerika 40 € / 157 Aufrufe / 10 (6 %), Rest 122 € / 153 / 23 (15 %). Südamerika liefert billige Seitenaufrufe mit niedriger Quote und drückt die Opt-in-Quote insgesamt. Nachtanmeldungen ohne Teilnahme (Furrer +54, Hugo) passen dazu. Nur als Info, Anika entscheidet über die Ausrichtung.
