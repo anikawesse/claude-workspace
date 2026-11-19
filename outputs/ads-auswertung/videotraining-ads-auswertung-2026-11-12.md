@@ -309,3 +309,5 @@ Neue Kampagne pro Anzeige (18.+19.11.): Interessen Gesucht 33,54 € / 50 Aufruf
 **Live-Quote nach den Änderungen vom 14./15.11.:** 23 von 38 Terminen live (ca. 60 %), keine 0-%-Abbrüche, 9 bis 75 %.
 
 **Länder (Ausrichtung: Europa, Nord-/Südamerika, Australien, Sprache Deutsch):** Alte Kampagne DACH 260 € / 273 Aufrufe / 43 Meta-Leads (16 %), Südamerika 40 € / 157 Aufrufe / 10 (6 %), Rest 122 € / 153 / 23 (15 %). Südamerika liefert billige Seitenaufrufe mit niedriger Quote und drückt die Opt-in-Quote insgesamt. Nachtanmeldungen ohne Teilnahme (Furrer +54, Hugo) passen dazu. Nur als Info, Anika entscheidet über die Ausrichtung.
+
+**Headline-Test (Vorher/Nachher), Stand 19.11. 12:30:** Nach der Umstellung (16.11. 12:25) 22 Anmeldungen aus Ads bei ca. 189 Seitenaufrufen = **12 %** (vorher 13 %). Laut Meta nach Ländern: DACH vorher 16 % (34/219), nachher 12 % (6/50); übrige Länder 10 % → 9 %. Die neue Headline bringt keinen Sprung Richtung 20 %. Einschränkung: Kampagnenwechsel und Lernphase fallen in denselben Zeitraum.
