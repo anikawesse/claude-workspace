@@ -312,3 +312,22 @@ Neue Kampagne pro Anzeige (18.+19.11.): Interessen Gesucht 33,54 € / 50 Aufruf
 
 **Headline-Test (Vorher/Nachher), Stand 19.11. 12:30:** Nach der Umstellung (16.11. 12:25) 22 Anmeldungen aus Ads bei ca. 189 Seitenaufrufen = **12 %** (vorher 13 %). Laut Meta nach Ländern: DACH vorher 16 % (34/219), nachher 12 % (6/50); übrige Länder 10 % → 9 %. Die neue Headline bringt keinen Sprung Richtung 20 %. Einschränkung: Kampagnenwechsel und Lernphase fallen in denselben Zeitraum.
 - **19.11. ca. 12:45: Anmelde-Button jetzt im ersten Handy-Bildschirm** (unter der Headline, über dem Video, geprüft bei 375 px). Sabine-Absatz war schon vorher raus. ⏭️ Opt-in ab hier getrennt ausweisen (Vergleich: 12 % nach Headline, 13 % davor).
+
+---
+
+# Auswertung 20.11.2026, 10 Uhr (Tag 11, neue Kampagne Tag 3)
+
+| Kennzahl | Wert |
+|---|---|
+| Ausgegeben gesamt | 527,75 € (alt 421,86 € + neu 105,89 €) |
+| Anmeldungen aus Ads | 87 → **6,07 € pro Anmeldung** |
+| Neue Kampagne | 105,89 € → 12 Anmeldungen (8,82 €) |
+| Verkäufe Traumteam | 0 (ThriveCart 19./20.11.: 3× VIP Gelände, Offenstall-Produkte) |
+| Angebotsklicks gesamt | 9 (neu: Annett 98 % am 19.11.); Mona 98 % ohne Klick |
+| Live-Quote seit 14./15.11. | 26 von 43 Terminen (60 %), keine 0-%-Abbrüche |
+
+Neue Kampagne Verteilung gesamt: Interessen Gesucht 58 % (61,46 €, 108 Aufrufe, 10 Meta-Leads), Broad Gesucht 22 % (0 Leads), Broad Vertrauen 15 % (1), Interessen Vertrauen 5 % (1). Mindestbetrag Interessen wirkt, landet aber fast komplett bei Gesucht.
+
+**Button oben (ab 19.11. 12:40):** 69 Seitenaufrufe, 4 Anmeldungen (Annett, Simone, Juliane, Esneider 3:31 Uhr) = **6 %**. Zu früh für ein Urteil.
+
+**Länder neue Kampagne:** DACH 60,94 € / 56 Aufrufe / 6 Leads (11 %), Südamerika 16,49 € / **65 Aufrufe** / 3 (5 %), Rest 28,46 € / 27 / 3. In der neuen Kampagne kommen 44 % der Seitenaufrufe aus Südamerika (alte Kampagne 27 %). Das drückt die Opt-in-Quote deutlich.
