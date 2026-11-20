@@ -1053,3 +1053,6 @@ Anmeldequote auf der Anmeldeseite (Anmeldungen ÷ Seitenaufrufe laut Meta landin
 ### ABO kann Budget in die falsche Anzeige zwingen (18.11.26)
 Videotraining-Sandbox lief mit ABO (je 24,87 €/Tag für Broad und Interessen). Meta steckte in Broad fast alles in „Gesucht“ (seit 14.11. 14,25 € pro Anmeldung), konnte aber nichts zu „Interessen Vertrauen“ (4,50 €) verschieben. Lösung von Anika: Kampagne duplizieren, auf CBO umstellen, alte pausieren (keine Gegenauktion). Beim Duplizieren Anzeigen nicht ändern, dann bleiben Post-IDs und Social Proof.
 **UTMs:** In Anikas Meta-Anzeigen sind keine eigenen URL-Parameter eingetragen. Meta hängt utm_source/medium/id/content(=Ad-ID)/term(=Adset-ID)/campaign automatisch an. Bei neuen Kampagnen nichts nachtragen, nur neue IDs in der Auswertung zuordnen.
+
+### Maßnahmen-Logbuch Videotraining (seit 20.11.26, Anikas Auftrag)
+Jede Änderung an Anzeigen, Kampagne, Anmeldeseite, Mails, Video, Dankeseite oder Tracking sofort in `outputs/videotraining/massnahmen-logbuch.html` eintragen (neueste oben): Datum/Uhrzeit, Was, Warum, Gemessen an, Auswirkung, Status (wirkt / kein Effekt / läuft). Bei jeder Auswertung die Auswirkung offener Maßnahmen nachtragen und den Status anpassen, oben den „Aktueller Stand“-Kasten aktualisieren. Nach dem Speichern im Browser öffnen.
