@@ -331,3 +331,4 @@ Neue Kampagne Verteilung gesamt: Interessen Gesucht 58 % (61,46 €, 108 Aufrufe
 **Button oben (ab 19.11. 12:40):** 69 Seitenaufrufe, 4 Anmeldungen (Annett, Simone, Juliane, Esneider 3:31 Uhr) = **6 %**. Zu früh für ein Urteil.
 
 **Länder neue Kampagne:** DACH 60,94 € / 56 Aufrufe / 6 Leads (11 %), Südamerika 16,49 € / **65 Aufrufe** / 3 (5 %), Rest 28,46 € / 27 / 3. In der neuen Kampagne kommen 44 % der Seitenaufrufe aus Südamerika (alte Kampagne 27 %). Das drückt die Opt-in-Quote deutlich.
+- **20.11. ca. 10:10: Südamerika in beiden Anzeigengruppen entfernt** (jetzt Europa, Nordamerika, Australien; per API bestätigt). Neue Lernphase. Mindestbetrag Interessen 30 € bleibt. ⏭️ Opt-in ab hier neu messen („ohne Südamerika, Button oben"), Vergleichswert DACH bisher 11–16 %.
