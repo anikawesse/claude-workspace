@@ -52,11 +52,11 @@ async function insights(id) {
   return werte;
 }
 
-// Graustufen-Fingerabdruck 18x32 Pixel
+// Graustufen-Fingerabdruck 54x96 Pixel (fein genug, um die Textkästen zu unterscheiden)
 function abdruck(input, ss) {
   const out = path.join(TMP, 'fp.raw');
   execFileSync(FF, ['-hide_banner', '-loglevel', 'error', '-nostdin', '-y', ...(ss != null ? ['-ss', String(ss)] : []), '-i', input,
-    '-frames:v', '1', '-vf', 'scale=18:32,format=gray', '-f', 'rawvideo', out]);
+    '-frames:v', '1', '-vf', 'scale=54:96,format=gray', '-f', 'rawvideo', out]);
   return fs.readFileSync(out);
 }
 const abstand = (a, b) => { let s = 0; for (let i = 0; i < a.length; i++) s += (a[i] - b[i]) ** 2; return s / a.length; };
@@ -67,24 +67,36 @@ async function auswerten(datum) {
   if (!karte) return { fehler: `Kein freigegebenes Short-Thema mit Datum ${datum}` };
   const ordnerName = `${datum.slice(5, 7)}-${datum.slice(8, 10)} ${karte.titel.replace(/[\/:?"<>|]/g, '')}`;
   const ordner = path.join(FERTIG, ordnerName);
-  const kopf = norm(karte.caption);
-  const reels = (await igReels()).filter(r => {
-    const tag = berlinTag(r.timestamp);
-    return tag >= plusTage(datum, -1) && tag <= plusTage(datum, 3) && kopf && norm(r.caption).slice(0, 50) === kopf.slice(0, 50);
-  });
-  if (!reels.length) return { karte, fehler: `Keine Testreels zu „${karte.titel}“ gefunden (gepostet?)` };
-
+  // Testreels im Zeitfenster per Vorschaubild den Dateien im Ordner zuordnen.
+  // (Früher über den Caption-Anfang: das brach, wenn die Caption in der Content-Maschine später geändert wurde.)
   const dateien = fs.existsSync(ordner) ? fs.readdirSync(ordner).filter(f => /^Short \d+\.mp4$/.test(f)).sort() : [];
+  if (!dateien.length) return { karte, fehler: `Ordner „${ordnerName}“ fehlt oder ist leer` };
   const lokal = dateien.map(f => ({ f, fp: abdruck(path.join(ordner, f), 0.3) }));
+  // Anika postet die 5 Testreels eines Themas am Stück (Minuten-Abstand). Deshalb: Testreels im Zeitfenster
+  // in Posting-Blöcke teilen (Lücke > 45 Min. = neuer Block) und den Block nehmen, der am besten zu diesem Ordner passt.
+  // So stören Shorts aus Nachbarthemen mit demselben Rohclip nicht.
+  const kandidaten = (await igReels())
+    .filter(r => r.thumbnail_url && (t => t >= plusTage(datum, -1) && t <= plusTage(datum, 3))(berlinTag(r.timestamp)))
+    .sort((a, b) => a.timestamp.localeCompare(b.timestamp));
+  for (const r of kandidaten) {
+    const t = path.join(TMP, r.id + '.jpg');
+    fs.writeFileSync(t, Buffer.from(await (await fetch(r.thumbnail_url)).arrayBuffer()));
+    const fp = abdruck(t);
+    r.rang = lokal.map(l => ({ f: l.f, d: abstand(fp, l.fp) })).sort((a, b) => a.d - b.d);
+  }
+  const bloecke = [];
+  for (const r of kandidaten) {
+    const letzter = bloecke[bloecke.length - 1];
+    if (letzter && Date.parse(r.timestamp) - Date.parse(letzter[letzter.length - 1].timestamp) <= 45 * 60e3) letzter.push(r); else bloecke.push([r]);
+  }
+  // Güte eines Blocks: wie viele verschiedene Short-Dateien eindeutig getroffen werden, dann mittlerer Abstand
+  const guete = b => { const treffer = new Set(b.filter(r => r.rang[0].d < 2 * (r.rang[1]?.d ?? Infinity) / 3).map(r => r.rang[0].f)); return { n: treffer.size, d: b.reduce((s, r) => s + r.rang[0].d, 0) / b.length }; };
+  const besterBlock = bloecke.map(b => ({ b, ...guete(b) })).sort((x, y) => y.n - x.n || x.d - y.d)[0];
+  if (!besterBlock || besterBlock.n < 2) return { karte, fehler: `Keine Testreels zu „${karte.titel}“ gefunden (gepostet?)` };
+  const reels = besterBlock.b;
   for (const r of reels) {
+    r.datei = r.rang[0].f; r.sicher = r.rang.length < 2 || r.rang[1].d > r.rang[0].d * 1.5;
     Object.assign(r, await insights(r.id));
-    if (r.thumbnail_url && lokal.length) {
-      const t = path.join(TMP, r.id + '.jpg');
-      fs.writeFileSync(t, Buffer.from(await (await fetch(r.thumbnail_url)).arrayBuffer()));
-      const fp = abdruck(t);
-      const rang = lokal.map(l => ({ f: l.f, d: abstand(fp, l.fp) })).sort((a, b) => a.d - b.d);
-      r.datei = rang[0].f; r.sicher = rang.length < 2 || rang[1].d > rang[0].d * 1.5;
-    }
   }
   reels.sort((a, b) => (b.views ?? -1) - (a.views ?? -1) || (b.ig_reels_avg_watch_time ?? 0) - (a.ig_reels_avg_watch_time ?? 0));
   return { karte, ordner, reels, gewinner: reels[0] };
