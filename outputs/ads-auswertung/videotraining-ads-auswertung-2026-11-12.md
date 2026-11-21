@@ -332,3 +332,17 @@ Neue Kampagne Verteilung gesamt: Interessen Gesucht 58 % (61,46 €, 108 Aufrufe
 
 **Länder neue Kampagne:** DACH 60,94 € / 56 Aufrufe / 6 Leads (11 %), Südamerika 16,49 € / **65 Aufrufe** / 3 (5 %), Rest 28,46 € / 27 / 3. In der neuen Kampagne kommen 44 % der Seitenaufrufe aus Südamerika (alte Kampagne 27 %). Das drückt die Opt-in-Quote deutlich.
 - **20.11. ca. 10:10: Südamerika in beiden Anzeigengruppen entfernt** (jetzt Europa, Nordamerika, Australien; per API bestätigt). Neue Lernphase. Mindestbetrag Interessen 30 € bleibt. ⏭️ Opt-in ab hier neu messen („ohne Südamerika, Button oben"), Vergleichswert DACH bisher 11–16 %.
+
+---
+
+# Auswertung 21.11.2026, 10:45 Uhr (Tag 12)
+
+| Kennzahl | Wert |
+|---|---|
+| Ausgegeben gesamt | 572,81 € (alt 421,86 € + neu 150,95 €) |
+| Anmeldungen aus Ads | 95 → **6,03 € pro Anmeldung** |
+| Neue Kampagne | 150,95 € → 20 Anmeldungen (7,55 €) |
+| Verkäufe Traumteam | 0 |
+| Live-Quote seit 14./15.11. | 29 von 49 Terminen (59 %), keine 0-%-Abbrüche |
+
+**Ohne Südamerika + Button oben (ab 20.11. 10:10):** 44,41 €, 52 Seitenaufrufe, 8 Anmeldungen (Christina, Sam, Corina, Lina, Lea Sophie, M, Heike, Birgit) = **15 % Opt-in, 5,55 € pro Anmeldung**. Vorher (19.11. 12:40 bis 20.11. 10 Uhr) 6 %, davor 12 %. Erste Erholung, aber erst 52 Aufrufe. Nach Anzeige (Export): Int Gesucht 4, Int Vertrauen 2, Broad Gesucht 2. CPM steigt (21.11. 17,75 €, vorher ca. 10 €), kleinere Zielgruppe. Beide Gruppen in neuer Lernphase (Interessen 5, Broad 1 Conversion).
