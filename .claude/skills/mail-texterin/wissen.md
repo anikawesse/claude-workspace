@@ -215,3 +215,14 @@ Beim Energetik-Webinar am 05.07.2026 (Auswertung 06.07.) hat sich gezeigt: Den L
 Volltext: `reference/meta-ads-guide-2027-speedscaling.md`.
 - Der Flow ist **Ad → Conversion-Vehikel (Webinar) → Kundin**. Die Webinar-Erinnerungs- und Verkaufsmails gehören zum Conversion-Vehikel. Ein guter CPL nützt nichts, wenn die Mails die Leads nicht ins Webinar holen.
 - Ads-Leads sind eher kalt und kommen über sehr unterschiedliche Hooks rein. Die erste Mail nach der Anmeldung sollte deshalb das Kernversprechen klar wiederholen und nicht einen bestimmten Hook voraussetzen.
+
+## Aufwärmphase nach Golriz Rayal („Frame to Sale", 21.11.2026)
+Quelle und Volltexte: `context/golriz-rayal/uebersicht.md` und `context/golriz-rayal/vorfreude-videos/`.
+- Vor dem Live-Event eine eigene Seite als **„Aufwärmkurs" mit Namen und Ablaufdatum**, 2 Einstiegsvideos + 8 kurze Lektionen (4 bis 7 Min.). Mails schicken nur zum jeweils neuen Video.
+- **Kauf-Frame sofort offen:** im ersten Video ansagen, dass am Ende eine Einladung ins Programm kommt. Nie „heute verkaufe ich nichts".
+- **Muster pro Video:** eigenes Bekenntnis/Fehler → eine Lehre → Reframe → ein Programm-Baustein nebenbei.
+- **Einwände als Lektionsthemen** statt als Einwand-Block (Reichweite, „was für mich?", Geld rausgeschmissen, Betreuung/Aufzeichnungen, Kaufreue).
+- **Wunschkundin benennen „plus weil"**, einmal hart, einmal weich. Für Tina nur die weiche Version, Golriz' harte Wörter („Opfer", „Uschis") nicht übernehmen.
+- Übertrag aufs Gelände: Kern-Einwand „allein umsetzbar?" mit „erster Schritt mit mir, die nächsten allein" auflösen.
+- ⭐ **Erstes Aufwärm-Video/erste Mail = Problembewusstsein + „warum es bisher nicht geklappt hat"** (Anika, 21.11.2026). Golriz: Kontrast-Hook → eine einzige Ursache → falscher Hebel, den alle versuchen (Reichweite) vs. der Hebel, den man selbst beeinflussen kann → versteckte Ursache mit eigener Geschichte → Beweis gegen den größten Einwand → Fallhöhe. Schuld nie bei der Leserin, Kontrolle aber zurück zu ihr.
+- Jede weitere Folge räumt mit **einem falschen Glaubenssatz** auf (Muster-Analyse Video für Video in `context/golriz-rayal/uebersicht.md`, Abschnitt 1b).
