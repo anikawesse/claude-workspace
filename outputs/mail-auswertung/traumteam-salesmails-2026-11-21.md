@@ -24,3 +24,17 @@ Zugestellt jeweils 94 bis 100 %. Käufe aus den Ads: 1 (Steffi, erstattet).
 1. **Alle Klicks kommen aus Mail 1.** Mail 2 bis 5 haben bei Ads UND organisch zusammen rund 120 Zustellungen und **null Klicks**. Das ist auffällig, vorher prüfen, ob in Mail 2 bis 5 ein klickbarer Link/Button mit Tracking steckt.
 2. **Ads-Leads öffnen deutlich weniger** (24 bis 35 %) als organische (38 bis 93 %). Normal für kalte Kontakte, aber Mail 1 öffnet nur jede Dritte.
 3. Öffnungsrate fällt bei Ads von Mail 1 zu Mail 4 ab (35 → 24 %).
+
+## Link-Prüfung Ads-Workflow (21.11.2026, im Devine-Editor angesehen, nichts gespeichert)
+| Mail | Links in der Mail | Problem |
+|---|---|---|
+| 1 | Button „Hier Traumteam werden!“ → **#top** (kein Ziel) · „Hier kannst du ihn direkt herunterladen“ → Google-Drive (Notfall-Guide) | **Kauf-Button ohne Ziel.** Die 18 %/33 % Klicks sind vermutlich nur der Download. |
+| 2 | Button „Hier feste klicken!“ → **#top** · P.S. „hier klicken“ → automatehero (Angebot) | **Haupt-Button ohne Ziel.** Außerdem Satz aus dem Gelände-Funnel: „Wie geht’s dir inzwischen mit dem Wissen, wie du entspannt mit deinem Pferd ins Gelände kommst …“ |
+| 3 | 3 Links → automatehero (Angebot) | ok |
+| 4 | „Link.“ → automatehero · Button „Zum Traumteam-Programm.“ → **#top** · „Hier klicken zum Programm.“ → automatehero | **Haupt-Button ohne Ziel**, Textlinks ok |
+| 5 | „Zum Programm.“ + „Die Mutigen klicken hier.“ → automatehero | ok |
+
+Angebotslink überall: `https://automatehero.io/api/path/RmhYTG85SFNIUVRX/?email={{contact.email}}`. Organischer Workflow nicht einzeln geprüft (gleiche Mails sehr wahrscheinlich kopiert, auch dort Mail 2–5 null Klicks).
+
+## Passen die 20 Personen?
+Ja. Laut WebinarKit-Exporten haben bis 21.11. ca. 20 Ads-Anmeldungen mindestens 75 % geschaut (vor den Änderungen 7 von 48, danach 13 von ca. 50). Der Engpass ist die Zuschauzeit, nicht der Workflow.
