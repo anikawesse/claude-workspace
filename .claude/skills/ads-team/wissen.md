@@ -1056,3 +1056,9 @@ Videotraining-Sandbox lief mit ABO (je 24,87 €/Tag für Broad und Interessen).
 
 ### Maßnahmen-Logbuch Videotraining (seit 20.11.26, Anikas Auftrag)
 Jede Änderung an Anzeigen, Kampagne, Anmeldeseite, Mails, Video, Dankeseite oder Tracking sofort in `outputs/videotraining/massnahmen-logbuch.html` eintragen (neueste oben): Datum/Uhrzeit, Was, Warum, Gemessen an, Auswirkung, Status (wirkt / kein Effekt / läuft). Bei jeder Auswertung die Auswirkung offener Maßnahmen nachtragen und den Status anpassen, oben den „Aktueller Stand“-Kasten aktualisieren. Nach dem Speichern im Browser öffnen.
+
+### Creative-Format Videotraining-Ads (Stand 21.11.26, aus Meta ausgelesen)
+Statisches Bild **1080 × 1350 px (4:5)**, Canva-Dateien „Videotraining Bilder Best“. Weinroter Hintergrund, weiße fette Schrift, Teilfett auf Schlüsselwörtern.
+- **„Gesucht“** (reiner Text): „GESUCHT!!!“ oben, „Ich suche **10 Pferdebesitzerinnen**, die sich mit ihrem **jungen Pferd überfordert fühlen** und sich **gegenseitiges Vertrauen** wünschen.“, unten „➡️ Klicke auf „Mehr dazu“ und schau dir das Verlasspferde-Videotraining für 0 € an.💛“
+- **„Vertrauen“** (mit Foto): oben roter Block „Dein junges Pferd folgt dir frei überallhin, weil es dir so sehr vertraut.“ (vertraut unterstrichen), Mitte „Wie das geht, zeige ich dir im Videotraining für 0€.“ auf blassem Foto, unten Anika mit Schimmel freigestellt + weißer Button „Sofort anschauen!“.
+Anzeigentext bei beiden identisch, Überschrift „Verlasspferde-Videotraining für 0 €“, CTA „Mehr dazu“. Neue Creatives im selben Format bauen, damit der Test nur das Motiv/den Hook vergleicht.
