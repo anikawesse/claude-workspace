@@ -34,6 +34,8 @@ Zugestellt jeweils 94 bis 100 %. Käufe aus den Ads: 1 (Steffi, erstattet).
 | 4 | „Link.“ → automatehero · Button „Zum Traumteam-Programm.“ → **#top** · „Hier klicken zum Programm.“ → automatehero | **Haupt-Button ohne Ziel**, Textlinks ok |
 | 5 | „Zum Programm.“ + „Die Mutigen klicken hier.“ → automatehero | ok |
 
+⚠️ **Korrektur (Anika, 21.11.):** Die Buttons zeigen laut Anika alle auf die automatehero-Seite. Das „#top“ war vermutlich nur die Anzeige im Editor (Button-Link wird dort anders gespeichert), kein echter Fehler. Befund „Button ohne Ziel“ gilt NICHT. Der Gelände-Satz in Mail 2 bleibt ein echter Fund.
+
 Angebotslink überall: `https://automatehero.io/api/path/RmhYTG85SFNIUVRX/?email={{contact.email}}`. Organischer Workflow nicht einzeln geprüft (gleiche Mails sehr wahrscheinlich kopiert, auch dort Mail 2–5 null Klicks).
 
 ## Passen die 20 Personen?
