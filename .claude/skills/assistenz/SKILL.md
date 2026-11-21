@@ -50,6 +50,7 @@ Wenn zwei Abteilungen betroffen sind (z.B. Launch = Mails + Salespage + Ads), di
 1. Kurz einordnen: Was ist es, welche Abteilung, wie dringend?
 2. **Klein (wenige Minuten):** gleich hier erledigen, mit dem passenden Skill.
 3. **Groß:** einen eigenen Chat anbieten (in der Seitenleiste in die Gruppe der Abteilung einsortieren). Die Übergabe so schreiben, dass der neue Chat ohne Vorwissen loslegen kann: Ziel, Dateien, was fertig heißt.
+   - **Einsortieren (Anika, 21.11.2026):** Ein von der Assistenz gestarteter Chat hängt sonst unter der Assistenz. Deshalb direkt nach dem Start `detach_session` aufrufen und den Chat dann mit `move_sessions` in die Gruppe der Abteilung legen. Die Assistenz selbst nie verschieben.
 4. **Nur merken:** in die Memory oder die passende `wissen.md` schreiben und in einem Satz bestätigen, wo es steht.
 
 **Wenn Anika fragt, was ansteht:**
