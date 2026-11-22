@@ -346,3 +346,17 @@ Neue Kampagne Verteilung gesamt: Interessen Gesucht 58 % (61,46 €, 108 Aufrufe
 | Live-Quote seit 14./15.11. | 29 von 49 Terminen (59 %), keine 0-%-Abbrüche |
 
 **Ohne Südamerika + Button oben (ab 20.11. 10:10):** 44,41 €, 52 Seitenaufrufe, 8 Anmeldungen (Christina, Sam, Corina, Lina, Lea Sophie, M, Heike, Birgit) = **15 % Opt-in, 5,55 € pro Anmeldung**. Vorher (19.11. 12:40 bis 20.11. 10 Uhr) 6 %, davor 12 %. Erste Erholung, aber erst 52 Aufrufe. Nach Anzeige (Export): Int Gesucht 4, Int Vertrauen 2, Broad Gesucht 2. CPM steigt (21.11. 17,75 €, vorher ca. 10 €), kleinere Zielgruppe. Beide Gruppen in neuer Lernphase (Interessen 5, Broad 1 Conversion).
+
+---
+
+# Auswertung 22.11.2026, 10 Uhr (Tag 13, Export registrants (1).csv 9:53)
+
+| Kennzahl | Wert |
+|---|---|
+| Ausgegeben gesamt | 626,80 € (alt 421,86 € + neu 204,94 €) |
+| Anmeldungen aus Ads | 103 (alt 77 + neu 26) → **6,09 € pro Anmeldung** |
+| Verkäufe Traumteam | 0 (ThriveCart 21.11.: nur Gelände-Produkte) |
+| Live-Quote seit 14./15.11. | 35 von 57 Terminen (61 %), keine 0-%-Abbrüche, 16 bis 75 % |
+| Angebotsklicks gesamt | 10 (neu: Eva 98 %) |
+
+**Ohne Südamerika + Button oben (ab 20.11. 10:10):** 98,13 €, 102 Seitenaufrufe, 14 Anmeldungen = **14 % Opt-in, 7,01 € pro Anmeldung** (Zwischenstand 21.11.: 15 %). Pro Anzeige: Interessen Gesucht 5/50 (10 %), Interessen Vertrauen 4/16 (25 %), Broad Gesucht 3/34 (9 %), Broad Vertrauen 2/2. CPM 12 bis 14 € (vorher ca. 10 €). Beide Gruppen noch in der Lernphase (Interessen 8, Broad 5 Conversions).
