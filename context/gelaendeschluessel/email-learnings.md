@@ -262,3 +262,10 @@ Deine Anika
 - **Die Fachgebiete blieben drin** (Akupunktur, Ernährungsberaterin, Paddocktrail), obwohl ich sie gestrichen hatte, und „ein unschlagbares Team … zu machen" blieb in ihrer Formulierung
 - **Fotos mitten in der Mail** (Anika reitet den Friesen durchs Wasser) und unter der Signatur
 - Volltext aller fünf Varianten: `outputs/gelaende-check/auslieferungsmails.md` (Abschnitt „Variante KALT")
+
+### Nachfass-Mail Angebotsklickerinnen Traumteam (Anikas Endfassung 23.11.2026)
+- Einstieg „Hey {{contact.first_name}}“ statt „Hallo“.
+- Frage begründet mit Verbesserungs-Absicht („Ich will meine Programme immer weiter verbessern und sie für euch genau so zusammenstellen, wie ihr sie braucht.“) statt nackter Frage. Macht die Mail zur Feedback-Bitte, nicht zum Verkaufsversuch.
+- Einwand-Liste endet offen mit „Oder ein ganz anderer Grund?“.
+- Schluss mit Wertschätzung („Deine Antwort ist für mich Gold wert …“) statt „Antworte mir einfach mit ein, zwei Sätzen“.
+- Keine Gesprächs-Einladung (siehe mail-texterin/wissen.md).
