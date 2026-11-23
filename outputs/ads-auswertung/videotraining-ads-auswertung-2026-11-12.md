@@ -360,3 +360,6 @@ Neue Kampagne Verteilung gesamt: Interessen Gesucht 58 % (61,46 €, 108 Aufrufe
 | Angebotsklicks gesamt | 10 (neu: Eva 98 %) |
 
 **Ohne Südamerika + Button oben (ab 20.11. 10:10):** 98,13 €, 102 Seitenaufrufe, 14 Anmeldungen = **14 % Opt-in, 7,01 € pro Anmeldung** (Zwischenstand 21.11.: 15 %). Pro Anzeige: Interessen Gesucht 5/50 (10 %), Interessen Vertrauen 4/16 (25 %), Broad Gesucht 3/34 (9 %), Broad Vertrauen 2/2. CPM 12 bis 14 € (vorher ca. 10 €). Beide Gruppen noch in der Lernphase (Interessen 8, Broad 5 Conversions).
+
+## 23.11.2026, ca. 7:30: Ads pausiert (Endstand Sandbox)
+Beide Kampagnen pausiert (per API bestätigt). Alt 421,88 € / 76 Meta-Leads, neu 257,97 € / 29 Meta-Leads = **679,85 €**, ca. 106 Anmeldungen, **0 Verkäufe netto** (Steffi erstattet). Grund: Engpass nach dem Angebotsklick (10 Klicks). Nächste Schritte: Feedback-Mail an 7 Angebotsklickerinnen, Mentorinnen-Termin 24.11., Angebotsseite gegen Einwand „allein umsetzbar?“ schärfen, Neustart nur mit Interessen + Vertrauen-Motiv.
