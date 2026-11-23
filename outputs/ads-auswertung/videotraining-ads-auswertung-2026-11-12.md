@@ -363,3 +363,7 @@ Neue Kampagne Verteilung gesamt: Interessen Gesucht 58 % (61,46 €, 108 Aufrufe
 
 ## 23.11.2026, ca. 7:30: Ads pausiert (Endstand Sandbox)
 Beide Kampagnen pausiert (per API bestätigt). Alt 421,88 € / 76 Meta-Leads, neu 257,97 € / 29 Meta-Leads = **679,85 €**, ca. 106 Anmeldungen, **0 Verkäufe netto** (Steffi erstattet). Grund: Engpass nach dem Angebotsklick (10 Klicks). Nächste Schritte: Feedback-Mail an 7 Angebotsklickerinnen, Mentorinnen-Termin 24.11., Angebotsseite gegen Einwand „allein umsetzbar?“ schärfen, Neustart nur mit Interessen + Vertrauen-Motiv.
+
+## 23.11.2026: Nachtrag Verkauf aus den Ads
+
+Kirsten (Ads-Anmeldung, Videotraining am 22.11.) hat nach einem kurzen Telefonat mit Anika das Traumteam-Programm gekauft, dazu wöchentlichen Online-Unterricht. Endstand Sandbox damit: 679,85 € Werbung, ca. 106 Anmeldungen, **1 Verkauf netto** (417,65 € netto fürs Programm, Unterricht zusätzlich). Learning: Der Abschluss kam über ein persönliches Gespräch.
