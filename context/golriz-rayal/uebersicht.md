@@ -195,3 +195,11 @@ Anikas Hinweis (21.11.2026): Schon im „Hier starten"-Video schafft Golriz Prob
 - Optional: Verlosung eines Programmplatzes oder Gutscheins unter den Zuschauerinnen der Aufwärmvideos.
 
 ⚠️ Abgleich mit bestehenden Regeln: keine erfundenen Kundenfälle (nur echte wie in Video 6), Gelände-Testimonials nur fürs Gelände, Formulierungen erst als Vorschlag zeigen.
+
+## Story-Beobachtung (täglich)
+
+Geplante Aufgabe „Golriz-Story beobachten" (täglich 11:00, Claude in Chrome). Pro Tag eine Datei in `stories/` mit Text 1:1, Design und Auswertung.
+
+| Datum | Slides | Thema | Datei |
+| ----- | ------ | ----- | ----- |
+| 23.11.2026 | 10 | Storyselling Hero geschlossen, Willkommen für neue Kundinnen, Teaser „Elite Circle" nur auf Einladung („Birkin Bag meiner Programme") | `stories/2026-11-23.md` |
