@@ -226,3 +226,6 @@ Quelle und Volltexte: `context/golriz-rayal/uebersicht.md` und `context/golriz-r
 - Übertrag aufs Gelände: Kern-Einwand „allein umsetzbar?" mit „erster Schritt mit mir, die nächsten allein" auflösen.
 - ⭐ **Erstes Aufwärm-Video/erste Mail = Problembewusstsein + „warum es bisher nicht geklappt hat"** (Anika, 21.11.2026). Golriz: Kontrast-Hook → eine einzige Ursache → falscher Hebel, den alle versuchen (Reichweite) vs. der Hebel, den man selbst beeinflussen kann → versteckte Ursache mit eigener Geschichte → Beweis gegen den größten Einwand → Fallhöhe. Schuld nie bei der Leserin, Kontrolle aber zurück zu ihr.
 - Jede weitere Folge räumt mit **einem falschen Glaubenssatz** auf (Muster-Analyse Video für Video in `context/golriz-rayal/uebersicht.md`, Abschnitt 1b).
+
+### Nachfass-Mails: keine Gesprächs-Einladung (Anika, 23.11.26)
+Persönliche Nachfass-Mails an Angebotsklickerinnen NICHT mit „lass uns telefonieren / Zielgespräch“ anbieten („da hat doch keiner bock drauf“). Stattdessen einfache Frage nach dem Grund mit Antwort-Aufforderung per Mail. Vorlage: `outputs/backend-mails/traumteam-angebotsklicker-nachfass.md`.
