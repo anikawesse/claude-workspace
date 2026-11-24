@@ -229,3 +229,11 @@ Quelle und Volltexte: `context/golriz-rayal/uebersicht.md` und `context/golriz-r
 
 ### Nachfass-Mails: keine Gesprächs-Einladung (Anika, 23.11.26)
 Persönliche Nachfass-Mails an Angebotsklickerinnen NICHT mit „lass uns telefonieren / Zielgespräch“ anbieten („da hat doch keiner bock drauf“). Stattdessen einfache Frage nach dem Grund mit Antwort-Aufforderung per Mail. Vorlage: `outputs/backend-mails/traumteam-angebotsklicker-nachfass.md`.
+
+
+## Downsell-Strecken: Vorlage der letzten Strecke übernehmen (Anika, 24.11.2026)
+- Für Downsell-Mails nach einem Webinar gilt die zuletzt gelaufene Strecke aus dem Gelände-Programm (mit der Mentorin ausgearbeitet, danach keine Abmeldungen) als Vorlage: Mail 1 Szene + echter Beweis + Brücken (`outputs/webinar-gelaende/downsell-workshop-bundle-mails.md` zeigt die Anpassung), Mail 2 Testimonials + „Invest drastisch verkleinert", Mail 3 Einwand-Mail mit „nur so am Rand" + P.S., Mail 4 kurzer Last Call mit Button. Quellen: `outputs/gelaende-programm/downsell-mail-2-reworked.md`, `-3-reworked.md`, Mails 1 und 4 nur als Devine-Screenshots.
+- **Nicht mit der Tür ins Haus fallen.** Smarte Überleitungen und Brücken, Angebot erst am Ende, in Mail 1 bis 3 keine Preiszahl und keine harte Deadline. Keine Hard-Mails hintereinander.
+- **So nah wie möglich am Original anpassen**, nur Inhalte tauschen. Nicht neu erfinden.
+- **Eine Mail nach der anderen** schreiben und zeigen, erst nach Freigabe die nächste (Anika, 24.11.2026: „verbrauche nicht das ganze Nutzungsguthaben").
+- Details: `context/gelaendeschluessel/email-learnings.md`, Abschnitt „Downsell Mail 1 Workshop-Bundle".
