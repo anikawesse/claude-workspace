@@ -101,6 +101,8 @@ Routine für die wöchentlichen Live-Calls des Gelände-Programms (siehe [[proje
 
 ⚠️ Anikas Tonspur in Zoom-Transkripten oft lückenhaft (wie bei [[tiergespraech-zusammenfassungen]]).
 
+**Nachtrag 20.11.2026:** 11. Feedbackrunde 20.11. ausgewertet (nur Sabine, krank). Letzter Programm-Call Mi 25.11.2026. Anika überlegt fürs nächste Programm 14-tägige Calls mit doppelter Laufzeit.
+
 **Nachtrag 12.11.2026:** Call Mi 11.11. (19 Uhr, nur Sabine) ausgewertet; Anika führte dort ein Tiergespräch mit Number 1 in Annes Auftrag (Notiz outputs/tiergespraeche/2026-11-11-anne-ruehrer-number-1.md). Anikas Bremsvideo (Beinschluss) ist eingestellt. Sabine wünscht Jahres-Call, Anika soll sich Erinnerung setzen.
 
 **Nachtrag 06.11.2026:** 9. Feedbackrunde 06.11. ausgewertet (Sabine, Anne). Programm (12 Wochen, Start 03.09.) läuft Ende November aus; Sabine wünscht sich einen Jahres-Call. Annes Trainerin heißt Madeleine. Reihenfolge beim Ablegen beachten: erst die Lesefassung `JJJJ-MM-TT-call-transkript.md` schreiben, dann die `roh-*.txt` löschen.

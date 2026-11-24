@@ -19,6 +19,12 @@ Wörtliche Zitate, Aha-Momente, Fortschritte. Rohmaterial für Testimonials und 
 - **Andrea Schäfer (Programm-Teilnehmerin) bestätigt live im Chat:** „da bin ich ja auch ein Teilnehmer und kann das nur bestätigen, es hilft". Live-Social-Proof von einer Kundin wirkt stärker als Folien. → Testimonial-Freigabe anfragen.
 - **Anikas stärkster eigener Satz im Webinar:** „keine Landgewinnungsmentalität". Deckt sich mit Sabines Game Changer vom 11.09. („dass ich nicht irgendwo ankommen muss"). → **Zähler: 2 Quellen**, Kernbotschaft bestätigt.
 
+**Call 20.11.2026 (11. Feedbackrunde, nur Sabine):**
+
+- **Rückschlag ohne Einbruch:** Flora wollte beißen und stürmte einmal davon, Sabine: „Ich weiß mich mittlerweile auch zu wehren“, am nächsten Tag hielt sie Flora mit dem Dually. → Zeigt, dass schwierige Tage sie nicht mehr aus der Bahn werfen; gut für „Rückschläge gehören dazu“-Content.
+- **Freies Zirkeln im Trab** erstmals kurz geklappt, „ein Anfang, da kann man drauf aufbauen“.
+- **Susanne (aus der Gruppe, laut Sabine):** war **20 Minuten mit Beach Boy draußen**. Zur Einordnung: Im September blockierte Beach Boy noch, wenn Susanne ihn ins Gelände führen wollte, bei der Stallkollegin ging er problemlos mit. Wortlaut des Gruppen-Beitrags fehlt noch, für ein Testimonial direkt bei Susanne abholen.
+
 **Call 11.11.2026 (10. Feedbackrunde, nur Sabine):**
 
 - **Erster Galopp im Gelände, und sie blieb oben:** Flora schoss los, als ein Hund auf sie zurannte. Sabine: „Nicht runterfallen, geh in einen leichten Sitz“, und sie hatte sie schnell wieder. Im Nachhinein: „Eigentlich war es schön, sie ist schön durchgesprungen.“ Ihr Stallbesitzer: „Jetzt bist du ja wieder ein Stück weiter.“ → Starker Beleg zum Kern-Gegner „Losreißen und Durchgehen“: Es kann passieren, aber sie behält die Kontrolle.
@@ -168,6 +174,14 @@ Wiederkehrende Praxisfragen = Content-Ideen und Kurs-Lücken. Bei Wiederholung Z
 - **Sicherheit vom Boden in den Sattel** (M. Joost): „Zu Fuß klappt alles sehr gut. Wie transportiert man diese Sicherheit in den Sattel?" → Reit-Angle, passt zu „95 % der Strategien gelten auch beim Reiten".
 - **Trecker-Nuancen:** nur wenn er steht, nicht beim Vorbeifahren (Nina); Eisenbahn; Kastenwagen reicht beim Friesen (JG). → Content-Idee: „Stehender Trecker vs. fahrender Trecker".
 - **Wunsch nach Unterlagen** („Unterlagen von heute? Nicht nur die Links", iPhone Babs) + mehrfach Probleme mit dem Drive-Link zum Notfallkoffer. → VIP-Paket fest ans Ende der Q&A, Koffer über eine einfache eigene Seite + Mail.
+
+**Call 20.11.2026:**
+
+- **Call-Format fürs nächste Programm:** Anika überlegt, statt wöchentlich alle zwei Wochen bei doppelter Laufzeit zu callen; Sabine findet eine größere Runde netter („wir sitzen ja jetzt auch schon wieder alleine hier“). → Zusammen mit der dünnen Teilnahme seit Oktober ein klares Signal, das Format für die nächste Runde zu überdenken.
+- **Pferd spürt die Verfassung der Besitzerin** (Sabine krank, Flora „hat das wohl schon gemerkt“): Alltagsbeobachtung, die gut zur Energie-Botschaft aus Phase 1 passt.
+- **Notfall-Rückruf:** Sabine will, dass Flora auf Zuruf anhält, auch von hinten, als Absicherung fürs Gelände. → Konkreter Wunsch, passt zum Baustein „Pferdemagnet“ beziehungsweise Freiarbeit.
+- **Langzügel im Gelände?** (Sabine nie gewagt, Anika: fragiler im Handling) → kleine FAQ.
+- **Zirzensik und Touchierpunkte** (spanischer Schritt, Kompliment, Knien): großes Interesse bei Sabine, sie wünscht sich sogar ein Buch dazu. → Cross-sell Handarbeitsprogramm.
 
 **Call 11.11.2026:**
 
