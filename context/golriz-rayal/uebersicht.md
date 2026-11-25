@@ -204,3 +204,4 @@ Geplante Aufgabe „Golriz-Story beobachten" (täglich 11:00, Claude in Chrome).
 | ----- | ------ | ----- | ----- |
 | 23.11.2026 | 10 | Storyselling Hero geschlossen, Willkommen für neue Kundinnen, Teaser „Elite Circle" nur auf Einladung („Birkin Bag meiner Programme") | `stories/2026-11-23.md` |
 | 24.11.2026 | 11 (1 neu) | Gleiche Story wie 23.11., neu: Slide 11 „Behalte deine DMs im Blick", Einladung zum Elite Scaling Circle in den nächsten 24h | `stories/2026-11-24.md` |
+| 25.11.2026 | 2 (neu) | Neue Story: kostenloses Live-Training „6 Voices Best of the Best Sales-Storyideen" Freitag in Telegram (Count-me-in-Sticker), plus geteilter Beitrag „WTF IS BLACK WEEK?" | `stories/2026-11-25.md` |
