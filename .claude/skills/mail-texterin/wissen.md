@@ -237,3 +237,9 @@ Persönliche Nachfass-Mails an Angebotsklickerinnen NICHT mit „lass uns telefo
 - **So nah wie möglich am Original anpassen**, nur Inhalte tauschen. Nicht neu erfinden.
 - **Eine Mail nach der anderen** schreiben und zeigen, erst nach Freigabe die nächste (Anika, 24.11.2026: „verbrauche nicht das ganze Nutzungsguthaben").
 - Details: `context/gelaendeschluessel/email-learnings.md`, Abschnitt „Downsell Mail 1 Workshop-Bundle".
+
+## Wunschkundin-Frame (Anika, 27.11.2026)
+Vor jedem Text lesen: `outputs/avatar/avatar-tina.md` Abschnitt 14. Macherin/Umsetzerin ansprechen, Pain kurz anerkennen und nicht suhlen, Ton weich und warm (grüner, alternativer, empathischer Typ, keine tough-unternehmerische Sprache). Selektion klar, aber freundlich mit „weil“.
+
+## Anikas Warum und USP (27.11.2026)
+Größter Wert **Unabhängigkeit**: Schülerin wird unabhängig von Stall, Reitlehrerin, Ratschlägen von außen und zur Expertin für ihr eigenes Pferd (Memory „Anikas Warum: Unabhängigkeit“, `outputs/story-themen/story-themen-ideen.md`). Regelmäßig einbauen. Beim Tierarzt nicht „unabhängig“ sagen, sondern „du erkennst, wann dein Pferd Hilfe braucht“.

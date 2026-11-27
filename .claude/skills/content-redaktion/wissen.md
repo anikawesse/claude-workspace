@@ -1194,3 +1194,42 @@ Anika bekommt kaum Kommentare auf Reels. Deshalb steht der Codewort-CTA ab jetzt
 - ⚠️ Bildvorrat: MAHZNgkiBVg und MAHZNppE3Ns zeigen beide Anika auf dem Rappen (Friese) und laufen am 07. und 09.12. Für den nächsten Batch andere Motive nehmen. Situationsfotos (Brücke, Waldrand, Stallgasse) fehlen weiter im Ordner „Portrait“.
 - Box-Fit-Schätzung: Texte mit 113 bis 117 Zeichen brachen nur in 3 Zeilen um (geschätzt 4). Grenze für 4 Zeilen eher bei ca. 120 Zeichen ansetzen.
 - Werkzeug: `ops.js` im Scratchpad erzeugt pro Seite die edit-design-Operationen (Bild, Text, Kasten) aus einer JSON mit Slides. Spart viel Tipparbeit, lohnt sich als festes Skript unter `scripts/`, wenn Anika das möchte.
+
+## Cart-Close-Story: Vorlage die Anika 1:1 übernommen hat (26.11.2026)
+Quelle: `outputs/webinar-gelaende/story-26-11-2026-quinto-cart-close.md` (Quinto-Geschichte, Gelände-Programm).
+- **Aufbau:** Länge ist KEINE feste Regel (7 Slides war nur Anikas Wunsch für diese Story), ein neugierig machender Hook, EINE Storyline (nicht mehrere Fälle mischen), ein CTA nur auf der letzten Slide (Link-Sticker, „Ich lade dich ein“).
+- **Brücken:** jede Slide endet so, dass die nächste gelesen werden muss („Es begann mit einem Anruf.“, „Das Schlimmste daran:“, „Es ist gut gegangen. Gerade so.“).
+- **Stoff:** Geschichten dürfen auch erfunden sein (Anika 26.11.2026), Hauptsache sie holen die Zielgruppe ab; erfundene Teile beim Liefern kennzeichnen. Hier war es Anikas eigene echte Geschichte aus dem Workshop-Deck (`outputs/webinar-gelaende/folientext-brandstiftung-quinto.md`), nichts dazuerfunden. Nur die Übergangssätze sind neu.
+- **Ton:** kurze Sätze, Szene in Gegenwart, kein KI-Sprech, keine Gedankenstriche, keine Erklärfloskeln. Pointe zum Produkt erst auf der letzten Slide.
+- **Vorgehen:** erst 3 Storyline-Optionen mit Hook zeigen (Einwand-Story, Zukunfts-Story, eigene Geschichte), Anika wählt, dann ausschreiben.
+- **Alle weiteren Cart-Close-Stories** nach diesem Muster bauen. Echte Kundinnen-Transformationen nur mit Freigabe nennen und nie erfundene als echte Kundin ausgeben (Sabine-Variante vom 25.11. ohne Namen).
+
+### Instagram-Rückblick 27.11.2026 (KW 48, Daten 18.11. bis 26.11.)
+
+- **Top 3 nach Aufrufen:** „Fit genug fürs Gelände“ (20.11., Einzel-Reel) 14.642 Aufrufe, 5 Speicherungen; Reel ohne Caption (22.11.) 11.285; Test-Reel-Gruppe „Junges Pferd am lockeren Strick“ (23.11.) Gewinner 10.600, zweite Variante 8.478 mit 9 Speicherungen und 3 Teilungen.
+- **Starke Gruppen:** „junges Pferd am lockeren Strick“ (vier von sechs Varianten über 6.000), „Pferd am Boden fit fürs Gelände“ (Gewinner 7.614), „Koppeltor“ (5.438), „Grasstreifen/Koppel“ (4.594). Schwach: Gruppen mit „Schlüssel“-CTA (max. 2.069) und die Gruppe „Führen ohne hart zu werden“ (max. 2.664).
+- **Beobachtung (erste Datenlage, noch nicht belastbar):** Alltagsnahe Führ- und Koppelsituationen (Strick, Koppeltor, Gras) und der Check „Ist mein Pferd fit genug?“ tragen am meisten. Die meisten Reels haben 0 Kommentare, Feed-Posts (Foto/Karussell) holen nur 650 bis 890 Aufrufe, aber 2 bis 4 Kommentare. Gewinner-Varianten sind nicht immer die mit den meisten Speicherungen/Teilungen (Grasstreifen: Variante 2 hatte 4 Speicherungen und 4 Teilungen bei 4.214 Aufrufen). Beim Auswählen für Feed/Ads auch auf Speicherungen und Teilungen schauen.
+- Die Abfrage liefert nur Beiträge ab 18.11., ein Vergleich mit den Wochen davor war nicht möglich.
+
+## Wunschkundin-Frame (Anika, 27.11.2026)
+Vor jedem Text lesen: `outputs/avatar/avatar-tina.md` Abschnitt 14. Macherin/Umsetzerin ansprechen, Pain kurz anerkennen und nicht suhlen, Ton weich und warm (grüner, alternativer, empathischer Typ, keine tough-unternehmerische Sprache). Selektion klar, aber freundlich mit „weil“.
+
+## Story-Regeln und Themenspeicher (Anika, 27.11.2026)
+Volltext und Ideen: `outputs/story-themen/story-themen-ideen.md`. Challenge-Impulse von Golriz: `context/golriz-rayal/challenge-impulse.md`.
+- Story ist **kein Tagebuch**: Aktuelles ok, aber immer mit Brücke zum Produkt.
+- **Immer auf Sales geframed**, aber nicht jede Story bietet das Programm an. Oft indirekt über Autorität, Beweis, Einwand, Wunschkundin.
+- **USP und Warum immer wieder zeigen.** Autoritäts-Liste: Erfahrung, Ausbildung, Background, Warum, Visionen, Struggles, Sprache, Hobbys, Vorlieben, Werte, Humor.
+- Wunschkundin-Frame (`outputs/avatar/avatar-tina.md` Abschnitt 14): Macherin ohne Ausreden, Selektion klar, deutlich und freundlich (Anika bestätigt).
+- **Warum des Produkts (Golriz-Impuls 27.11.2026):** Leitfrage „Wie macht mein Produkt meine Kundinnen erfolgreicher?" statt „Wie mache ich mehr Umsatz?". Menschen müssen die **Bedeutung** hinter dem Produkt verstehen, sonst heißt es „kein Geld". Darum Storytelling und Werte zeigen. Sammlung: `outputs/story-themen/story-themen-ideen.md` Abschnitt „Warum-Sammlung".
+- **Fortlaufende Ideenliste:** Die tägliche Golriz-Story-Analyse ergänzt neue Themen und Kniffe unten in `outputs/story-themen/story-themen-ideen.md` („Fortlaufende Ideenliste aus Golriz' Stories").
+
+## Anikas Warum und USP (27.11.2026)
+Größter Wert **Unabhängigkeit**: Schülerin wird unabhängig von Stall, Reitlehrerin, Ratschlägen von außen und zur Expertin für ihr eigenes Pferd (Memory „Anikas Warum: Unabhängigkeit“, `outputs/story-themen/story-themen-ideen.md`). Regelmäßig einbauen. Beim Tierarzt nicht „unabhängig“ sagen, sondern „du erkennst, wann dein Pferd Hilfe braucht“.
+- **Mini-Produkte in Stories (Anika, 27.11.2026):** Nur **Offenstallplaner** und **Futterfahrplan**, nicht Gespensterecke. Kein Nebenbei-Satz: auch hier Hook, Storyline, CTA. Thema vorher abholen, im CTA pitchen. Themen Gelände, Verlassmensch und Traumteam (Jungpferd, Auto-Webinar) greifen ineinander. CTA passend zur Story wählen.
+
+## Anikas Stories auslesen und lernen (27.11.2026)
+Anika sagt Bescheid, wenn ihre Story fertig ist. Dann liest Claude sie über **Claude in Chrome** aus (Tab öffnen: `https://www.instagram.com/stories/anikas_pferdeakademie/`), speichert sie in `outputs/story-themen/anikas-stories/JJJJ-MM-TT.md` und vergleicht sie mit dem eigenen Entwurf: Was hat sie gepostet, was weggelassen, was umformuliert. Daraus Learnings ableiten und hier festhalten.
+- **Hintergründe und Design macht Anika selbst:** bei ihren Stories nur den Text auswerten, Hintergründe nicht bewerten (bei Golriz bleibt das Design Teil der Analyse).
+- Tochter Sophia war am 27.11.2026 im Reitplatz-Video zu sehen (auf dem Schimmel). Für die Sophia-Reihe vermerkt: schon gezeigt.
+- Technik: erste Slide nicht überspringen (nach dem Laden 2 Sekunden warten, dann zoomen), pro Slide ein einzelnes ArrowRight, Segmente oben zählen.
+- Erstes Learning (27.11.2026): kürzer, Produktsprache („geländesicher", „Kopfkino leiser"), echte Fotos und Videos, Einwand mit freundlichem Grund statt „Das verstehe ich", Teaser ohne Sticker und ohne Druck. Details: `outputs/story-themen/anikas-stories/2026-11-27.md`.

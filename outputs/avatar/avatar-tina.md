@@ -303,3 +303,33 @@ Prime-Time **abends ab ca. 20 Uhr** (nach Stall/Familie), **Wochenend-Vormittage
 
 **6. Vergleich mit anderen als stiller Trigger.**
 Sieht andere scheinbar mühelos ("deren Sitz wirkt locker") und fühlt sich klein/neidisch, zieht sich dann zurück ODER überkompensiert mit Ehrgeiz. → In Content den Vergleichsdruck entlasten ("jede tickt anders, dein Weg zählt"), nie Vergleich als Druckmittel einsetzen.
+
+---
+
+## 14. Wunschkundin-Frame fürs Marketing (Anika, 27.11.2026, gilt für ALLE Chats)
+
+Gelernt von Golriz Rayal (Frames = Selektion, nicht zu viel Pain-Marketing, sonst zieht man Opfer an). Auf Anikas Welt übertragen:
+
+**Anikas Wunschkundin in ihren Worten**
+- **Macherin und Umsetzerin:** setzt selbstständig um, ist motiviert.
+- **Hängt nicht tief im Schmerz** und fühlt sich dadurch nicht gelähmt.
+- **Viel „grüner Anteil":** eher alternativ, Yoga, gesunde Ernährung, ein bisschen softer. **Keine toughen Unternehmerinnen.**
+- **Auch Führungskräfte** sind dabei.
+- **Kopfkino** gehört dazu und ist klar.
+- **Nett, freundlich, empathisch** und kümmert sich um ihr Pferd.
+
+**Folgen für Ansprache (Ableitung von Claude, von Anika noch nicht bestätigt)**
+- **Pain kurz anerkennen, nicht darin suhlen.** Ein Satz Verständnis, dann sofort Richtung Handlung und Zielbild.
+- **Auf Tun ansprechen:** kleine Schritte, Übung, „probier es aus", statt „du Arme".
+- **Ton weich, warm, freundlich.** Kein harter, dominanter Ton wie bei Golriz. Selektion läuft über klare Aussagen mit „weil", nicht über Härte.
+- **Wer nicht passt (weich gesagt):** wer das Pferd von jemand anderem „fertig machen" lassen will oder nicht selbst üben mag.
+- **Keine Dauer-Dramatik.** Das Katastrophenbild (z. B. Quinto) gezielt und selten einsetzen, nicht als Dauerton.
+- **Bilder und Wörter:** Natur, Ruhe, Verbindung, Fürsorge fürs Pferd passen. Tough-Unternehmerinnen-Sprache („skalieren", „Hustle") nicht.
+
+**Ergänzung 27.11.2026 (Anika, Antworten auf Claudes Fragen)**
+- **Die Macherin ist eine Facette von Tina,** keine zweite Gruppe. Gemeint ist: Tina ist wirklich motiviert, etwas umzusetzen.
+- **Im Pferdebereich heißt Macherin: keine Ausreden.** Sie sucht nicht nach Gründen, warum es gerade nicht geht. Ist der Reitplatz matschig, übt sie auf dem Hof. Ist es im Sommer heiß, trainiert sie abends. **Egal welche Jahreszeit (Insekten, Winter), sie findet einen Weg, mit ihrem Pferd voranzukommen.**
+- **Gegenbild (Anikas Beobachtung):** Kundinnen, die sagen „jetzt sind so viele Insekten“ oder „jetzt ist Winter“.
+- **Katastrophenbilder (z. B. Quinto):** ab und zu einsetzen, aber **nicht darin suhlen.**
+- **Selektion sagt Anika klar:** Wenn jemand nicht zu ihr passt, sagt sie es deutlich und nicht nur angedeutet. (Wortlaut im Diktat unklar, Claudes Lesart: klar und trotzdem freundlich. Noch bestätigen lassen.)
+- **Content-Ansatz daraus:** Geschichten und Aussagen, in denen Kundinnen trotz Wetter, Jahreszeit oder Matsch einen Weg finden. Kleine Schritte, die immer gehen (Hof, Abend, 5 Minuten).

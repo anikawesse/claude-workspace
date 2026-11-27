@@ -209,3 +209,9 @@ Volltext: `reference/meta-ads-guide-2027-speedscaling.md`.
 
 ### Test: Headline Videotraining-Anmeldeseite (16.–19.11.26)
 Headline von Traumbild („Verlassteam … frei überallhin folgen") auf Alltags-Ergebnis („ruhig und fein von dir führen lässt. Und dir später sogar frei überallhin folgt.") umgestellt. Ergebnis nach ca. 190 Seitenaufrufen: Opt-in 12 % statt 13 %, kein Effekt. Learning: Bei kaltem Ads-Traffic auf WebinarKit-Seiten ist die Headline-Nuance nicht der Engpass. Zuerst Aufbau prüfen (Button im ersten Handy-Bildschirm, keine Verweise auf fremde Inhalte) und die Traffic-Qualität (Länder). Danach erst Versprechen testen, dann aber mit deutlich anderem Winkel, nicht mit einer Variante desselben Versprechens.
+
+## Wunschkundin-Frame (Anika, 27.11.2026)
+Vor jedem Text lesen: `outputs/avatar/avatar-tina.md` Abschnitt 14. Macherin/Umsetzerin ansprechen, Pain kurz anerkennen und nicht suhlen, Ton weich und warm (grüner, alternativer, empathischer Typ, keine tough-unternehmerische Sprache). Selektion klar, aber freundlich mit „weil“.
+
+## Anikas Warum und USP (27.11.2026)
+Größter Wert **Unabhängigkeit**: Schülerin wird unabhängig von Stall, Reitlehrerin, Ratschlägen von außen und zur Expertin für ihr eigenes Pferd (Memory „Anikas Warum: Unabhängigkeit“, `outputs/story-themen/story-themen-ideen.md`). Regelmäßig einbauen. Beim Tierarzt nicht „unabhängig“ sagen, sondern „du erkennst, wann dein Pferd Hilfe braucht“.
