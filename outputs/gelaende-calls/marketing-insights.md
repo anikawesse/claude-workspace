@@ -19,6 +19,14 @@ Wörtliche Zitate, Aha-Momente, Fortschritte. Rohmaterial für Testimonials und 
 - **Andrea Schäfer (Programm-Teilnehmerin) bestätigt live im Chat:** „da bin ich ja auch ein Teilnehmer und kann das nur bestätigen, es hilft". Live-Social-Proof von einer Kundin wirkt stärker als Folien. → Testimonial-Freigabe anfragen.
 - **Anikas stärkster eigener Satz im Webinar:** „keine Landgewinnungsmentalität". Deckt sich mit Sabines Game Changer vom 11.09. („dass ich nicht irgendwo ankommen muss"). → **Zähler: 2 Quellen**, Kernbotschaft bestätigt.
 
+**Call 25.11.2026 (12. Feedbackrunde, letzter Call laut Plan, Sabine + Anne):**
+
+- **Erfolgsinterview Sabine (nach dem Call aufgezeichnet):** komplett mit Zitaten nach Einsatzzweck in `outputs/gelaende-calls/erfolgsinterviews.md`. Stärkste Stelle: „Wenn ich dann neben mir merkte, da regen sich 880 Kilo auf […] dann ist sie gleich wahrscheinlich wieder weg. Und dann war sie weg. Und das hat sich jetzt definitiv geändert.“
+- **Sabine über den ersten Gelände-Galopp:** „Das fand ich auch schon irre, dass das so geklappt hat.“ Draußen hatte sie sich bisher nie getraut, „weil ich dann eben nicht wusste, was draußen passiert“. → Starkes Vorher-nachher-Zitat für das Versprechen „jede Gelände-Situation souverän meistern“.
+- **Sabine zum Programmende:** „Genau, das muss ich jetzt einfach umsetzen. Und in einem Jahr sieht es dann schon wieder anders aus. Dann habe ich wieder 5.000 Fragen.“ Dann seien sie draußen „nicht nur ungewollt, sondern wirklich gezielt“ am Galoppieren. → Zeigt, dass sie nach 12 Wochen ohne offene Fragen selbstständig weitermacht.
+- **Entspannter Spaziergang trotz Gegenverkehr** (Sabine): Viele Leute mit Hunden, mit Pferden und auch Reiter kamen ihnen entgegen, und es blieb entspannt.
+- **Anne über Number 1 in der Freiarbeit:** „Er fühlt sich sehr wohl, das sieht man irgendwie.“ Anika sah im Video, dass er sie bewusst anschaut und Kontakt aufnimmt.
+
 **Call 20.11.2026 (11. Feedbackrunde, nur Sabine):**
 
 - **Rückschlag ohne Einbruch:** Flora wollte beißen und stürmte einmal davon, Sabine: „Ich weiß mich mittlerweile auch zu wehren“, am nächsten Tag hielt sie Flora mit dem Dually. → Zeigt, dass schwierige Tage sie nicht mehr aus der Bahn werfen; gut für „Rückschläge gehören dazu“-Content.
@@ -107,6 +115,10 @@ Zweifel und Blockaden. Häufungen markieren → Kandidaten für die 3 Einwand-Co
 - **Garantie als Kaufhürde** (Corina): „Wenn ich nach 14 Tagen keine Verbesserung im Gelände merke, bekomme ich wirklich ohne weiteres das komplette Geld zurück?" → Garantie gehört klar und früh in Pitch + Verkaufsmails.
 - **„Angst vor dem Winter"** (Simone mit Tari, Losreißer, Unterstützungsband angerissen): Die Jahreszeit (dunkel, glatt, weniger Bewegung) ist ein echter Angst-Verstärker. → Saison-Winkel für Oktober–Dezember.
 
+**Call 25.11.2026:**
+
+- **„Körperlich schaffe ich das sowieso nicht“** (Aussage der Person an der Longe ⚠️, vermutlich Annes Trainerin, als Number 1 sich losriss): Gegen ein losstürmendes Pferd kommt man mit Kraft nicht an. Annes Unsicherheit dahinter: War Loslassen richtig? → Einwand-Kandidat „Ich bin zu schwach, mein Pferd zu halten“. Die Antwort im Webinar: Es geht nicht um Kraft, sondern darum, das Losreißen gar nicht erst entstehen zu lassen (Orientierung, Stress früh erkennen).
+
 **Call 06.11.2026:**
 
 - **„Liegt es am bekannten Gelände oder vertraut sie mir?"** (Sabine): Die Sorge, dass der Fortschritt in fremdem Terrain nicht hält. Anikas Antwort: „Das kannst du nicht trennen, das ist immer beides", Gruselstellen haben nichts mit fehlendem Vertrauen zu tun. → Starker Einwand- und Content-Winkel („Mein Pferd vertraut mir doch, warum hat es trotzdem Angst vor dieser Stelle?").
@@ -174,6 +186,12 @@ Wiederkehrende Praxisfragen = Content-Ideen und Kurs-Lücken. Bei Wiederholung Z
 - **Sicherheit vom Boden in den Sattel** (M. Joost): „Zu Fuß klappt alles sehr gut. Wie transportiert man diese Sicherheit in den Sattel?" → Reit-Angle, passt zu „95 % der Strategien gelten auch beim Reiten".
 - **Trecker-Nuancen:** nur wenn er steht, nicht beim Vorbeifahren (Nina); Eisenbahn; Kastenwagen reicht beim Friesen (JG). → Content-Idee: „Stehender Trecker vs. fahrender Trecker".
 - **Wunsch nach Unterlagen** („Unterlagen von heute? Nicht nur die Links", iPhone Babs) + mehrfach Probleme mit dem Drive-Link zum Notfallkoffer. → VIP-Paket fest ans Ende der Q&A, Koffer über eine einfache eigene Seite + Mail.
+
+**Call 25.11.2026:**
+
+- **Festhalten oder loslassen, wenn das Pferd sich losreißt?** (Anne, nach dem 21.10. zum zweiten Mal eine Frage zum Moment des Losreißens) Anika: Loslassen war hier scheinbar das einzig Mögliche. Danach bewusst Pause oder Lob, sobald er sich wieder gut benimmt, um die Lernatmosphäre ins Positive zu holen. → **Zähler „Was tun im Moment des Losreißens“: 2×.** Content-Idee: „Losgerissen, und jetzt? Die ersten 2 Minuten danach“.
+- **Videos kommen nicht an:** Annes Videos vom 06.11. erreichten Anika erst am 18.11. (schon am 06.11. kamen sie während des Calls nicht an). → Für die nächste Runde einen festen, einfachen Upload-Weg festlegen.
+- **Freiarbeit als Anschluss-Thema:** Anne startet mit dem Freiarbeitskurs, Sabine fragt nach freiem Zirkeln, Galopp frei und Travers an der Hand. → Am Programmende ist die Freiarbeit bzw. Handarbeit das natürliche nächste Produkt (Cross-sell Freiarbeits- und Handarbeitskurs).
 
 **Call 20.11.2026:**
 
@@ -280,6 +298,10 @@ Abweichungen vom Avatar + Original-Wording der Kundinnen.
 - **Reiten ist ein großes Thema:** mehrere Fragen zum Ausritt (M. Joost, Lea, iPhone Babs). Anika selbst: Teilnehmerinnen haben sie vom Reit-Angle „überzeugt".
 - **Einzugsgebiet noch breiter als DACH:** Schweiz, Österreich, Ungarn, England, Frankreich, Mallorca, Ägypten (Begrüßungsrunde).
 - **Original-Wording neu:** „Gespenster sind schlimm", „ich war total abgemeldet", „klotzt sich fest", „Losreißer", „wie ein Ochs vorm Berg" (Anika), „Kastenwagen reicht schon".
+
+**Call 25.11.2026 (12. Feedbackrunde, letzter Call laut Plan):**
+
+- **Bis zum Schluss aktiv dabei waren Sabine und Anne:** Sabine (geht in dreieinhalb Jahren in Rente) mit ihrer 6-jährigen Noriker-Stute passt genau auf Tina. Anne mit dem 18-jährigen Haflinger mit Arthrose weicht ab: kein junges Pferd, sondern ein erfahrenes, das sich losreißt. → Das Programm trägt auch bei älteren Pferden, Tina bleibt aber der Kern.
 
 **Call 02.10.2026 (4. Feedbackrunde):**
 

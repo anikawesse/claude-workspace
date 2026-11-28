@@ -24,10 +24,12 @@ Werte einen wöchentlichen Live-Call des Gelände-Programms aus. Zwei Ziele: (1)
    ```
    Fehlt `GELAENDE_DOC_WEBAPP_URL` in `scripts\.env`, ist das Apps-Script noch nicht deployed → Anika auf die Einbau-Anleitung in `scripts/google-doc-call-notizen.gs` hinweisen (Doc öffnen → Erweiterungen → Apps Script, wie bei der Ads-Tabelle).
 
-6. **Marketing-Insights ergänzen** (`outputs/gelaende-calls/marketing-insights.md`), neueste oben, immer mit Datum:
+6. **Erfolgsinterviews** (Testimonial-Aufnahmen nach einem Call) 1:1 in `transkripte/` sichern und die Zitate nach Einsatzzweck in `outputs/gelaende-calls/erfolgsinterviews.md` sammeln.
+
+7. **Marketing-Insights ergänzen** (`outputs/gelaende-calls/marketing-insights.md`), neueste oben, immer mit Datum:
    - **O-Töne & Erfolge:** wörtliche Zitate + Aha-Momente (Name, Pferd, Kontext). Nur echte Aussagen, nie geglättet erfinden.
    - **Einwände & Ängste:** Zweifel und Blockaden, besonders „online/alleine umsetzbar?" (Tinas Kern-Einwand). Häufungen markieren → Kandidaten für die 3 Einwand-Content-Blöcke im Webinar.
    - **Häufige Fragen & Themen:** wiederkehrende Praxisfragen als Content-/Reel-Ideen und Kurs-Lücken; bei Wiederholung Zähler hochsetzen.
    - **Tina-Abgleich:** Abweichungen vom Avatar + Original-Wording der Kundinnen.
 
-7. **Kurzbericht an Anika:** Welche Kundinnen besprochen wurden (1 Zeile je Kundin), was im Doc aktualisiert wurde (mit Doc-Link), und die 2-3 stärksten Marketing-Takeaways des Calls (z.B. „dieses Zitat wäre ein Testimonial", „dieser Einwand kam zum 3. Mal → Webinar-Block"). Keine Fixes an Webinar/Salespage direkt vornehmen — Verwertung schlägt Claude nur vor.
+8. **Kurzbericht an Anika:** Welche Kundinnen besprochen wurden (1 Zeile je Kundin), was im Doc aktualisiert wurde (mit Doc-Link), und die 2-3 stärksten Marketing-Takeaways des Calls (z.B. „dieses Zitat wäre ein Testimonial", „dieser Einwand kam zum 3. Mal → Webinar-Block"). Keine Fixes an Webinar/Salespage direkt vornehmen — Verwertung schlägt Claude nur vor.

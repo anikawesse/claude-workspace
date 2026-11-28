@@ -71,9 +71,10 @@ Pitch-Start 21:12 (43 anwesend), Preis und Links um 21:40 (~30 anwesend, Peak wa
 - **Gelände-Programm (549 €), Stand 24.11. (Verkäufe vom 23.11., ThriveCart):**
   - **2 Käufe, beide Einmalzahlung 549 € brutto = je 461,34 € netto (MwSt 87,66 €), gesamt 922,68 € netto.**
   - Simone Banghard (organisch, auch VIP-Käuferin), 23.11. um 17:55. Laut Zoom bis zum Ende dabei (166 Min).
-  - Kristina Dörschel (**Ads**, angemeldet 18.11.), 23.11. um 19:28. Laut Zoom nur 42 Min live dabei (Abgang 19:44), kaufte trotzdem am Folgetag.
-  - **1 Gesprächstermin gebucht:** Beatrice Skazel (klickte die Sales-Mail am 22.11. um 22:30, war 172 Min im Workshop). Gespräche schlossen historisch fast immer ab (Aug 4 von 4).
-  - Prognose war 2 bis 3 Käufe, tatsächlich 2 (plus 1 offenes Gespräch). Cart läuft noch bis 26.11. Mitternacht.
+  - Kristina Dörschel (**Ads**, angemeldet 18.11.), 23.11. um 19:28. Hat bis zum Ende geschaut (eigene Aussage im Telefonat am 26.11.). Der Zoom-Bericht zeigte nur 42 Min (Abgang 19:44), das war falsch erfasst, vermutlich Geräte- oder Verbindungswechsel.
+  - **1 Gesprächstermin gebucht:** Beatrice Skazel (klickte die Sales-Mail am 22.11. um 22:30, war 172 Min im Workshop). Gespräche schlossen historisch fast immer ab (Aug 4 von 4). **Gespräch am 26.11. geführt, Beatrice ist im Programm dabei** (3. Käuferin). Zahlungsart und Nettobetrag beim Cart-Close in ThriveCart prüfen.
+  - **2. Gespräch am 25.11.:** Judith Zacharias, überlegt noch, ob sie ins Programm einsteigt (Stand 26.11.). Beim Cart-Close prüfen, ob sie gekauft hat.
+  - Prognose war 2 bis 3 Käufe, Stand 26.11. tatsächlich 3 (Simone, Kristina, Beatrice) plus 1 offenes Gespräch (Judith). Die Wirtschaftlichkeit unten ist noch der Stand mit 2 Käufen. Cart läuft noch bis 26.11. Mitternacht.
   - Zwischenstand Wirtschaftlichkeit (mit VIP 107,28 € netto): Umsatz 1.029,96 € netto gegen 902,94 € Ad-Spend = grob **+127 €**, Gesamt-ROAS 1,14, Ad-ROAS 0,58 (nur Ads-Umsatz 522,64 €). Pitch zu Kauf bisher 2 von 43 = 4,7 %, Live zu Kauf 2 von 70 = 2,9 %.
 
 ## O-Töne und Einwände aus dem Chat (fürs Marketing)

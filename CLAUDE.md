@@ -86,7 +86,7 @@ Beispiel: `/implement plans/2026-01-28-wettbewerbs-analyse-command.md`
 
 **Zweck:** Wöchentlichen Live-Call des Gelände-Programms auswerten.
 
-Liest das Zoom-Transkript (.vtt vom Desktop, optional Pfad als Argument), aktualisiert die Kundinnen-Übersicht in `outputs/gelaende-calls/kundinnen-uebersicht.md`, pusht sie via `scripts/gelaende-call-doc-update.ps1` ins Google Doc „Gelände-Programm — Call-Notizen Kundinnen" und sammelt Marketing-Insights (O-Töne, Einwände, häufige Fragen, Tina-Abgleich) in `outputs/gelaende-calls/marketing-insights.md`. Details im Command selbst.
+Liest das Zoom-Transkript (.vtt vom Desktop, optional Pfad als Argument), aktualisiert die Kundinnen-Übersicht in `outputs/gelaende-calls/kundinnen-uebersicht.md`, pusht sie via `scripts/gelaende-call-doc-update.ps1` ins Google Doc „Gelände-Programm — Call-Notizen Kundinnen" und sammelt Marketing-Insights (O-Töne, Einwände, häufige Fragen, Tina-Abgleich) in `outputs/gelaende-calls/marketing-insights.md`. Erfolgsinterviews (Testimonials) landen mit Zitaten nach Einsatzzweck in `outputs/gelaende-calls/erfolgsinterviews.md`. Details im Command selbst.
 
 ---
 

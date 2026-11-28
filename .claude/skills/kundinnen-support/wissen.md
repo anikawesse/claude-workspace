@@ -101,6 +101,8 @@ Routine für die wöchentlichen Live-Calls des Gelände-Programms (siehe [[proje
 
 ⚠️ Anikas Tonspur in Zoom-Transkripten oft lückenhaft (wie bei [[tiergespraech-zusammenfassungen]]).
 
+**Nachtrag 26.11.2026:** 12. Feedbackrunde Mi 25.11. (letzter Call laut Plan, Anne + Sabine) ausgewertet. Der „20 Minuten draußen“-Gruppenbeitrag war von **Susanne** (Anika, 20.11.), zwischen 11.11. und 20.11. gab es keinen Call. ⚠️ Lektion: Steckbrief prüfen, bevor ich im Tina-Abgleich etwas über Alter oder Pferd behaupte (Flora ist 6, nicht alt).
+
 **Nachtrag 20.11.2026:** 11. Feedbackrunde 20.11. ausgewertet (nur Sabine, krank). Letzter Programm-Call Mi 25.11.2026. Anika überlegt fürs nächste Programm 14-tägige Calls mit doppelter Laufzeit.
 
 **Nachtrag 12.11.2026:** Call Mi 11.11. (19 Uhr, nur Sabine) ausgewertet; Anika führte dort ein Tiergespräch mit Number 1 in Annes Auftrag (Notiz outputs/tiergespraeche/2026-11-11-anne-ruehrer-number-1.md). Anikas Bremsvideo (Beinschluss) ist eingestellt. Sabine wünscht Jahres-Call, Anika soll sich Erinnerung setzen.
