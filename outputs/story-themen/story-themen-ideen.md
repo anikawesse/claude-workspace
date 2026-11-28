@@ -148,11 +148,21 @@ Leitfrage: **Wie macht mein Produkt meine Kundinnen erfolgreicher?** (nicht: wie
 1. Was verändert das Gelände-Programm im Leben der Kundin? (Teil beantwortet: Kundin wird unabhängig und zur Expertin für ihr Pferd, siehe „Anikas Stoff“. Konkrete Ergebnisse im Gelände noch ergänzen)
 2. Warum habe ich es erschaffen? (Anika ergänzt. Bisher bekannt: eigene Erfahrung, vor dem Pferd gesessen und geheult, kaum vom Hof gekommen)
 3. Welche Werte stecken dahinter und warum ist mir wichtig, das mitzugeben? (Antwort: **Unabhängigkeit**, eigene Erfahrung, siehe „Anikas Stoff“. Außerdem liebevoll, aber konsequent)
+**Warum Gelände-Programm (Anika 28.11.2026):** Sie ist auf **Freizeitreiterinnen** spezialisiert. Fast alle wünschen sich, irgendwann mit ihrem Pferd ins Gelände zu gehen (erst spazieren, die meisten wollen ausreiten), das ist der **sehnlichste Wunsch.** Aber: kein 10-kg-Hund an der Leine, sondern ein 600-kg-Pferd daneben oder darunter, das kann **richtig gefährlich werden** (Anikas Wort: „mordgefährlich“). Viele wissen nicht, welche **Voraussetzungen** erfüllt sein sollten, probieren es trotzdem: bei vielen klappt es, bei manchen **eskaliert** es. Dazu **Notfallstrategien** und: **Dreh- und Angelpunkt ist die Reiterin selbst, ihre Emotionen und ihr Nervensystem** (regulieren können). **Abgrenzung:** Die Geschichte „auf dem Boden vor dem Pferd geheult, kaum vom Hof gekommen“ gehört zum **Gelände-Schlüssel**, nicht zum Programm. Entwurf: `outputs/webinar-gelaende/story-28-11-2026-warum-gelaende-programm.md`.
 4. Welche Geschichte öffnet die Bedeutung am besten? (aus 1 bis 3 ableiten, dann als Story-Reihe bauen)
 Wirkung auf Stories: Jede Story darf die Bedeutung hinter dem Produkt zeigen, nicht nur den Nutzen. Sonst kommt „ist mir zu teuer" statt „ich habe den Wert nicht verstanden".
 
 ## Fortlaufende Ideenliste aus Golriz' Stories
 Die geplante Aufgabe „Golriz-Story beobachten" ergänzt hier **täglich** neue Themen und Kniffe aus ihrer Story, übersetzt auf Anika. Neueste oben. Quelle je Eintrag: `context/golriz-rayal/stories/JJJJ-MM-TT.md`.
+
+### 28.11.2026
+- **SOLD-OUT-Stempel als Knall-Moment (28.11.):** Roter Stempel „SOLD OUT" auf dem Programm-Banner, „AUSGEBUCHT" als erste Slide. 🔗 Anika: wenn das Gelände-Programm oder ein Workshop voll ist, ein klares „Ausgebucht"-Bild, nur wenn es stimmt.
+- **Zeitstempel unter dem Beweis (28.11.):** „Einladung: 20:30 Uhr / Zusage: 21:30 Uhr" in zwei kleinen Kästen unter der Kundinnen-Nachricht. 🔗 Anika: „Einladung nach dem Workshop, Zusage eine Stunde später" (echte Nachricht, Einverständnis, ohne Name).
+- **Humor-Schluss „komplett offtopic" (28.11.):** Nach dem Verkaufsblock Screenshot aus dem Alltag (Kalender „Backstreet Boys, 25.06.2027"). 🔗 Anika: privater Moment, z. B. Kalender-Eintrag „Pferdemesse" oder Stallnotiz, passt zu Hobbys/Vorlieben.
+- **Leitwort „Macherin" durchziehen (28.11.):** „Sie sind: JA, MACHEN WIR TYPEN!", „Appell an alle Macherinnen", „Ich bin eine Macherin 💃". 🔗 Anika: „Egal ob Stall oder Alltag: Ich bin eine Macherin." als Wunschkundin-Frame, freundlich im Ton.
+- **Lehrsatz-Grafik in zwei Zeilen (28.11.):** „GRÜBELN bringt KOPFWEH. MACHEN bringt ERGEBNISSE." 🔗 Anika: „Zweifeln hält dich am Boden. Üben bringt dich ins Gelände." in der blauen/ruhigen Grafik.
+- **Ergebnis „Dank X raus aus Y" (28.11.):** „Dank Storyselling Hero raus aus der Kleinunternehmerregelung 🚀". 🔗 Anika: „Dank Gelände-Programm endlich wieder entspannt raus aus dem Hof" mit echter Nachricht.
+- **Link-Sticker mit englischem Kurztext + Emojis (28.11.):** „BEST DECISION 🤝🚀👑", „I WANT THAT TOO 🔥". 🔗 Anika: „Ja, ich will das auch 🐴" im eigenen Ton.
 
 ### 27.11.2026
 - **Zahl als Hook, Auflösung zum Lehrsatz (27.11.):** „42.000 Euro in 2 Tagen" → „nichts mit Verkaufsskills" → „Wenn du Menschen erfolgreich machst, musst du nie wieder verkaufen." 🔗 Anika: Reihe mit echtem Ergebnis (z. B. „Drei Reiterinnen haben diese Woche …") und Lehrsatz zum Warum, gleiche Dramaturgie, weicherer Ton.
