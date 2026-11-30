@@ -100,45 +100,57 @@ h1{font-size:34px;font-weight:900;line-height:1.18;color:var(--black);letter-spa
    Zeiten immer mit +01:00 (Winterzeit, Dezember) bzw. +02:00 (Sommerzeit)
    ========================================================= */
 var CONFIG = {
-  ABLAUF: "2026-12-20T23:59:00+01:00",   // danach sperrt sich die Seite
-  ZOOM_LINK: "",                          // Webinar-Link, leer = Button bleibt versteckt
+  ABLAUF: "2026-12-17T23:59:59+01:00",   // Cart-Close: Do 17.12. um Mitternacht, danach sperrt sich die Seite
+  ZOOM_LINK: "https://us06web.zoom.us/j/86467997677?pwd=aPIQsNCYJY9jacVruPbem3iU6pD4rV.1",   // Webinar-Link (13.12.)
   WEITER_LINK: "",                        // Link auf der "beendet"-Seite, leer = kein Button
   VIDEOS: [
     {
       tag: "Montag", ab: "2026-12-07T07:00:00+01:00",
-      titel: "Willkommen: Das erwartet dich diese Woche",
+      titel: "Willkommen zum Aufwärmkurs",
       text: "Ich zeige dir kurz, was in den nächsten Tagen kommt und wie du am meisten daraus mitnimmst.",
-      vimeo: "", tipp: ""
+      vimeo: "1251218126?h=52f11a2336", tipp: ""
+    },
+    {
+      tag: "Montag", ab: "2026-12-07T07:00:00+01:00",
+      titel: "Das musst du wissen",
+      text: "Für wen dieser Aufwärmkurs gemacht ist und für wen nicht. Klar gesagt und mit Begründung.",
+      vimeo: "1251227683?h=2057d44900", tipp: ""
     },
     {
       tag: "Dienstag", ab: "2026-12-08T07:00:00+01:00",
-      titel: "So hältst du dein Pferd vom Grasfressen ab",
-      text: "Eine einfache Anleitung für deinen nächsten Spaziergang. Dein Pferd lernt dabei, bei dir zu bleiben, auch wenn es am Wegesrand Gras gibt.",
-      vimeo: "", tipp: "Probiere es heute bei deinem Pferd aus und achte darauf, wann es zu dir schaut."
+      titel: "Losreißen ist nur ein Symptom",
+      text: "Warum das Losreißen nur das Symptom ist und was wirklich dahintersteckt.",
+      vimeo: "1251239259?h=1691ba7686", tipp: ""
     },
     {
       tag: "Mittwoch", ab: "2026-12-09T07:00:00+01:00",
-      titel: "Der Löschanker: Kopfkino stoppen",
-      text: "Mit einem kleinen Handgriff schickst du Horrorbilder aus deinem Kopf, bevor sie sich auf dein Pferd übertragen.",
-      vimeo: "", tipp: "Übe den Löschanker heute einmal bewusst im Alltag, nicht erst im Gelände."
+      titel: "Vertrauen aufbauen",
+      text: "Wie du die Verbindung zu deinem Pferd aufbaust, damit es dich als Sicherheitsanker sieht.",
+      vimeo: "1251294976?h=65a3b836ab", tipp: ""
     },
     {
       tag: "Donnerstag", ab: "2026-12-10T07:00:00+01:00",
-      titel: "Der Tor-Moment: Dein Pferd entscheidet sich für dich",
-      text: "Ein kleiner Moment am Tor zeigt dir, wer gerade die Führung hat und wie dein Pferd lernt, sich an dir zu orientieren.",
-      vimeo: "", tipp: "Beobachte beim nächsten Tor oder Gatter, wohin dein Pferd zuerst schaut."
+      titel: "Stress erkennen",
+      text: "Woran du früh erkennst, dass dein Pferd unter Stress steht, bevor es eskaliert.",
+      vimeo: "1251322368?h=e4138add47", tipp: ""
     },
     {
       tag: "Freitag", ab: "2026-12-11T07:00:00+01:00",
-      titel: "Feinste Hilfen: Weniger tun, mehr bewirken",
-      text: "Dein Pferd reagiert schon auf kleinste Signale, wenn du weißt, wann und wie du sie gibst.",
-      vimeo: "", tipp: "Gib heute ein Signal bewusst nur halb so stark wie sonst und schau, was passiert."
+      titel: "Feine Führung",
+      text: "Wie du dein Pferd mit feinen Signalen führst und es sich an dir orientiert.",
+      vimeo: "1251309659?h=dd60cccbc9", tipp: ""
     },
     {
       tag: "Samstag", ab: "2026-12-12T07:00:00+01:00",
       titel: "Freiarbeit: Dein Pferd folgt dir wie ein Hund",
       text: "Du gibst Raum frei und nimmst Raum ein. So baust du die Vertrauensbasis, auf der dein Pferd draußen bei dir bleibt.",
-      vimeo: "", tipp: ""
+      vimeo: "1251331512?h=29d0ea9d4d", tipp: ""
+    },
+    {
+      tag: "Samstag", ab: "2026-12-12T07:00:00+01:00",
+      titel: "So hältst du dein Pferd vom Grasfressen ab",
+      text: "Eine einfache Anleitung für deinen nächsten Spaziergang, damit dein Pferd auch am Wegesrand bei dir bleibt.",
+      vimeo: "945788524?h=c961123101", tipp: ""
     }
   ]
 };
@@ -184,7 +196,7 @@ var CONFIG = {
         html += '<p class="card-text">' + v.text + '</p>';
         html += '<div class="video">';
         if (v.vimeo) {
-          html += '<iframe src="https://player.vimeo.com/video/' + v.vimeo + '?dnt=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>';
+          html += '<iframe src="https://player.vimeo.com/video/' + v.vimeo + (v.vimeo.indexOf("?") > -1 ? "&" : "?") + 'dnt=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>';
         } else {
           html += '<div class="video-ph">Video folgt in Kürze</div>';
         }
