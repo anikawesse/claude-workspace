@@ -368,3 +368,7 @@ Beide Kampagnen pausiert (per API bestätigt). Alt 421,88 € / 76 Meta-Leads, n
 
 Kirsten (Ads-Anmeldung, Videotraining am 22.11.) hat nach einem kurzen Telefonat mit Anika das Traumteam-Programm gekauft, dazu wöchentlichen Online-Unterricht. Endstand Sandbox damit: 679,85 € Werbung, ca. 106 Anmeldungen, **1 Verkauf netto** (417,65 € netto fürs Programm, Unterricht zusätzlich). Learning: Der Abschluss kam über ein persönliches Gespräch.
 Online-Unterricht: 85 € brutto pro Woche = 71,43 € netto. Restlücke 262,20 € → nach 4 Stunden ist der Ads-Test im Plus, danach ca. 310 € netto pro Monat zusätzlich.
+
+## 30.11.2026: Kirsten abgesprungen
+
+Kirsten hat doch nicht gebucht, ihrem Mann war es zu teuer. Endstand Sandbox wieder: 679,85 € Werbung, ca. 106 Anmeldungen, **0 Verkäufe netto**.

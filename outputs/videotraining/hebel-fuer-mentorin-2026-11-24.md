@@ -8,7 +8,7 @@ Funnel: ca. 700 Seitenaufrufe → 97 Anmeldungen (13 %) → ca. 57 live (60 %) �
 2. **Mehr bis zum Angebot halten (35 % der Live-Zuschauerinnen).** WebinarKit-Abbruchkurve ansehen, an Ausstiegsstellen kürzen/Hook; Angebot früher ankündigen oder Training kürzen (fast alle am Handy); Salesmails evtl. schon ab 50 % statt 75 % Zuschauzeit.
 3. **Opt-in auf 20 % (jetzt 12–15 %).** Südamerika raus (erster Effekt 15 %), Creatives auf Basis „Interessen Vertrauen“ (zeitweise 28 %). Wirkt erst richtig, wenn 1 und 2 besser verkaufen.
 
-**Endstand 23.11. (Ads pausiert):** 679,85 € Werbung, ca. 106 Anmeldungen (6,40 €), Live-Quote zuletzt 61 %, 10 Angebotsklicks, 1 Verkauf netto: Kirsten (Ads, Webinar 22.11.) nach Telefonat, Programm 417,65 € netto + Online-Unterricht 85 €/Woche → Ads-Test nach 4 Stunden im Plus.
+**Endstand 23.11. (Ads pausiert):** 679,85 € Werbung, ca. 106 Anmeldungen (6,40 €), Live-Quote zuletzt 61 %, 10 Angebotsklicks, 0 Verkäufe netto. Kirsten (Ads, Webinar 22.11.) wollte nach Telefonat Programm + Online-Unterricht buchen, ist am 30.11. abgesprungen („Mann fand es zu teuer“).
 
 Reihenfolge: 1 → 2 → 3. Kleine Fallzahlen, Richtung klar, Prozente können sich verschieben.
 
