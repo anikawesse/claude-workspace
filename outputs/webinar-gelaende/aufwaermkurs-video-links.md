@@ -14,5 +14,5 @@ Gras-Video: 945788524 / h=c961123101 (alt, aus dem ManyChat-Freebie)
 Freiarbeit: 1251331512 / h=29d0ea9d4d
 
 ## Aufbau in der Seite (Stand 30.11.2026)
-Mo 07.12.: 1 Willkommen + 2 Das musst du wissen · Di 08.12.: Losreißen ist nur ein Symptom · Mi 09.12.: Vertrauen aufbauen · Do 10.12.: Stress erkennen · Fr 11.12.: Feine Führung · Sa 12.12.: Freiarbeit + Gras-Video · So 13.12.: Webinar.
+Ab sofort (seit 01.12.): 1 Willkommen + 2 Das musst du wissen. Die übrigen sind in der Seite sichtbar, aber gesperrt (Teaser): Di 08.12.: Losreißen ist nur ein Symptom · Mi 09.12.: Vertrauensaufbau · Do 10.12.: Fähigkeit souveräne Pferdefrau (Stress erkennen) · Fr 11.12.: Voraussetzungen fürs Gelände (Feine Führung) · Sa 12.12.: Gras-Video + Freiarbeit · So 13.12.: Workshop. (Stand 01.12.2026)
 „Du selbst" und „Löschanker" sind raus (nicht aufgenommen). Titel/Texte der Kacheln sind Entwürfe, nur die Titel kommen von Anika.
