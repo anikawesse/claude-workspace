@@ -66,11 +66,11 @@ h1{font-size:34px;font-weight:900;line-height:1.18;color:var(--black);letter-spa
   <div class="hero">
     <div class="badge">Aufwärmkurs</div>
     <h1>Entspannt ins Gelände</h1>
-    <p class="sub">6 Tage, in denen dein Pferd lernt, sich mehr an dir zu orientieren.</p>
+    <p class="sub">6 Tage, in denen dein Pferd lernt, sich mehr an dir zu orientieren und du dein Kopfkino leiser drehst.</p>
   </div>
 
   <div class="intro">
-    <p><strong>So funktioniert es:</strong> Jeden Morgen um 7 Uhr wird das nächste Video freigeschaltet. Du bekommst dazu eine kurze Mail von mir.</p>
+    <p><strong>So funktioniert es:</strong> Jeden Morgen um 7 Uhr wird das nächste Video freigeschaltet.</p>
     <p>Jedes Video dauert nur wenige Minuten. Probiere den kleinen Schritt aus und beobachte dein Pferd dabei. Mehr brauchst du nicht.</p>
   </div>
 
@@ -105,51 +105,51 @@ var CONFIG = {
   WEITER_LINK: "",                        // Link auf der "beendet"-Seite, leer = kein Button
   VIDEOS: [
     {
-      tag: "Montag", ab: "2026-12-07T07:00:00+01:00",
+      tag: "Montag", ab: "2026-12-01T00:00:00+01:00",
       titel: "Willkommen zum Aufwärmkurs",
-      text: "Ich zeige dir kurz, was in den nächsten Tagen kommt und wie du am meisten daraus mitnimmst.",
+      text: "",
       vimeo: "1251218126?h=52f11a2336", tipp: ""
     },
     {
-      tag: "Montag", ab: "2026-12-07T07:00:00+01:00",
+      tag: "Montag", ab: "2026-12-01T00:00:00+01:00",
       titel: "Das musst du wissen",
-      text: "Für wen dieser Aufwärmkurs gemacht ist und für wen nicht. Klar gesagt und mit Begründung.",
+      text: "",
       vimeo: "1251227683?h=2057d44900", tipp: ""
     },
     {
       tag: "Dienstag", ab: "2026-12-08T07:00:00+01:00",
-      titel: "Losreißen ist nur ein Symptom",
-      text: "Warum das Losreißen nur das Symptom ist und was wirklich dahintersteckt.",
+      titel: "Losreißen ist nur ein Symptom. Hier kommt die wahre Ursache dahinter.",
+      text: "",
       vimeo: "1251239259?h=1691ba7686", tipp: ""
     },
     {
       tag: "Mittwoch", ab: "2026-12-09T07:00:00+01:00",
-      titel: "Vertrauen aufbauen",
-      text: "Wie du die Verbindung zu deinem Pferd aufbaust, damit es dich als Sicherheitsanker sieht.",
+      titel: "So funktioniert Vertrauensaufbau beim Pferd.",
+      text: "",
       vimeo: "1251294976?h=65a3b836ab", tipp: ""
     },
     {
       tag: "Donnerstag", ab: "2026-12-10T07:00:00+01:00",
-      titel: "Stress erkennen",
-      text: "Woran du früh erkennst, dass dein Pferd unter Stress steht, bevor es eskaliert.",
+      titel: "Diese Fähigkeit musst du beherrschen, wenn du eine souveräne Pferdefrau sein möchtest.",
+      text: "",
       vimeo: "1251322368?h=e4138add47", tipp: ""
     },
     {
       tag: "Freitag", ab: "2026-12-11T07:00:00+01:00",
-      titel: "Feine Führung",
-      text: "Wie du dein Pferd mit feinen Signalen führst und es sich an dir orientiert.",
+      titel: "Diese Voraussetzung solltest du und dein Pferd mitbringen, um ins Gelände zu gehen.",
+      text: "",
       vimeo: "1251309659?h=dd60cccbc9", tipp: ""
     },
     {
       tag: "Samstag", ab: "2026-12-12T07:00:00+01:00",
-      titel: "Freiarbeit: Dein Pferd folgt dir wie ein Hund",
-      text: "Du gibst Raum frei und nimmst Raum ein. So baust du die Vertrauensbasis, auf der dein Pferd draußen bei dir bleibt.",
+      titel: "Mit dieser Geheimwaffe mache ich mir NIE wieder Sorgen ums Losreißen.",
+      text: "",
       vimeo: "1251331512?h=29d0ea9d4d", tipp: ""
     },
     {
       tag: "Samstag", ab: "2026-12-12T07:00:00+01:00",
-      titel: "So hältst du dein Pferd vom Grasfressen ab",
-      text: "Eine einfache Anleitung für deinen nächsten Spaziergang, damit dein Pferd auch am Wegesrand bei dir bleibt.",
+      titel: "So hältst du dein Pferd elegant vom Grasfressen ab, ohne am Strick zu ziehen.",
+      text: "",
       vimeo: "945788524?h=c961123101", tipp: ""
     }
   ]
@@ -193,7 +193,7 @@ var CONFIG = {
       html += '<div class="card' + (open ? "" : " is-locked") + '">';
       html += '<div class="card-head"><div class="num">' + (i + 1) + '</div><div><div class="card-day">' + v.tag + '</div><h2>' + v.titel + '</h2></div></div>';
       if (open) {
-        html += '<p class="card-text">' + v.text + '</p>';
+        if (v.text) html += '<p class="card-text">' + v.text + '</p>';
         html += '<div class="video">';
         if (v.vimeo) {
           html += '<iframe src="https://player.vimeo.com/video/' + v.vimeo + (v.vimeo.indexOf("?") > -1 ? "&" : "?") + 'dnt=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>';
@@ -203,7 +203,7 @@ var CONFIG = {
         html += '</div>';
         if (v.tipp) html += '<div class="tip"><strong>Dein kleiner Schritt:</strong> ' + v.tipp + '</div>';
       } else {
-        html += '<div class="lock">Dieses Video wird freigeschaltet am ' + v.tag + ', ' + fmt(v.ab).replace(",", " um") + ' Uhr<span>Du bekommst dazu eine Mail von mir.</span></div>';
+        html += '<div class="lock">Dieses Video wird freigeschaltet am ' + v.tag + ', ' + fmt(v.ab).replace(",", " um") + ' Uhr</div>';
       }
       html += '</div>';
     });
