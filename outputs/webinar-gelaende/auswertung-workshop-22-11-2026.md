@@ -74,7 +74,10 @@ Pitch-Start 21:12 (43 anwesend), Preis und Links um 21:40 (~30 anwesend, Peak wa
   - Kristina Dörschel (**Ads**, angemeldet 18.11.), 23.11. um 19:28. Hat bis zum Ende geschaut (eigene Aussage im Telefonat am 26.11.). Der Zoom-Bericht zeigte nur 42 Min (Abgang 19:44), das war falsch erfasst, vermutlich Geräte- oder Verbindungswechsel.
   - **1 Gesprächstermin gebucht:** Beatrice Skazel (klickte die Sales-Mail am 22.11. um 22:30, war 172 Min im Workshop). Gespräche schlossen historisch fast immer ab (Aug 4 von 4). **Gespräch am 26.11. geführt, Beatrice ist im Programm dabei** (3. Käuferin). Zahlungsart und Nettobetrag beim Cart-Close in ThriveCart prüfen.
   - **2. Gespräch am 25.11.:** Judith Zacharias, überlegt noch, ob sie ins Programm einsteigt (Stand 26.11.). Beim Cart-Close prüfen, ob sie gekauft hat.
-  - Prognose war 2 bis 3 Käufe, Stand 26.11. tatsächlich 3 (Simone, Kristina, Beatrice) plus 1 offenes Gespräch (Judith). Die Wirtschaftlichkeit unten ist noch der Stand mit 2 Käufen. Cart läuft noch bis 26.11. Mitternacht.
+  - **ENDSTAND nach Cart-Close (geprüft 01.12. in ThriveCart):** 3 Käufe, alle Einmalzahlung, 1.384,02 € netto. Beatrice Skazel kaufte am 26.11. (549 €, **Ads**, angemeldet 16.11.). Judith Zacharias (organisch, kam übers Gelände-Quiz) hat nicht gekauft. Gespräche: 2 gebucht, 1 gekauft.
+  - **Checkout-Aufrufe Verkaufsphase 22. bis 26.11.: 15** (4 / 6 / 1 / 2 / 2) → 3 Bestellungen = 20 % Checkout-Conversion. Am 21.11. gab es 3 weitere Aufrufe vor dem Workshop (vermutlich Tests), die nicht mitgezählt sind.
+  - **Wirtschaftlichkeit Endstand:** Umsatz 1.491,30 € netto (Programm 1.384,02 € + VIP 107,28 €) gegen 902,94 € Ad-Spend = **+588,36 €**, Gesamt-ROAS 1,65, **Ad-ROAS 1,09** (Ads-Umsatz 983,98 €), Kosten pro Ads-Verkauf 451,47 €. Live zu Kauf 3 von 70 = 4,3 %, Pitch zu Kauf 3 von 43 = 7,0 %, Anmeldung zu Kauf 3 von 178 = 1,7 %.
+  - Downsell Workshop-Bundle (199 €) läuft noch bis 02.12. Mitternacht, bis 01.12. kein Kauf. Widerrufsfrist Beatrice bis 10.12. Cart läuft noch bis 26.11. Mitternacht.
   - Zwischenstand Wirtschaftlichkeit (mit VIP 107,28 € netto): Umsatz 1.029,96 € netto gegen 902,94 € Ad-Spend = grob **+127 €**, Gesamt-ROAS 1,14, Ad-ROAS 0,58 (nur Ads-Umsatz 522,64 €). Pitch zu Kauf bisher 2 von 43 = 4,7 %, Live zu Kauf 2 von 70 = 2,9 %.
 
 ## O-Töne und Einwände aus dem Chat (fürs Marketing)
@@ -101,3 +104,37 @@ Eindeutige Zoom-Link-Klicker über alle 5 Reminder-/Live-Mails (nur „Geklickt"
 ## ⏭️ Offen
 
 - Programm-Verkäufe und Gesprächstermine nachziehen, sobald die Sales-Sequenz läuft → dann Wirtschaftlichkeit komplett.
+
+## Anikas Fazit (01.12.2026)
+
+- **Ads-Kosten** bisher am höchsten (8,52 € pro Ads-Anmeldung), Black-Friday-Zeit hat die Preise hochgetrieben.
+- **Muss besser werden: Opt-in-Quote der Ads** (10,3 % gegen 15 bis 22 % vorher). Organisch ist gut. Organisch wird mit der Zeit weniger, deshalb soll das Ads-Budget jedes Mal etwas steigen.
+- **Show-up gut.** Pitch-Anwesenheit etwas gesunken (61 %), weil das Workshop-Format länger dauert. Dafür waren die Teilnehmerinnen sehr aktiv und Anika hat viel über die Zielgruppe gelernt.
+- **Erstmals mehr Käuferinnen über Ads als organisch** (2 zu 1) und erstmals mehr Ads-Leute live (35 zu 24 Zoom-Klicker).
+- 2 Käufe ohne Gespräch, 1 mit Gespräch.
+- **Conversion-Quoten stabil oder besser** (Live zu Kauf 4,3 bis 5,0 % in Aug, Sep, Nov). Das spricht für Planbarkeit: mehr Ads-Budget plus bessere Ads-Opt-in-Quote = mehr Käufe.
+- **Planungszahl:** Ads-Umsatz pro Ads-Anmeldung 9,28 € (983,98 € / 106) gegen 8,52 € Kosten pro Ads-Anmeldung. Jede Ads-Anmeldung hat sich knapp selbst bezahlt.
+- Neu in der Excel: **VIP-Quote** (VIP-Käufe / Anmeldungen), gesamt, Ads und organisch. Nov 7,9 % (Aug 10,3 %, Sep 3,3 %, Okt 3,3 %).
+
+**Tests für die nächsten Runden:**
+- **Dezember:** Vorfreude-Mails mit Videos. Erwartung: Show-up und Conversion steigen.
+- **Januar:** Programm als Abo statt Einmalzahlung: 6 Monate je 99 €, danach monatlich kündbar (Idee aus Podcast mit Franzi). Vorher klären: Kündigungsbutton, ThriveCart-Abo, Inhalt ab Monat 7.
+- **Später (nach dem Abo-Test):** Checkout direkt in die Salespage einbetten (ThriveCart). Anika hält es für einen kleinen Hebel. Der größte Absprung liegt allerdings zwischen Salespage und Checkout (64 Besucherinnen, 15 Checkout-Aufrufe).
+
+## Verkaufsmails (ausgewertet 01.12.2026)
+
+Quelle: Devine-Exporte je Mail, `workshop-22-11-2026/salesmails/mail-1..8.csv`. Klicks = echte Klicks (Opt-out-Klicks per Uhrzeit herausgerechnet), Anikas Testadresse raus.
+
+| Mail | Versand | Empf. | Öffnung | Klicks | Abm. | Käufe danach |
+|---|---|---|---|---|---|---|
+| 1 nach Workshop | So 22.11. | 167 | 55,7 % | 14 (8,4 %) | 2 | – |
+| 2 Testimonial | Mo 23.11. früh | 166 | 46,4 % | 9 (5,4 %) | 1 | Simone, Kristina |
+| 3 Frühbucherende | Mo 23.11. abends | 149 | 41,6 % | 8 (5,4 %) | 2 | – |
+| 4 Kurseinblick | Di 24.11. | 158 | 37,3 % | 6 (3,8 %) | 2 | – |
+| 5 FAQ | Mi 25.11. | 156 | 43,6 % | 7 (4,5 %) + 2 Antworten | 1 | – |
+| 6 Einwand Ausreiten | Do 26.11. früh | 156 | 32,7 % | 1 (0,6 %) | 0 | – |
+| 7 versteckter Bonus | Do 26.11. mittags | 155 | 45,8 % | 3 (1,9 %) | 2 | – |
+| 8 Ende | Do 26.11. abends | 150 | 35,3 % | 1 (0,7 %) | 1 | – |
+
+Abmeldungen gesamt 11, Soft-Opt-outs 6. Fast jede Mail öffnet besser als im Oktober bei 40 % größerer Liste. Schwachstelle: Mail 6 (Einwand Ausreiten), nur 1 Klick (Sep 5,0 %, Okt 3,5 %). Anika lässt sie im Dezember unverändert als Test; erst wenn sie dann wieder schwach ist, Thema tauschen (z. B. Zeit-Einwand). Mail 3 erreichte 13 Kontakte nicht (Bedingung oder Versandfehler), Mail 4 dann wieder.
+Beatrice klickte in Mail 1, 3, 4, 5, 7 (5 Mails); gekauft hat sie nach dem Gespräch am 26.11., der Kauf zählt deshalb nicht zu einer Mail. Yvonne Schäl klickte in 1, 4, 5 ohne Kauf.

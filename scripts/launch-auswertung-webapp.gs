@@ -35,6 +35,11 @@
 function doPost(e) {
   try {
     const daten = JSON.parse(e.postData.contents);
+
+    // Zusatz-Aktionen (01.12.2026): Quoten-Zeilen einfuegen, Fazit-Blatt pflegen.
+    if (daten.aktion === 'quoten') return antwort(fuegeQuotenZeilenEin(daten.quoten || []));
+    if (daten.aktion === 'fazit')  return antwort(schreibeFazit(daten.fazit || {}));
+
     const launch = String(daten.launch || '').trim();
     const werte  = daten.werte || {};
     if (!launch) return antwort({ ok: false, fehler: 'Kein "launch" uebergeben (z.B. "Sep 2026").' });
@@ -58,12 +63,12 @@ function doPost(e) {
     const gesperrt = merkeGesperrteZeilen(blatt, lastRow, lastCol);
 
     // Zielspalte fuer den Launch finden
-    const kopf = blatt.getRange(kopfZeile + 1, 1, 1, Math.max(lastCol, 8)).getValues()[0];
+    // Angezeigter Text (getDisplayValues): auch eine Kopfzelle, die Google intern als
+    // Datum speichert, aber als "Nov. 2026" anzeigt, wird so gefunden.
+    const kopf = blatt.getRange(kopfZeile + 1, 1, 1, Math.max(lastCol, 8)).getDisplayValues()[0];
     let zielSpalte = -1;
     for (let s = 1; s < kopf.length; s++) {
-      if (normalisiere(String(kopf[s]).trim().toLowerCase()) === normalisiere(launch.toLowerCase())) {
-        zielSpalte = s; break;
-      }
+      if (gleicherLaunch(kopf[s], launch)) { zielSpalte = s; break; }
     }
 
     let neuAngelegt = false;
@@ -229,6 +234,141 @@ function normalisiere(s) {
   return String(s).normalize('NFD').replace(/[̀-ͯ]/g, '');
 }
 
+/** Vergleicht Launch-Namen tolerant: Gross/Klein, Umlaute, Punkte und Leerzeichen egal ("Nov. 2026" = "Nov 2026"). */
+function gleicherLaunch(a, b) {
+  const k = function (s) { return normalisiere(String(s).trim().toLowerCase()).replace(/[.\s]/g, ''); };
+  return k(a) !== '' && k(a) === k(b);
+}
+
+/** Zeilennummer (1-basiert) einer Beschriftung in Spalte A, oder -1. */
+function zeileVonLabel(blatt, label) {
+  const n = blatt.getLastRow();
+  const a = blatt.getRange(1, 1, n, 1).getValues();
+  for (let z = 0; z < a.length; z++) {
+    if (normalisiere(String(a[z][0]).trim().toLowerCase()) === normalisiere(String(label).trim().toLowerCase())) return z + 1;
+  }
+  return -1;
+}
+
+/**
+ * Fuegt Quoten-Zeilen (Formel-Zeilen, beige) ins Launch-Blatt ein, z.B. VIP-Quote.
+ * quoten = [{ label, nach, zaehler, nenner, formatVon }]
+ *   nach      = Beschriftung der Zeile, hinter der eingefuegt wird
+ *   zaehler / nenner = Beschriftungen der Zeilen fuer Zaehler und Nenner
+ *   formatVon = Beschriftung einer Zeile, deren Format (beige, %) uebernommen wird
+ * Gibt es die Zeile schon, werden nur die Formeln neu gesetzt (kein Doppeln).
+ * Formel je Launch-Spalte: =IF(N(Nenner)=0,"",Zaehler/Nenner)
+ */
+function fuegeQuotenZeilenEin(quoten) {
+  const blatt = findeLaunchBlatt();
+  if (!blatt) return { ok: false, fehler: 'Launch-Blatt nicht gefunden.' };
+  const kopfZeile = zeileVonLabel(blatt, 'Kennzahl');
+  const ergebnis = [];
+  quoten.forEach(function (q) {
+    let zeile = zeileVonLabel(blatt, q.label);
+    let neu = false;
+    if (zeile < 0) {
+      const nach = zeileVonLabel(blatt, q.nach);
+      if (nach < 0) { ergebnis.push({ label: q.label, fehler: 'Zeile nicht gefunden: ' + q.nach }); return; }
+      blatt.insertRowAfter(nach);
+      zeile = nach + 1;
+      neu = true;
+    }
+    const lastCol = blatt.getLastColumn();
+    const formatZeile = zeileVonLabel(blatt, q.formatVon || q.nach);
+    if (formatZeile > 0) blatt.getRange(formatZeile, 1, 1, lastCol).copyFormatToRange(blatt, 1, lastCol, zeile, zeile);
+    blatt.getRange(zeile, 1).setValue(q.label);
+    const zZ = zeileVonLabel(blatt, q.zaehler), nZ = zeileVonLabel(blatt, q.nenner);
+    if (zZ < 0 || nZ < 0) { ergebnis.push({ label: q.label, fehler: 'Zaehler/Nenner nicht gefunden' }); return; }
+    const kopf = blatt.getRange(kopfZeile, 1, 1, lastCol).getDisplayValues()[0];
+    let spalten = 0;
+    for (let s = 1; s < kopf.length; s++) {
+      if (String(kopf[s]).trim() === '') continue;
+      const b = spaltenBuchstabe(blatt, s);
+      const zelle = blatt.getRange(zeile, s + 1);
+      // Getestet 01.12.2026: IF mit Komma -> #ERROR!, WENN mit Semikolon -> #NAME?.
+      // Deshalb mehrere Schreibweisen probieren und die erste behalten, die rechnet.
+      const varianten = [
+        '=IF(N(' + b + nZ + ')=0;"";' + b + zZ + '/' + b + nZ + ')',
+        '=IF(N(' + b + nZ + ')=0,"",' + b + zZ + '/' + b + nZ + ')',
+        '=IFERROR(' + b + zZ + '/' + b + nZ + ';"")',
+        '=WENN(N(' + b + nZ + ')=0;"";' + b + zZ + '/' + b + nZ + ')'
+      ];
+      for (let v = 0; v < varianten.length; v++) {
+        zelle.setFormula(varianten[v]);
+        SpreadsheetApp.flush();
+        if (String(zelle.getDisplayValue()).charAt(0) !== '#') break;
+      }
+      zelle.setNumberFormat('0.0%');
+      spalten++;
+    }
+    const probe = blatt.getRange(zeile, 2);
+    ergebnis.push({ label: q.label, zeile: zeile, neu: neu, spalten: spalten,
+                    formel_B: probe.getFormula(), anzeige_B: probe.getDisplayValue() });
+  });
+  return { ok: true, quoten: ergebnis };
+}
+
+/**
+ * Pflegt das Blatt "Fazit": Kopfzeile = Zeile mit A = "Launch".
+ * fazit = { spalten: ['Launch', 'Webinar-Datum', 'Kurz-Fazit', 'Test im nächsten Durchlauf'],
+ *           zeilen: [[launch, datum, fazit, test], ...] }
+ * Fehlende Spaltenueberschriften werden angehaengt. Zeile je Launch per Spalte A
+ * gefunden (sonst unten angehaengt). null-Werte werden nicht geschrieben.
+ * Alles als Text (sonst wird "Nov 2026" zum Datum).
+ */
+function schreibeFazit(fazit) {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const blatt = ss.getSheetByName('Fazit');
+  if (!blatt) return { ok: false, fehler: 'Blatt "Fazit" nicht gefunden.' };
+  let kopfZeile = zeileVonLabel(blatt, 'Launch');
+  if (kopfZeile < 0 && fazit.neuAufbauen) {
+    // Altes Freitext-Fazit durch eine Tabelle wie in der Desktop-Excel ersetzen.
+    blatt.clear();
+    blatt.getRange(1, 1).setValue('Fazit je Launch — Gelände-Webinar').setFontWeight('bold').setFontSize(13);
+    blatt.getRange(3, 1, 1, fazit.spalten.length).setValues([fazit.spalten]).setFontWeight('bold').setBackground('#d9ead3');
+    blatt.setColumnWidth(1, 90); blatt.setColumnWidth(2, 100);
+    for (let k = 3; k <= fazit.spalten.length; k++) blatt.setColumnWidth(k, 520);
+    blatt.setFrozenRows(3);
+    kopfZeile = 3;
+  }
+  if (kopfZeile < 0) return { ok: false, fehler: 'Kopfzeile mit "Launch" nicht gefunden.' };
+  const lastCol = Math.max(blatt.getLastColumn(), (fazit.spalten || []).length);
+  const kopf = blatt.getRange(kopfZeile, 1, 1, lastCol).getDisplayValues()[0];
+  const spIndex = [];
+  (fazit.spalten || []).forEach(function (name, i) {
+    let s = -1;
+    for (let k = 0; k < kopf.length; k++) { if (normalisiere(String(kopf[k]).trim().toLowerCase()) === normalisiere(String(name).trim().toLowerCase())) { s = k; break; } }
+    if (s < 0) {
+      s = kopf.length;   // erste leere Kopfzelle, sonst hinten anhaengen
+      for (let k = 0; k < kopf.length; k++) { if (String(kopf[k]).trim() === '') { s = k; break; } }
+      const z = blatt.getRange(kopfZeile, s + 1);
+      blatt.getRange(kopfZeile, 3).copyFormatToRange(blatt, s + 1, s + 1, kopfZeile, kopfZeile);
+      z.setValue(name);
+      kopf[s] = name;
+      blatt.setColumnWidth(s + 1, 520);
+    }
+    spIndex[i] = s;
+  });
+  const geschrieben = [];
+  (fazit.zeilen || []).forEach(function (werte) {
+    let z = -1;
+    const n = blatt.getLastRow();
+    const a = blatt.getRange(1, 1, n, 1).getDisplayValues();
+    for (let k = kopfZeile; k < a.length; k++) { if (gleicherLaunch(a[k][0], werte[0])) { z = k + 1; break; } }
+    if (z < 0) {
+      z = n + 1;
+      blatt.getRange(n, 1, 1, Math.max(lastCol, spIndex.length)).copyFormatToRange(blatt, 1, Math.max(lastCol, spIndex.length), z, z);
+    }
+    werte.forEach(function (w, i) {
+      if (w === null || w === undefined) return;
+      blatt.getRange(z, spIndex[i] + 1).setNumberFormat('@').setValue(String(w)).setWrap(true).setVerticalAlignment('top');
+    });
+    geschrieben.push({ launch: werte[0], zeile: z });
+  });
+  return { ok: true, fazit: geschrieben };
+}
+
 function antwort(obj) {
   return ContentService.createTextOutput(JSON.stringify(obj))
     .setMimeType(ContentService.MimeType.JSON);
@@ -254,11 +394,11 @@ function doGet(e) {
     if (kopfZeile < 0) return antwort({ ok: false, fehler: '"Kennzahl"-Kopfzeile nicht gefunden.' });
 
     const lastCol = Math.max(blatt.getLastColumn(), 2);
-    const kopf = blatt.getRange(kopfZeile + 1, 1, 1, lastCol).getValues()[0];
+    const kopf = blatt.getRange(kopfZeile + 1, 1, 1, lastCol).getDisplayValues()[0];
     let ziel = -1;
     if (launch) {
       for (let s = 1; s < kopf.length; s++) {
-        if (normalisiere(String(kopf[s]).trim().toLowerCase()) === normalisiere(launch.toLowerCase())) { ziel = s; break; }
+        if (gleicherLaunch(kopf[s], launch)) { ziel = s; break; }
       }
     } else {
       for (let s = 1; s < kopf.length; s++) { if (String(kopf[s]).trim() !== '') ziel = s; }  // letzte befuellte

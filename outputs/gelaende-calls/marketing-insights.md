@@ -19,6 +19,13 @@ Wörtliche Zitate, Aha-Momente, Fortschritte. Rohmaterial für Testimonials und 
 - **Andrea Schäfer (Programm-Teilnehmerin) bestätigt live im Chat:** „da bin ich ja auch ein Teilnehmer und kann das nur bestätigen, es hilft". Live-Social-Proof von einer Kundin wirkt stärker als Folien. → Testimonial-Freigabe anfragen.
 - **Anikas stärkster eigener Satz im Webinar:** „keine Landgewinnungsmentalität". Deckt sich mit Sabines Game Changer vom 11.09. („dass ich nicht irgendwo ankommen muss"). → **Zähler: 2 Quellen**, Kernbotschaft bestätigt.
 
+**Onboarding Runde 2, 30.11.2026 (Beatrice, Kristina):**
+
+- **Kristina über ihr neues Kopfkino:** „Meine Tochter hat gesagt: Mama, du hast jedes Vieh geritten. Und warum geht es jetzt nicht mehr?“ → Der Kern von Phase 1: Früher mutig, nach Stürzen plötzlich blockiert.
+- **Kristina bringt es auf den Punkt:** Die Pferde kennen das Gelände seit Fohlentagen, „sodass also tatsächlich der Weg nicht das Problem ist, sondern das Problem am Strick oder im Sattel sitzt“. → Starke Zeile für Content und Webinar (das Gelände ist nicht das Problem).
+- **Erster Erfolg am Starttag** (Kristina): 500 m durchs Dorf, Jack „völlig relaxt, völlig gelassen“ hinter ihr hergetrottet. Ihr Gedanke davor: „Was soll passieren? Schlimmstenfalls drehen wir um und gehen wieder nach Hause.“
+- **Beatrice:** „Vielleicht schaffe ich das mit eurer emotionalen Unterstützung.“
+
 **Call 25.11.2026 (12. Feedbackrunde, letzter Call laut Plan, Sabine + Anne):**
 
 - **Erfolgsinterview Sabine (nach dem Call aufgezeichnet):** komplett mit Zitaten nach Einsatzzweck in `outputs/gelaende-calls/erfolgsinterviews.md`. Stärkste Stelle: „Wenn ich dann neben mir merkte, da regen sich 880 Kilo auf […] dann ist sie gleich wahrscheinlich wieder weg. Und dann war sie weg. Und das hat sich jetzt definitiv geändert.“
@@ -115,6 +122,13 @@ Zweifel und Blockaden. Häufungen markieren → Kandidaten für die 3 Einwand-Co
 - **Garantie als Kaufhürde** (Corina): „Wenn ich nach 14 Tagen keine Verbesserung im Gelände merke, bekomme ich wirklich ohne weiteres das komplette Geld zurück?" → Garantie gehört klar und früh in Pitch + Verkaufsmails.
 - **„Angst vor dem Winter"** (Simone mit Tari, Losreißer, Unterstützungsband angerissen): Die Jahreszeit (dunkel, glatt, weniger Bewegung) ist ein echter Angst-Verstärker. → Saison-Winkel für Oktober–Dezember.
 
+**Onboarding Runde 2, 30.11.2026:**
+
+- **„Ein Trainer vor Ort hat bei mir nie geklappt“** (Beatrice): Arbeit, Mittagspause, Regen am Wochenende, nur ein Round Pen, im Sommer Ekzem. Vier Monate Beritt brachten ihr für ihre eigenen Themen wenig, weil das Pony dort von den Hunden der Trainerin Sicherheit zog. → **Gegenstück zum Einwand „Ich brauche einen Trainer vor Ort“** (Steffi, Videotraining): Für viele scheitert vor Ort an Zeit und Wetter. Starkes Argument für das Online-Programm.
+- **Auf sich allein gestellt** (Beatrice): Pferd am Haus, keine Stallgemeinschaft, das souveräne Begleitpferd fällt weg. → Tinas Kern-Einwand „allein umsetzbar?“ im Alltag: Genau diese Frauen brauchen ein Programm, das sie allein umsetzen können.
+- **Sturz überträgt sich aufs andere Pferd** (Kristina): Zweimal von Carli gefallen, die Blockade sitzt jetzt bei Jack, „der hat noch nichts mit mir gemacht“. → Einwand-Kandidat „Ich weiß, dass die Angst nicht logisch ist, und trotzdem ist sie da“.
+- **Winter** (Beatrice): Wie viel kann man im Dunkeln, im Round Pen oder „auf dem Sofa“ üben? → Einwand „Jetzt im Winter lohnt sich der Start nicht“; Antwort: Phase 1 (Mentales) geht überall.
+
 **Call 25.11.2026:**
 
 - **„Körperlich schaffe ich das sowieso nicht“** (Aussage der Person an der Longe ⚠️, vermutlich Annes Trainerin, als Number 1 sich losriss): Gegen ein losstürmendes Pferd kommt man mit Kraft nicht an. Annes Unsicherheit dahinter: War Loslassen richtig? → Einwand-Kandidat „Ich bin zu schwach, mein Pferd zu halten“. Die Antwort im Webinar: Es geht nicht um Kraft, sondern darum, das Losreißen gar nicht erst entstehen zu lassen (Orientierung, Stress früh erkennen).
@@ -186,6 +200,12 @@ Wiederkehrende Praxisfragen = Content-Ideen und Kurs-Lücken. Bei Wiederholung Z
 - **Sicherheit vom Boden in den Sattel** (M. Joost): „Zu Fuß klappt alles sehr gut. Wie transportiert man diese Sicherheit in den Sattel?" → Reit-Angle, passt zu „95 % der Strategien gelten auch beim Reiten".
 - **Trecker-Nuancen:** nur wenn er steht, nicht beim Vorbeifahren (Nina); Eisenbahn; Kastenwagen reicht beim Friesen (JG). → Content-Idee: „Stehender Trecker vs. fahrender Trecker".
 - **Wunsch nach Unterlagen** („Unterlagen von heute? Nicht nur die Links", iPhone Babs) + mehrfach Probleme mit dem Drive-Link zum Notfallkoffer. → VIP-Paket fest ans Ende der Q&A, Koffer über eine einfache eigene Seite + Mail.
+
+**Onboarding Runde 2, 30.11.2026:**
+
+- **Fressen im Gelände: verbieten oder erlauben?** (Beatrice hat gelernt „im Gelände wird nicht gefressen“, sie nervte „der Spaziergang durch die Sushi-Bar“.) Anika: Fan des gezielten Fressenlassens, das fährt das Pferd runter; Pferde bewegen sich in der Natur grasend fort; Grenze: rund 90 % der Zeit beim Menschen, sonst die Abstände vergrößern. → **Zähler Gras/Fressen: 3×** (Caroline Anti-Fress-Netz, Gras-Bulldozer, jetzt Beatrice). Content-Idee: „Darf dein Pferd im Gelände fressen? Kommt drauf an.“
+- **Rechte Seite schwieriger** (Kristina, Freiarbeit mit dem 4-Jährigen): Anika: bei jungen Pferden völlig normal. → kleines FAQ fürs Jungpferde-Publikum.
+- **Alltagstrigger auf dem Dorf:** bellende Hunde am Zaun, Autos von hinten, der DHL-Bote mit 50. → Konkrete Szenen für Reels („Wenn der DHL-Bote kommt, habe ich schon Puls“).
 
 **Call 25.11.2026:**
 
@@ -298,6 +318,11 @@ Abweichungen vom Avatar + Original-Wording der Kundinnen.
 - **Reiten ist ein großes Thema:** mehrere Fragen zum Ausritt (M. Joost, Lea, iPhone Babs). Anika selbst: Teilnehmerinnen haben sie vom Reit-Angle „überzeugt".
 - **Einzugsgebiet noch breiter als DACH:** Schweiz, Österreich, Ungarn, England, Frankreich, Mallorca, Ägypten (Begrüßungsrunde).
 - **Original-Wording neu:** „Gespenster sind schlimm", „ich war total abgemeldet", „klotzt sich fest", „Losreißer", „wie ein Ochs vorm Berg" (Anika), „Kastenwagen reicht schon".
+
+**Onboarding Runde 2, 30.11.2026:**
+
+- **Kristina ist KEINE Tina** (Anika, 01.12.): Sie ist viel zu weit und selbst Trainerin. Alter (Anfang 60), Jungpferde und Kopfkino nach Stürzen passen zwar äußerlich, aber Tina ist die Freizeitreiterin, die sich das Können erst erarbeitet. Kristina ist eine erfahrene Profi-Reiterin mit einer Angst-Blockade. → Lernpunkt: Für den Tina-Abgleich zählt der Ausbildungsstand, nicht Alter und Pferd. Ihre O-Töne zum Kopfkino („Mama, du hast jedes Vieh geritten“) taugen trotzdem für Content, ihre Fachsprache und ihr Können nicht als Tina-Beispiel.
+- **Neue Facette: die Alleinkämpferin am eigenen Haus** (Beatrice, Mitte 40, berufstätig, Connemara-Pony): Sie ist erfahren (30 Jahre Pferde), hat das erste Pony aber unterschätzt („den Ponyfaktor“) und hat niemanden vor Ort. Jünger als Tina, das Thema „allein“ ist hier wörtlich zu nehmen.
 
 **Call 25.11.2026 (12. Feedbackrunde, letzter Call laut Plan):**
 

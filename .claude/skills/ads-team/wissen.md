@@ -1076,3 +1076,10 @@ Workflow „Webinar_Sales Mails Webinarkit Ads“ (Devine 7352039c-b322-4ab3-a94
 
 ### Workshop-Ads Endstand nach Anzeige (Wochenbericht 23.11.26)
 16.–22.11. Workshop 760,99 € / 85 Meta-Leads / 8,95 €. Gewinner: „Comic Losreißen“ 6,44 €, „Frau an Straße“ 7,16 €, „Kopfkino“ 7,09 €, „Comic fliegt hinterher“ 10,02 € (Workshop-Tag stark). Verbraucht: „Gesucht Losreißer“ 10,87 € (Woche 1 noch 4,18 €). Raus: „500 Freizeitreiterinnen“ 26,70 €. Seit 23.11. keine Workshop-Ausgaben mehr. Bericht: `outputs/ads-auswertung/ads-wochenbericht-2026-11-23.md`.
+
+## Google-Tabelle „Launch-Auswertung Gelände-Webinar“ per Webapp (Stand 01.12.2026)
+- Webapp (`scripts/launch-auswertung-webapp.gs`) kann jetzt zusätzlich: `aktion: "quoten"` (Formel-Zeilen einfügen, z. B. VIP-Quote) und `aktion: "fazit"` (Blatt „Fazit“ als Tabelle Launch | Datum | Kurz-Fazit | Test im nächsten Durchlauf pflegen). POST mit JSON an `LAUNCH_SHEET_WEBAPP_URL`.
+- Launch-Spalte wird über den **angezeigten** Kopftext gefunden, Punkte/Leerzeichen egal („Nov. 2026“ = „Nov 2026“). Ein als Datum gespeicherter Kopf stört nicht mehr.
+- **Formeln per Apps Script in diesem deutschen Sheet: englische Funktionsnamen + Semikolon** (`=IF(N(B12)=0;"";B49/B12)`). IF mit Komma → #ERROR!, WENN → #NAME?.
+- Neue Version bereitstellen immer über „Bereitstellungen verwalten → Stift → Neue Version“, nie „Neue Bereitstellung“ (sonst neue URL).
+- Am 01.12. gab es zwei Nov-Spalten (alte unvollständige E + volle F); Anika hat E gelöscht. Vor einem Push mit doGet prüfen, ob die Spalte nur einmal existiert.

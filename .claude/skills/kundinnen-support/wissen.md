@@ -101,6 +101,8 @@ Routine für die wöchentlichen Live-Calls des Gelände-Programms (siehe [[proje
 
 ⚠️ Anikas Tonspur in Zoom-Transkripten oft lückenhaft (wie bei [[tiergespraech-zusammenfassungen]]).
 
+**Nachtrag 01.12.2026:** **Runde 2 gestartet** (Onboarding Mo 30.11.): Beatrice Skazel (Lino, Connemara) und Kristina Doerschel (Rufname Tina, Jack = Paint, Carli = Tinker; im Transkript „Kali“). Namen hat Anika nachgeliefert, Zoom zeigt nur „Bea“ und „tina“. Runde 2 steht **im selben Doc**, alphabetisch einsortiert, mit „Runde 2, Start 30.11.2026“ im Pferd-Feld; Runde 1 bleibt stehen. Prüfzahl jetzt **11** `## `-Überschriften (10 Kundinnen + Organisatorisches). Calls Runde 2: mittwochabends, etwa 14-tägig, erster regulärer Call Mi 02.12.; dritte Neue ist **Simone Banghard** (meldet sich nicht auf Mails, fehlte beim Onboarding, eigener Abschnitt ohne Pferdeinfos). Prüfzahl damit **12** `## `-Überschriften. ⚠️ Lektion Tina-Abgleich: Kristina ist **keine** Tina, sie ist selbst Trainerin und viel zu weit (Anika). Für den Abgleich zählt der Ausbildungsstand, nicht Alter, Jungpferd oder Kopfkino.
+
 **Nachtrag 26.11.2026:** 12. Feedbackrunde Mi 25.11. (letzter Call laut Plan, Anne + Sabine) ausgewertet. Der „20 Minuten draußen“-Gruppenbeitrag war von **Susanne** (Anika, 20.11.), zwischen 11.11. und 20.11. gab es keinen Call. ⚠️ Lektion: Steckbrief prüfen, bevor ich im Tina-Abgleich etwas über Alter oder Pferd behaupte (Flora ist 6, nicht alt).
 
 **Nachtrag 20.11.2026:** 11. Feedbackrunde 20.11. ausgewertet (nur Sabine, krank). Letzter Programm-Call Mi 25.11.2026. Anika überlegt fürs nächste Programm 14-tägige Calls mit doppelter Laufzeit.

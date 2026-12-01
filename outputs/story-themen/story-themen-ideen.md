@@ -27,6 +27,8 @@ Legende: ✅ Stoff liegt schon vor (echt, von Anika genannt) · ❓ Anika muss S
 **2. Ausbildung**
 - ❓ Anikas Ausbildungen und Zusatzqualifikationen (bitte auflisten). Pro Ausbildung eine Story: „Das habe ich dort gelernt, was ich heute in jedem Kurs nutze." 🔗 Methode.
 
+- 🔗 Aus Golriz' Story vom 01.12.: Ausbildungen als „Finde mir eine Einzige"-Staffel („Und die auch noch …"), Anikas echte Qualifikationen eintragen.
+
 **3. Background**
 - ✅ Pflegepferd Leroy, erster Ritt gegen den Zaun. 🔗 „Warum ich keine Vorbilder hatte und es jetzt anders mache."
 - ✅ Der Fahrplan hinterm Weihnachtsbaum. (Anika erzählt, worum es war.) 🔗 Struktur im Programm.
@@ -154,6 +156,14 @@ Wirkung auf Stories: Jede Story darf die Bedeutung hinter dem Produkt zeigen, ni
 
 ## Fortlaufende Ideenliste aus Golriz' Stories
 Die geplante Aufgabe „Golriz-Story beobachten" ergänzt hier **täglich** neue Themen und Kniffe aus ihrer Story, übersetzt auf Anika. Neueste oben. Quelle je Eintrag: `context/golriz-rayal/stories/JJJJ-MM-TT.md`.
+
+### 01.12.2026
+- **„Finde mir eine Einzige"-Liste (01.12.):** Eigene Ausbildungen als Staffel „Und die auch noch …", zum Schluss „Bitte finde mir eine EINZIGE, die das auch kann." 🔗 Anika: „Finde mir eine Trainerin, die 16 Jahre ausbildet, über 500 Teams begleitet hat und die Reiterin selbst mitdenkt" (nur echte Qualifikationen, freundlicher Ton).
+- **Zeitenwende statt Selbstlob (01.12.):** „Der Markt ist realistischer und anspruchsvoller geworden" als Frame, dazu „Was sind deine Ausbildungen? Was ist dein Proof?" 🔗 Anika: „Reiterinnen schauen heute genauer hin: Wer bringt mir Gelände wirklich bei, und warum?" ohne Angriff.
+- **Gegner ohne Namen (01.12.):** Wochenend-Coaches, „Blockaden sprengen", „100k-Identity matchen". 🔗 Anika sanfter: „Wer dir ein Verlasspferd in drei Reels verspricht" oder „Tipps, die die Reiterin gar nicht anschauen".
+- **Warnschild als Einstieg (01.12.):** „Achtung ‼️ extrem ehrliche und klare Story. PS: Nur für Leute, die beinharte Ehrlichkeit vertragen." 🔗 Anika: „Achtung, ehrliche Story. Nur für Reiterinnen, die Klartext vertragen." (Klartext freundlich, Golriz' harten Ton nicht übernehmen.)
+- **Zahlen-Dashboard als Schlusszahl (01.12.):** Screenshot „November Cash" mit Satz „eine logische Folge aus Kompetenz, Fleiß & Kommunikation". 🔗 Anika: nur wenn Zahlen passen; alternativ echte Teilnehmerinnenzahl oder Anzahl Teams („über 500 Teams") als Beweis-Slide.
+- **Autorität ohne Angebot (01.12.):** Ganze Story ohne Link und Angebot, direkt vor dem Webinar. 🔗 Anika: am Tag vor dem Workshop eine reine Autoritäts-Reihe, Einladung kommt einen Tag später.
 
 ### 28.11.2026
 - **SOLD-OUT-Stempel als Knall-Moment (28.11.):** Roter Stempel „SOLD OUT" auf dem Programm-Banner, „AUSGEBUCHT" als erste Slide. 🔗 Anika: wenn das Gelände-Programm oder ein Workshop voll ist, ein klares „Ausgebucht"-Bild, nur wenn es stimmt.

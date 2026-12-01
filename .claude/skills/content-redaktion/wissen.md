@@ -1241,3 +1241,10 @@ Anika sagt Bescheid, wenn ihre Story fertig ist. Dann liest Claude sie über **C
 - Gebaut in „Karussell-Posts 2026“ für 14. bis 18.12.: Wetterwechsel/Quiz (9) DAHcXvzMNY8 Bild MAHZNpdzmRQ, Pferd bei Trainerin/Videotraining (9) DAHcXhK3LCw Bild MAHZNs7LNrQ, Dämmerung/Schlüssel (10) DAHcXhaNnwU Bild MAHZNgkiBVg, Nerven verlieren/Quiz (9) DAHcXt5rDbc Bild MAHZNuu0LF0, Satteln/Videotraining (8) DAHcXpSAeOc Bild MAHZNppE3Ns.
 - Box-Fit ohne Zwischen-Lesen: Zeilen per Zeichenzahl schätzen (ca. 40 Zeichen je Zeile, Wortumbruch), Kasten und Text in einem Aufruf setzen, am zurückgegebenen Text-Höhenwert prüfen (109,47 = 2 Zeilen, 168,47 = 3, 227,47 = 4, 286,47 = 5) und nur Fehlschätzungen nachziehen. Trefferquote etwa 75 %. Seiten 1 bis 7 haben in allen Kopien der Vorlage dieselben Locator-IDs, nur eingefügte Seiten ab 8 haben neue.
 - Yapping: 4 Skripte stehen bereits auf „Wartet auf Freigabe“ ohne Datum, deshalb nichts Neues vorgeschrieben.
+
+### Einplanen 01.12.2026 (Dienstag, Schritt A)
+
+- Anikas Notiz „Bild von Slide 1 auf alle Slides übertragen“ (4 Karten) heißt: Slide 1 hat ein neu gewähltes Bild mit eigenem Crop. In Canva auf jeder Folgeseite `update_fill` mit der mediaId von Slide 1 plus `crop_media` mit exakt deren imageBox (Karten mit Hochformat-Crop haben top −617 und height 1865, Landscape-Crops top 0 und left −182 bis −188). Erst dann exportieren.
+- Beim Textabgleich fielen 9 von 10 Karten mit abweichenden Slides auf (Anika hatte in der Maschine geändert). Immer alle Seiten vergleichen. Wird ein Text von 4 auf 3 Zeilen kürzer (oder umgekehrt), den Kasten anpassen: 3 Zeilen Kasten 248 (top 620, Text top 660), 4 Zeilen Kasten 307 (top 590, Text top 630), 5 Zeilen Kasten 366 (top 561, Text top 601).
+- Karten, deren Post-Datum heute ist, lassen sich nicht mehr für 07:00 einplanen. „Kühe auf der Weide“ (01.12.) blieb deshalb auf „Freigegeben“. Anika muss entscheiden, ob sie verschoben wird.
+- Codewort „Geländeausflug“ (Karte Heimweg) steht nicht in der Codewort-Tabelle. Es löst über „Gelände“ die Automation Gelände-Schlüssel aus, die Caption verspricht aber eine „3-Schritte-Anleitung“. Inhalt der Automation mit Anika klären.
