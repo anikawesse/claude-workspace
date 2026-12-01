@@ -6,7 +6,7 @@
 <title>Aufwärmkurs: Entspannt ins Gelände – Anika's Pferdeakademie</title>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
+.apa-bg,.apa-bg *{box-sizing:border-box;margin:0;padding:0}
 :root{
   --rose:#e6c5b4;
   --gold:#b8922a;
@@ -20,7 +20,8 @@
   --text-mid:#4a3828;
   --text-muted:#7a6050;
 }
-body{font-family:'Montserrat',sans-serif;background:var(--beige);color:var(--text);font-size:16px;line-height:1.7}
+body{background:var(--beige)}
+.apa-bg{font-family:'Montserrat',sans-serif;background:var(--beige);color:var(--text);font-size:16px;line-height:1.7;box-shadow:0 0 0 100vmax var(--beige);clip-path:inset(0 -100vmax)}
 .wrap{max-width:860px;margin:0 auto;padding:0 20px}
 .hero{padding:44px 0 28px;text-align:center}
 .badge{display:inline-block;background:var(--gold);color:var(--black);font-size:11px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase;padding:8px 20px;border-radius:4px;margin-bottom:20px}
@@ -67,6 +68,7 @@ h1{font-size:34px;font-weight:900;line-height:1.18;color:var(--black);letter-spa
 </style>
 </head>
 <body>
+<div class="apa-bg">
 <div class="wrap">
 
 <!-- ===== SEITE: Vorfreude-Reihe ===== -->
@@ -103,6 +105,7 @@ h1{font-size:34px;font-weight:900;line-height:1.18;color:var(--black);letter-spa
   <a id="ended-btn" class="btn hidden" href="#">Hier geht es weiter</a>
 </div>
 
+</div>
 </div>
 
 <script>
