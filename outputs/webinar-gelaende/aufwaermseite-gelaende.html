@@ -50,12 +50,20 @@ h1{font-size:34px;font-weight:900;line-height:1.18;color:var(--black);letter-spa
 .live p{font-size:15px;color:var(--rose);font-weight:500}
 .btn{display:inline-block;margin-top:18px;background:var(--gold);color:var(--black);font-weight:800;font-size:16px;padding:16px 40px;border-radius:50px;text-decoration:none}
 .btn:hover{background:#d0a634}
+.live-date{font-size:42px;font-weight:900;line-height:1.15;color:var(--gold);margin:6px 0 18px;letter-spacing:-0.5px}
+.cal-wrap{margin-top:18px}
+.cal-link{color:#fff;font-weight:700;font-size:15px;text-decoration:underline}
+.cal-link:hover{color:var(--rose)}
+.wb{margin-top:20px}
+.wb-btn{display:inline-block;background:var(--white);color:var(--red);font-weight:800;font-size:15px;padding:14px 34px;border-radius:50px;text-decoration:none}
+.wb-btn:hover{background:var(--beige)}
+.wb-lock{display:inline-block;background:rgba(255,255,255,0.12);color:var(--rose);font-size:14px;font-weight:600;padding:12px 22px;border-radius:10px}
 .ended{background:var(--white);border-radius:12px;padding:40px 30px;text-align:center;margin:40px 0}
 .ended h2{font-size:24px;font-weight:800;color:var(--black);margin-bottom:10px}
 .ended p{color:var(--text-mid);font-weight:500}
 .hidden{display:none}
 .footer{text-align:center;font-size:12px;color:var(--text-muted);padding:10px 0 40px}
-@media(max-width:600px){h1{font-size:26px}.card,.intro{padding:20px}.card h2{font-size:18px}.live{padding:24px 20px}}
+@media(max-width:600px){.live-date{font-size:30px}h1{font-size:26px}.card,.intro{padding:20px}.card h2{font-size:18px}.live{padding:24px 20px}}
 </style>
 </head>
 <body>
@@ -71,15 +79,18 @@ h1{font-size:34px;font-weight:900;line-height:1.18;color:var(--black);letter-spa
 
   <div class="intro">
     <p><strong>So funktioniert es:</strong> Jeden Morgen um 7 Uhr wird das nächste Video freigeschaltet.</p>
-    <p>Jedes Video dauert nur wenige Minuten. Probiere den kleinen Schritt aus und beobachte dein Pferd dabei. Mehr brauchst du nicht.</p>
+    <p>Jedes Video dauert nur wenige Minuten. Schaue es dir mit vollem Fokus an und setze die entsprechende Übung um.</p>
   </div>
 
   <div id="cards"></div>
 
   <div class="live">
-    <h2>Und dann sind wir live dabei</h2>
-    <p id="live-text">Sonntag, 13. Dezember, 19 Uhr. Dort zeige ich dir, wie du die Bausteine im Ernstfall draußen einsetzt.</p>
-    <a id="live-btn" class="btn hidden" href="#">Zum Webinar</a>
+    <h2>Und dann sind wir live</h2>
+    <div class="live-date">Sonntag, 13. Dezember<br>19 Uhr</div>
+    <p id="live-text">Sei unbedingt live dabei. Denn nur dann können wir gemeinsam deinen Plan erarbeiten, wie du sicher und entspannt im Gelände unterwegs bist. Ich beantworte dir alle deine Fragen und du hältst am Ende dein ausgefülltes Workbook in den Händen.</p>
+    <p class="cal-wrap"><a class="cal-link" href="https://aw.anikas-pferdeakademie.de/webinar-g" target="_blank" rel="noopener">📅 Jetzt in deinen Kalender eintragen</a></p>
+    <div id="wb" class="wb"></div>
+    <a id="live-btn" class="btn hidden" href="#">Zum Workshop</a>
   </div>
 
   <div class="footer">Anika's Pferdeakademie</div>
@@ -102,6 +113,8 @@ h1{font-size:34px;font-weight:900;line-height:1.18;color:var(--black);letter-spa
 var CONFIG = {
   ABLAUF: "2026-12-17T23:59:59+01:00",   // Cart-Close: Do 17.12. um Mitternacht, danach sperrt sich die Seite
   ZOOM_LINK: "https://us06web.zoom.us/j/86467997677?pwd=aPIQsNCYJY9jacVruPbem3iU6pD4rV.1",   // Webinar-Link (13.12.)
+  WORKBOOK_LINK: "https://drive.google.com/uc?export=download&id=1rRpMCX_PRF6R13qJ_QoviaSKTdlRf3Yz",   // Workbook
+  WORKBOOK_AB: "2026-12-13T07:00:00+01:00",   // Workshoptag, ab wann das Workbook sichtbar ist
   WEITER_LINK: "",                        // Link auf der "beendet"-Seite, leer = kein Button
   VIDEOS: [
     {
@@ -142,15 +155,15 @@ var CONFIG = {
     },
     {
       tag: "Samstag", ab: "2026-12-12T07:00:00+01:00",
-      titel: "Mit dieser Geheimwaffe mache ich mir NIE wieder Sorgen ums Losreißen.",
-      text: "",
-      vimeo: "1251331512?h=29d0ea9d4d", tipp: ""
-    },
-    {
-      tag: "Samstag", ab: "2026-12-12T07:00:00+01:00",
       titel: "So hältst du dein Pferd elegant vom Grasfressen ab, ohne am Strick zu ziehen.",
       text: "",
       vimeo: "945788524?h=c961123101", tipp: ""
+    },
+    {
+      tag: "Samstag", ab: "2026-12-12T07:00:00+01:00",
+      titel: "Mit dieser Geheimwaffe mache ich mir NIE wieder Sorgen ums Losreißen.",
+      text: "",
+      vimeo: "1251331512?h=29d0ea9d4d", tipp: ""
     }
   ]
 };
@@ -171,7 +184,8 @@ var CONFIG = {
   function render() {
     var now = new Date();
     var abl = new Date(CONFIG.ABLAUF);
-    var sig = (vorschau || now <= abl ? "an" : "aus") + CONFIG.VIDEOS.map(function (v) { return (vorschau || now >= new Date(v.ab)) ? 1 : 0; }).join("");
+    var wbOpen = vorschau || now >= new Date(CONFIG.WORKBOOK_AB);
+    var sig = (vorschau || now <= abl ? "an" : "aus") + (wbOpen ? "W" : "w") + CONFIG.VIDEOS.map(function (v) { return (vorschau || now >= new Date(v.ab)) ? 1 : 0; }).join("");
     if (sig === lastSig) return;   // nichts geändert: Videos nicht neu laden
     lastSig = sig;
     if (!vorschau && now > abl) {
@@ -186,6 +200,12 @@ var CONFIG = {
     if (CONFIG.ZOOM_LINK) {
       var lb = document.getElementById("live-btn");
       lb.href = CONFIG.ZOOM_LINK; lb.classList.remove("hidden");
+    }
+    var wb = document.getElementById("wb");
+    if (CONFIG.WORKBOOK_LINK) {
+      wb.innerHTML = wbOpen
+        ? '<a class="wb-btn" href="' + CONFIG.WORKBOOK_LINK + '" target="_blank" rel="noopener">Dein Workbook herunterladen</a>'
+        : '<div class="wb-lock">Dein Workbook wird am Workshop-Tag um 7 Uhr hier freigeschaltet.</div>';
     }
     var html = "";
     CONFIG.VIDEOS.forEach(function (v, i) {
