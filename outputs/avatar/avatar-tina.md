@@ -333,3 +333,11 @@ Gelernt von Golriz Rayal (Frames = Selektion, nicht zu viel Pain-Marketing, sons
 - **Katastrophenbilder (z. B. Quinto):** ab und zu einsetzen, aber **nicht darin suhlen.**
 - **Selektion sagt Anika klar:** Wenn jemand nicht zu ihr passt, sagt sie es deutlich und nicht nur angedeutet. (Wortlaut im Diktat unklar, Claudes Lesart: klar und trotzdem freundlich. Noch bestätigen lassen.)
 - **Content-Ansatz daraus:** Geschichten und Aussagen, in denen Kundinnen trotz Wetter, Jahreszeit oder Matsch einen Weg finden. Kleine Schritte, die immer gehen (Hof, Abend, 5 Minuten).
+
+---
+
+## 15. Anikas drei Werte nach außen (03.12.2026)
+1. **Unabhängigkeit:** unabhängig von Meinungen anderer Trainer, Stallkolleginnen usw.
+2. **Kompetenz:** Die Kundin lernt wirklich eine Kompetenz.
+3. **Liebe zum Pferd:** Das Pferd ist kein Sportgerät.
+Werte des Unternehmens für Kundinnen, nicht Anikas Privatwerte. Gelten für alle Marketingtexte.

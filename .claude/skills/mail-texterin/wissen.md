@@ -243,3 +243,6 @@ Vor jedem Text lesen: `outputs/avatar/avatar-tina.md` Abschnitt 14. Macherin/Ums
 
 ## Anikas Warum und USP (27.11.2026)
 Größter Wert **Unabhängigkeit**: Schülerin wird unabhängig von Stall, Reitlehrerin, Ratschlägen von außen und zur Expertin für ihr eigenes Pferd (Memory „Anikas Warum: Unabhängigkeit“, `outputs/story-themen/story-themen-ideen.md`). Regelmäßig einbauen. Beim Tierarzt nicht „unabhängig“ sagen, sondern „du erkennst, wann dein Pferd Hilfe braucht“.
+
+## Anikas drei Werte nach außen (03.12.2026)
+1. **Unabhängigkeit** (Kundin wird unabhängig von Meinungen anderer Trainer, Stallkollegin usw.) · 2. **Kompetenz** (sie lernt wirklich eine Kompetenz) · 3. **Liebe zum Pferd** (das Pferd ist **kein Sportgerät**). Das sind Unternehmens- und Kundinnen-Werte, nicht Anikas Privatwerte. In Texten und Entscheidungen berücksichtigen.

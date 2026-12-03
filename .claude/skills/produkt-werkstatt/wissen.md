@@ -130,3 +130,6 @@ Video, das auf dem Desktop gut aussieht, wird in einer **Canva-Präsentation (19
 - **Fix:** Video in **1080p** neu exportieren. In Premiere Elements übernimmt das Projekt oft die 720p der Handy-Clips → erst **Projekt/Sequenz auf 1920x1080** stellen, dann „Exportieren und Freigeben → Computer → MP4/H.264 → 1920x1080".
 - Sind die Clips selbst 720p, bleiben die Aufnahmen leicht weich, aber **Text wird scharf** und der Mismatch ist weg.
 - Auflösung einer Datei schnell prüfen (ohne ffmpeg, Windows): `Shell.Application` → GetDetailsOf „Bildbreite"/„Bildhöhe". ffmpeg liegt nicht auf dem PATH, sondern unter `C:/Users/Olive/ffmpeg-tool/.../bin/`.
+
+## Anikas drei Werte nach außen (03.12.2026)
+1. **Unabhängigkeit** (Kundin wird unabhängig von Meinungen anderer Trainer, Stallkollegin usw.) · 2. **Kompetenz** (sie lernt wirklich eine Kompetenz) · 3. **Liebe zum Pferd** (das Pferd ist **kein Sportgerät**). Das sind Unternehmens- und Kundinnen-Werte, nicht Anikas Privatwerte. In Texten und Entscheidungen berücksichtigen.

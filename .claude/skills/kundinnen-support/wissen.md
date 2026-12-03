@@ -149,3 +149,6 @@ Volltext: `reference/meta-ads-guide-2027-speedscaling.md`.
 - **Echte Videos von echten Kundinnen sind die besten Ads.** Gute Gelegenheiten: Challenges, Live-Calls, Erfolgsmeldungen in der Gruppe.
 - Bei Erfolgsgeschichten freundlich fragen, ob die Kundin ein kurzes Handy-Video aufnimmt. **Immer die Erlaubnis für die Nutzung in Werbung einholen** (schriftlich, z. B. per Mail).
 - Gesammelte Videos und Erlaubnisse ans Ads-Team und die Content-Redaktion melden.
+
+## Anikas drei Werte nach außen (03.12.2026)
+1. **Unabhängigkeit** (Kundin wird unabhängig von Meinungen anderer Trainer, Stallkollegin usw.) · 2. **Kompetenz** (sie lernt wirklich eine Kompetenz) · 3. **Liebe zum Pferd** (das Pferd ist **kein Sportgerät**). Das sind Unternehmens- und Kundinnen-Werte, nicht Anikas Privatwerte. In Texten und Entscheidungen berücksichtigen.

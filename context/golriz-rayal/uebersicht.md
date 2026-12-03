@@ -210,3 +210,8 @@ Geplante Aufgabe „Golriz-Story beobachten" (täglich 11:00, Claude in Chrome).
 | 28.11.2026 | 11 (neu) | Elite Scaling Circle „AUSGEBUCHT" / SOLD OUT (56.000 € in 3 Tagen, nur DMs), Lehrsatz „Fokus auf Kundenergebnisse", Beweis mit Zeitstempel (Einladung 20:30, Zusage 21:30), Appell an Macherinnen → letztes Live-Webinar Donnerstag, Humor-Schluss (Backstreet Boys, „Ich bin eine Macherin") | `stories/2026-11-28.md` |
 | 30.11.2026 | 0 | Keine Story (Profil ohne Story-Ring, nur Highlight „Client Wins") | `stories/2026-11-30.md` |
 | 01.12.2026 | 12 (neu) | „Der Markt ist realistischer und anspruchsvoller geworden": Absage an Manifestations-/Mindset-Coaches, Autorität über Ausbildungen („Finde mir eine Einzige"), 1 Mio.+ und 100k-Monate, November Cash 117.696 €; kein Angebot, reiner Autoritätsaufbau vor dem Webinar am 3.12. | `stories/2026-12-01.md` |
+| 02.12.2026 | 14 (neu) | „Storyselling Hero ist kein Programm": Rückblick mit Dankes-Nachrichten und Zoom-Gruppenbild, ehrliches Abraten als Beweis („auch wenn es mich selbst Umsatz kostet"), Neustart 8.12., Preiserhöhung im Januar, Link zum Live am Donnerstag mit Christmas Bonus, Handschlag-Sticker | `stories/2026-12-02.md` |
+| 03.12.2026 | 5 (neu) | Nachrichten-Hook „Warren Buffet ist tot", Zitat zur Investition in sich selbst, Brücke zu „STORYSELLING" und Live am Donnerstag, Preiserhöhung 1.1.27, alter Preis plus Christmas Deal, zwei Kundennachrichten, zwei Link-Sticker | `stories/2026-12-03.md` |
+
+## Salespage „Storyselling Hero" (03.12.2026)
+Wortlaut 1:1: `salespage-storyselling-hero.md` · Analyse mit Übertrag aufs Gelände-Programm: `salespage-storyselling-hero-analyse.md`.

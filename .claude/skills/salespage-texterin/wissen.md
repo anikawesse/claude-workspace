@@ -200,6 +200,53 @@ Anika hat die Seite am 05.11.2026 gesehen und fand Aufbau und interaktive Elemen
 - **FAQ als Tinas eigene Sätze** („Meine Stute ist erst 4, ist das zu früh?“)
 - Technisch: auf Devine prüfen, was an HTML/JS geht; ThriveCart nimmt kein HTML (siehe oben)
 
+## Vorbild: Salespage „Storyselling Hero“ (Golriz Rayal, 03.12.2026)
+
+Seite der Mentorin, von Anika zum Analysieren geschickt. Wortlaut 1:1 in `salespage-storyselling-hero.md`. Nur Aufbau und Mechanik übernehmen, keine Texte. Preis 3.390 €, Wert-Stack 18.000 €, 8 Wochen Live-Begleitung.
+
+### Aufbau (Reihenfolge)
+1. **Kernsatz als Gleichung oben:** „Verkaufen = Kommunikation“, darunter die Headline mit dem Ergebnis
+2. **Zielgruppe direkt in der Unterzeile benannt**, mit Kompliment statt Mangel („deine Expertise ist schon Champions League, jetzt ziehen wir die Kommunikation nach“)
+3. Lösung in einem Satz und 3 Ergebnis-Punkte
+4. **Einzigartigkeit und Autorität** früh („nur eine einzige ehemalige Universitätslektorin …“)
+5. **„Kennst du einen dieser Sätze?“** als wörtliche Gedanken der Leserin, jeder mit kurzer Auflösung. Danach die Umdeutung: Es liegt nicht an deinem Können, sondern an X.
+6. „Perfekt für dich, wenn …“ ✔️ und **„Nichts für dich, wenn …“ ❌**
+7. Testimonial-Videos mit Namen, nach jedem Block ein Button
+8. 3 nummerierte Versprechen, dann eine **Vorher/Nachher-Tabelle** (5 Zeilen ohne und mit Programm)
+9. **„Warum keine Option, sondern ein Muss“:** Abgrenzung gegen den Markt („die anderen geben dir mehr Taktiken, vergessen aber die eine Wahrheit“)
+10. 4 Gründe, was das Programm einzigartig macht (Wissenschaft, Kompetenz fürs Leben, System statt Tipps, Unabhängigkeit)
+11. „Mein klarer Satz“ und Mission („damit keine kompetente Frau mehr unter ihrem Wert kommuniziert“)
+12. Über mich mit Ausbildungen
+13. Leistungen als Kacheln, dann **Modulübersicht mit Lektionen** (6 Module, jedes mit Versprechen als Untertitel)
+14. **KI-Helferinnen als Figuren mit Namen** (Göttinnen für Feedback, Mindset, Launch, Mails)
+15. Wert-Stack mit Einzelwerten, **zeitlich gestaffelte Boni** (bis Donnerstag, Freitag, Samstag, Sonntag) und Preiserhöhung zum Datum
+16. Schluss: **„Denke wie eine Investorin“**, der Preis wird gegen einen einzigen eigenen Verkauf gerechnet
+
+### Was stark ist
+- **Eine Big Idea zieht sich durch alles** und wird am Ende als „mein klarer Satz“ wiederholt
+- **Identität statt Mangel:** Die Leserin wird als kompetent angesprochen, das Problem ist nur eine Lücke
+- **Gedanken-Sätze in Ich-Form** treffen viel direkter als eine Schmerz-Liste
+- **Die Ausschluss-Liste** selektiert und macht die Käuferin zur Macherin
+- **Der Feind ist die alte Methode des Markts**, nie die Kundin
+- **Gestaffelte Boni pro Tag** geben in der Open-Cart-Phase jeden Tag einen neuen Kaufgrund, passend für Mail und Story pro Tag
+- Die Rechnung am Schluss macht den Preis klein
+
+### Schwächen (nicht übernehmen)
+- Sehr lang, viele Wiederholungen, Tippfehler, englische und deutsche Buttons gemischt
+- Ein Wert-Stack von 18.000 € mit „unbezahlbar“ wirkt aufgeblasen
+- „Du jammerst statt machst“ ist für Tina zu hart (Wunschkundin-Frame: nett und empathisch)
+- Kein FAQ und keine sichtbare Garantie
+
+### Übertragen aufs Gelände-Programm (Ideen)
+- **Big Idea als Gleichung oben**, z.B. „Sicherheit im Gelände = Verbindung“ (passt zu: Losreißen ist Symptom, die Ursache ist fehlende Orientierung an der Reiterin)
+- **Kompliment statt Mangel:** „Am Hof klappt bei euch schon viel. Draußen fehlt euch nur noch der Sicherheitsanker.“
+- **Tinas Gedanken-Sätze:** „Am Hof ist sie lieb, draußen erkenne ich sie nicht wieder.“ / „Allein traue ich mich nicht los.“ / „Schaffe ich das ohne Trainerin vor Ort?“ Jeder bekommt eine kurze Auflösung.
+- **„Nichts für dich, wenn …“ in Anikas Ton**, z.B. wenn du einen schnellen Trick suchst oder dein Pferd nur mit schärferem Gebiss ruhig bekommen willst
+- **Abgrenzung gegen die alte Methode** (noch mehr Gewöhnung, noch mehr Gebiss, Augen zu und durch) statt gegen andere Trainerinnen
+- **Vorher/Nachher-Tabelle** „heute“ und „nach dem Programm“
+- **Gestaffelte Boni pro Cart-Tag**, abgestimmt mit den Verkaufsmails
+- **Preis-Rechnung:** Programmpreis gegen Trainerin vor Ort (85 € pro Einheit)
+
 ## Meta Ads Guide 2027: Bedeutung für Landingpages (Anika, 13.11.2026)
 Volltext: `reference/meta-ads-guide-2027-speedscaling.md`.
 - **Hook + Landingpage machen 90 % des Ads-Ergebnisses.** Beim Ads-Schalten geht es nur darum, die richtige Kombination aus Hook und LP zu finden. Ads fixen keine schwache Seite.
@@ -215,3 +262,10 @@ Vor jedem Text lesen: `outputs/avatar/avatar-tina.md` Abschnitt 14. Macherin/Ums
 
 ## Anikas Warum und USP (27.11.2026)
 Größter Wert **Unabhängigkeit**: Schülerin wird unabhängig von Stall, Reitlehrerin, Ratschlägen von außen und zur Expertin für ihr eigenes Pferd (Memory „Anikas Warum: Unabhängigkeit“, `outputs/story-themen/story-themen-ideen.md`). Regelmäßig einbauen. Beim Tierarzt nicht „unabhängig“ sagen, sondern „du erkennst, wann dein Pferd Hilfe braucht“.
+
+## Devine-Formular: Button auf dem Handy zu riesig oder falsch umgebrochen (03.12.2026)
+
+Ursache liegt im Formular (iframe), nicht im Seitencode: Button 50 % breit mit je 50 px Innenabstand. Lösung im Formular-Builder: Schieberegler-Symbol oben rechts → Erweitert → Benutzerdefiniertes CSS. Code: `outputs/webinar-gelaende/formular-button-mobil.css` (Inline-Formular, max-width 360px), `formular-button-mobil-organisch.css` (Popup-Formular, 420px). Bei jedem neuen oder kopierten Formular prüfen, ob das CSS drin ist.
+
+## Anikas drei Werte nach außen (03.12.2026)
+1. **Unabhängigkeit** (Kundin wird unabhängig von Meinungen anderer Trainer, Stallkollegin usw.) · 2. **Kompetenz** (sie lernt wirklich eine Kompetenz) · 3. **Liebe zum Pferd** (das Pferd ist **kein Sportgerät**). Das sind Unternehmens- und Kundinnen-Werte, nicht Anikas Privatwerte. In Texten und Entscheidungen berücksichtigen.

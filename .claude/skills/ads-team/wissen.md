@@ -1083,3 +1083,17 @@ Workflow „Webinar_Sales Mails Webinarkit Ads“ (Devine 7352039c-b322-4ab3-a94
 - **Formeln per Apps Script in diesem deutschen Sheet: englische Funktionsnamen + Semikolon** (`=IF(N(B12)=0;"";B49/B12)`). IF mit Komma → #ERROR!, WENN → #NAME?.
 - Neue Version bereitstellen immer über „Bereitstellungen verwalten → Stift → Neue Version“, nie „Neue Bereitstellung“ (sonst neue URL).
 - Am 01.12. gab es zwei Nov-Spalten (alte unvollständige E + volle F); Anika hat E gelöscht. Vor einem Push mit doGet prüfen, ob die Spalte nur einmal existiert.
+
+### Meta-Token ist nur lesend (02.12.2026)
+`META_ACCESS_TOKEN` in `scripts/.env` kann Insights und Struktur lesen, aber **nichts anlegen** (POST `act_…/campaigns` → „Unsupported post request … missing permissions“). Fehlt die Berechtigung `ads_management`. Kampagnen-Entwürfe also entweder Anika im Werbeanzeigenmanager oder per Browser, bis ein Token mit `ads_management` da ist.
+Creative-IDs der Workshop-Gewinner (bestehende Beiträge, Social Proof bleibt): Comic Losreißen 1464565899154830, Losreißen (Interessen-Version, 16 Leads) 1012347401265191, Kopfkino 1462161415277915, Gesucht Losreißer (Broad) 1528353449199048. Kampagne 21.11.26 läuft seit 01.12. wieder mit 50 €/Tag CBO, nur DE.
+**Entwurf per Browser angelegt (02.12.2026):** Werbeanzeigenmanager → Anzeigen per `selected_ad_ids=` in der URL vorauswählen → „Duplizieren“ → „Neue Kampagne“ + „Neue Anzeigengruppe“, Haken „Reaktionen/Kommentare übernehmen“ an. Duplikat übernimmt die Anzeigengruppe der ersten Anzeige inkl. altem Start/Ende → danach im Bearbeiten-Modus „Startdatum auf heute“ und „Enddatum 2 Wochen ab jetzt“ klicken, Budget setzen. Den Hinweis „Entwurfsobjekte veröffentlichen?“ immer mit **Schließen** wegklicken. Ergebnis: „Gelände Workshop – Dezember- 02.12.26“ (Entwurf, 30,21 €/Tag, 02.–16.12., Europa + Sprache Deutsch, Frauen 25–63) mit Comic Losreißen, Kopfkino, Gesucht Losreißer, Losreißen. Drafts sind über die API erst nach dem Veröffentlichen sichtbar.
+
+### Rückblick Offenstall und BBP (03.12.2026)
+- Offenstallplaner: Werbekosten je Kauf (Meta) Dez 24–Feb 25 rund 9–12 €, Mär/Apr 25 €, Mai–Aug 35–50 €, Sept 185 €. Anika hat abgeschaltet, weil die Werbung nicht mehr lief. Über Monate liefen dieselben Motive.
+- BBP (Masterclass/BB Challenge): Kosten je Anmeldung Feb/Mär 2–3 €, Sommer 4–6 €, Okt 8,60 €, Dez 25/Jan 26 2–4 €. Sept 25 nur 4 Leads bei 785 € (vermutlich Messfehler). Meta erfasst dort keine Käufe.
+- Auswertungen über längere Zeit immer als Monatsverlauf zeigen: Jahressummen verdecken, wann eine Kampagne gekippt ist.
+- Alte Werbekampagnen abfragen: Meta-Insights `level=ad`, `time_increment=monthly`, ab 2024-05 verfügbar (Werbekonto-ID aus scripts/.env).
+
+## Anikas drei Werte nach außen (03.12.2026)
+1. **Unabhängigkeit** (Kundin wird unabhängig von Meinungen anderer Trainer, Stallkollegin usw.) · 2. **Kompetenz** (sie lernt wirklich eine Kompetenz) · 3. **Liebe zum Pferd** (das Pferd ist **kein Sportgerät**). Das sind Unternehmens- und Kundinnen-Werte, nicht Anikas Privatwerte. In Texten und Entscheidungen berücksichtigen.

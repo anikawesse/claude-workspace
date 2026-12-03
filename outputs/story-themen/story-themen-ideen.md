@@ -42,6 +42,7 @@ Legende: ✅ Stoff liegt schon vor (echt, von Anika genannt) · ❓ Anika muss S
 **5. Visionen**
 - ✅ Vision = Unabhängigkeit: jede Schülerin wird unabhängig und zur Expertin für ihr Pferd. 🔗 Zielbild für Tina.
 - ❓ „Wo ich mit der Akademie hin will." (Wir-Frame wie bei Golriz: Kundinnen als Teil davon.)
+- 🔗 Aus Golriz' Story vom 03.12.: ein gemeinsames Jahresbild für 2027 aussprechen („2027 reiten wir raus.") und mit der Einladung verbinden.
 
 **6. Struggles**
 - ✅ Heulen vor dem Pferd, kaum vom Hof kommen. 🔗 „Ich weiß, wie sich das anfühlt."
@@ -61,6 +62,7 @@ Legende: ✅ Stoff liegt schon vor (echt, von Anika genannt) · ❓ Anika muss S
 - ✅ „Liebevoll, aber konsequent." „Kein Dominanz-Chef, aber klare Führung."
 - ✅ „Wenn du nicht umsetzt, gibt es von mir einen liebevollen Tritt." (Wunschkundin: Macherin.)
 - ✅ Wer nicht zu mir passt, sage ich klar, deutlich und freundlich. (Selektions-Story, 🔗 Programm.)
+- 🔗 Aus Golriz' Story vom 02.12.: Ehrlichkeit nicht behaupten, sondern mit einer echten Nachricht zeigen, in der Anika von einem Kauf abrät (Anika liefert den Fall).
 
 **11. Humor**
 - ❓ Anikas Humor-Momente am Stall (Anika erzählt, was ihr einfällt). Kurz, ehrlich, 🔗 dann der Lerneffekt.
@@ -157,6 +159,20 @@ Wirkung auf Stories: Jede Story darf die Bedeutung hinter dem Produkt zeigen, ni
 ## Fortlaufende Ideenliste aus Golriz' Stories
 Die geplante Aufgabe „Golriz-Story beobachten" ergänzt hier **täglich** neue Themen und Kniffe aus ihrer Story, übersetzt auf Anika. Neueste oben. Quelle je Eintrag: `context/golriz-rayal/stories/JJJJ-MM-TT.md`.
 
+### 03.12.2026
+- **Nachrichten-Hook mit Zitat-Brücke (03.12.):** „Warren Buffet ist tot" → sein Zitat zur Investition in sich selbst → Einladung zum Live. 🔗 Anika: eine echte, geprüfte Meldung oder ein Zitat aus der Pferdewelt, dann Brücke zum Workshop oder Videotraining (bei Todesfällen nur mit echtem Bezug).
+- **„Investition in dich selbst" (03.12.):** Der Kauf wird zur Investition in den wichtigsten eigenen Skill. 🔗 Anika: „Die beste Investition in dein Pferd ist die in dich selbst." (Gelände-Programm, Reiterin als Dreh- und Angelpunkt).
+- **Alter Preis UND Aktion (03.12.):** zwei Gründe in einem Satz mit festem Datum 1.1.27. 🔗 Anika: „Bis [Datum] sicherst du dir den bisherigen Preis und [Geschenk]." nur wenn beides echt ist.
+- **Jahresbild als Einladung (03.12.):** „Lass uns 2027 gemeinsam reissen!" über einer Ergebnis-Nachricht. 🔗 Anika: „2027 reiten wir raus. 🐴" mit echter Nachricht (mit Erlaubnis, ohne Namen) und Link.
+
+### 02.12.2026
+- **Empörungs-Hook mit Auflösung (02.12.):** „Das ist eine absolute Beleidigung!" → „Storyselling Hero ist kein Programm!" auf zwei hellen Selfies. 🔗 Anika: „Das höre ich gar nicht gern." → „Das Gelände-Programm ist kein Videokurs." Danach sofort zeigen, was es ist.
+- **„Sie kommen wegen X und gehen mit mehr" (02.12.):** Zwei Chat-Nachrichten gegenübergestellt, erst das erwartete Ergebnis und dann das unerwartete. 🔗 Anika: „Sie kommen wegen dem Losreißen. Sie gehen mit Ruhe im eigenen Körper." (echte Nachrichten, mit Erlaubnis, ohne Namen)
+- **Ehrlich abraten als Beweis (02.12.):** Chatverlauf, in dem sie vom Zusatzkauf abrät, „auch wenn es mich selbst Umsatz kostet", Auflösung „Ich sehe, wo meine Kunden stehen". 🔗 Anika: echte Anfrage mit „Das brauchst du gerade nicht, dein nächster Schritt ist …".
+- **Ende und Neustart in einem Satz (02.12.):** „Während sie heute für die einen geendet hat, wird sie am 8. Dezember für die anderen starten." 🔗 Anika: nach einer Aufwärmwoche oder Programmrunde direkt das nächste echte Startdatum nennen.
+- **„Zwecks Transparenz" zur Preisänderung (02.12.):** Preiserhöhung sachlich angekündigt, Foto mit handschriftlichem „MACHEN!", ein Link. 🔗 Anika: „Damit du Bescheid weißt: …" nur bei echter Änderung.
+- **Handschlag als Mini-Zusage (02.12.):** „Give me a handshake 🤝 wenn du Klarheit liebst" mit Antipp-Sticker. 🔗 Anika: „Tipp das Hufeisen, wenn du auch im Winter dranbleibst."
+
 ### 01.12.2026
 - **„Finde mir eine Einzige"-Liste (01.12.):** Eigene Ausbildungen als Staffel „Und die auch noch …", zum Schluss „Bitte finde mir eine EINZIGE, die das auch kann." 🔗 Anika: „Finde mir eine Trainerin, die 16 Jahre ausbildet, über 500 Teams begleitet hat und die Reiterin selbst mitdenkt" (nur echte Qualifikationen, freundlicher Ton).
 - **Zeitenwende statt Selbstlob (01.12.):** „Der Markt ist realistischer und anspruchsvoller geworden" als Frame, dazu „Was sind deine Ausbildungen? Was ist dein Proof?" 🔗 Anika: „Reiterinnen schauen heute genauer hin: Wer bringt mir Gelände wirklich bei, und warum?" ohne Angriff.
@@ -197,3 +213,20 @@ Die geplante Aufgabe „Golriz-Story beobachten" ergänzt hier **täglich** neue
 - **Ausschluss als Neugier-Hook (23.11.):** „Diese Story ist ausschließlich für meine Absolventinnen." 🔗 Anika: „Diese Story ist für alle, die schon im Programm sind."
 - **Luxus-Metapher für exklusive Stufe (23.11.):** „Birkin Bag meiner Programme". 🔗 Anika: nur falls sie eine zweite Stufe baut.
 - **Konkrete Frist per DM (24.11.):** „Ich melde mich in den nächsten 24h bei dir." 🔗 Anika: persönliche Einladung per Nachricht ankündigen, nur wenn es wirklich so passiert.
+
+## Story-Typ „Fetter Mehrwert" (Golriz-Challenge Tag 2, 03.12.2026)
+Regel: ein Punkt, tief, überraschend. Keine Tipps, die jede schon kennt (Gegenbeispiel „Handylicht").
+Deep-Dive-Kandidaten aus Anikas eigenem Material (Vorschläge von Claude, von Anika zu bestätigen):
+- **Losreißen ist ein Symptom:** Die Verbindung reißt vorher Stück für Stück ab. Woran man das bei Auge, Ohr, Körperspannung und Kopf-Hals erkennt.
+- **Zwei Arten von Losreißen:** „Ich kann nicht" (Angst) gegen „Ich will nicht" (Frust). Warum dieselbe Reaktion bei beiden falsch sein kann.
+- **Anhalten als Alarmsignal („Wächterhalten"):** Warum Stehenbleiben ein Pferd aufregen kann und was das Körpersignal „Feierabend" ändert.
+- **Erschrecker oder schleichende Anzeichen:** wann weitergehen und wann anhalten.
+- **Die Hilfen sind zu schnell und zu viele auf einmal:** Aha aus dem Programm (Kundinnen-Zitat nur mit Freigabe oder anonym).
+
+## Einladungs-Story fürs Webinar (Golriz-Tipp 03.12.2026)
+- CTA offen auf Kauf framen statt „kostenloses Webinar": Einladung ins Programm plus Vorteil nennen. Nur was stimmt („nur dort" nur, wenn es wirklich nur dort geht).
+- Wording: „einladen", „Preisvorteil" oder „besonderes Geschenk" (nicht „Rabatt"/„Deal").
+- Erfolg messen: Wird die Story bis zum Ende gesehen und klicken die Leute den Link? Nicht die reine View-Zahl.
+
+## Anikas drei Werte nach außen (03.12.2026)
+**Unabhängigkeit · Kompetenz · Liebe zum Pferd (kein Sportgerät).** Im Wechsel in Stories zeigen.
