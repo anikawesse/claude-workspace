@@ -219,7 +219,7 @@ var CONFIG = {
         if (v.text) html += '<p class="card-text">' + v.text + '</p>';
         html += '<div class="video">';
         if (v.vimeo) {
-          html += '<iframe src="https://player.vimeo.com/video/' + v.vimeo + (v.vimeo.indexOf("?") > -1 ? "&" : "?") + 'dnt=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>';
+          html += '<iframe src="https://player.vimeo.com/video/' + v.vimeo + '" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>';
         } else {
           html += '<div class="video-ph">Video folgt in Kürze</div>';
         }
