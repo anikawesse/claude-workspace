@@ -30,6 +30,7 @@ ANWENDUNG
    /v2/location/<locationId>/funnels-websites/funnels/<funnelId>/stats
 2. Schritt 1 (unten) in der Konsole ausfuehren.
 3. Im UI den Datumsfilter aendern und bestaetigen -> Header werden gefangen.
+   ⛔ NIEMALS den roten Knopf "Zuruecksetzen" klicken: der LOESCHT die Statistik unwiderruflich.
 4. Schritt 2 ausfuehren -> liefert die Tageswerte.
 5. Werte in outputs/ads-auswertung/besucher-devine.csv eintragen (Format TT.MM.JJ;Zahl).
 */

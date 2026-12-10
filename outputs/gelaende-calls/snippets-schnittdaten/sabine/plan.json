@@ -1,0 +1,1240 @@
+[
+ {
+  "n": 1,
+  "file": "01 Vorher Mehrfach abgehauen",
+  "s": "1:21.69",
+  "e": "1:42.21",
+  "hook": "Sie ist mir mehrfach im Galopp bis zum Stall abgehauen.",
+  "S2": 81.495,
+  "E2": 102.335,
+  "segs": [
+   [
+    81.495,
+    102.335
+   ]
+  ],
+  "dur": 20.84,
+  "subs": [
+   {
+    "t": "Dass ich nicht sicher war,",
+    "a": 0,
+    "b": 1.7669527142857078
+   },
+   {
+    "t": "ob sie draußen beim Spazieren",
+    "a": 1.7669527142857078,
+    "b": 3.5133812857142885
+   },
+   {
+    "t": "gehen bei mir bleibt,",
+    "a": 3.5133812857142885,
+    "b": 4.794095571428571
+   },
+   {
+    "t": "weil sie mir halt schon",
+    "a": 4.794095571428571,
+    "b": 5.908751905660381
+   },
+   {
+    "t": "mehrfach abgehauen ist im",
+    "a": 5.908751905660381,
+    "b": 6.953657566037734
+   },
+   {
+    "t": "Galopp, also im gestreckten",
+    "a": 6.953657566037734,
+    "b": 9.683327919540233
+   },
+   {
+    "t": "Galopp dann bis zum Stall",
+    "a": 9.683327919540233,
+    "b": 10.902937114942532
+   },
+   {
+    "t": "durchgelaufen ist und ich",
+    "a": 10.902937114942532,
+    "b": 12.12254631034483
+   },
+   {
+    "t": "nicht mehr die Kontrolle",
+    "a": 12.12254631034483,
+    "b": 13.631541999999996
+   },
+   {
+    "t": "draußen hatte und das vorher",
+    "a": 13.631541999999996,
+    "b": 15.796029500000003
+   },
+   {
+    "t": "auch nicht lesen konnte,",
+    "a": 15.796029500000003,
+    "b": 17.661967000000004
+   },
+   {
+    "t": "wann die Gefahr besteht,",
+    "a": 17.661967000000004,
+    "b": 19.384530636363635
+   },
+   {
+    "t": "dass sie sich losreißt.",
+    "a": 19.384530636363635,
+    "b": 20.840292000000005
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "file": "02 Vorher Von jetzt auf gleich",
+  "s": "1:43.50",
+  "e": "2:01.32",
+  "hook": "Kein Schnaufen, keine Vorwarnung. Und dann war sie weg.",
+  "S2": 102.657,
+  "E2": 121.39,
+  "segs": [
+   [
+    102.657,
+    121.39
+   ]
+  ],
+  "dur": 18.73,
+  "subs": [
+   {
+    "t": "Anders als bei Hochblütern ist",
+    "a": 0,
+    "b": 2.935292000000004
+   },
+   {
+    "t": "es beim Kalti halt frisst in",
+    "a": 2.935292000000004,
+    "b": 4.892792
+   },
+   {
+    "t": "sich hinein und da kann man es",
+    "a": 4.892792,
+    "b": 8.0294185060241
+   },
+   {
+    "t": "dann eben nicht erkennen durch",
+    "a": 8.0294185060241,
+    "b": 9.799779951807224
+   },
+   {
+    "t": "Schnaufen oder Aufbauen,",
+    "a": 9.799779951807224,
+    "b": 11.227490795180714
+   },
+   {
+    "t": "sondern das war für mich",
+    "a": 11.227490795180714,
+    "b": 12.671316390243902
+   },
+   {
+    "t": "spontan von jetzt auf gleich",
+    "a": 12.671316390243902,
+    "b": 14.29425541463415
+   },
+   {
+    "t": "und dann hat sie den Hals",
+    "a": 14.29425541463415,
+    "b": 15.749304195121951
+   },
+   {
+    "t": "steif gemacht und ist dann",
+    "a": 15.749304195121951,
+    "b": 17.098086117647057
+   },
+   {
+    "t": "wirklich durchgeschossen und",
+    "a": 17.098086117647057,
+    "b": 18.292203764705874
+   },
+   {
+    "t": "war weg.",
+    "a": 18.292203764705874,
+    "b": 18.73316700000001
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "file": "03 Vorher Happy Birthday",
+  "s": "0:15.40",
+  "e": "0:34.26",
+  "hook": "So nervös, dass ich nur noch Happy Birthday gesungen habe.",
+  "S2o": 15.2,
+  "S2": 15.2,
+  "E2": 34.376,
+  "segs": [
+   [
+    15.2,
+    34.376
+   ]
+  ],
+  "dur": 19.18,
+  "subs": [
+   {
+    "t": "Und als wir angefangen hatten,",
+    "a": 0,
+    "b": 2.721095890410961
+   },
+   {
+    "t": "das war ja im März,",
+    "a": 2.721095890410961,
+    "b": 4.2044999999999995
+   },
+   {
+    "t": "wo sie Geburtstag hatte,",
+    "a": 4.2044999999999995,
+    "b": 5.552416666666666
+   },
+   {
+    "t": "und da war ich so nervös,",
+    "a": 5.552416666666666,
+    "b": 6.954250000000002
+   },
+   {
+    "t": "dass ich dann wirklich nur",
+    "a": 6.954250000000002,
+    "b": 8.440000000000001
+   },
+   {
+    "t": "Happy Birthday to you gesungen",
+    "a": 8.440000000000001,
+    "b": 9.750454545454545
+   },
+   {
+    "t": "habe, einmal nach dem anderen",
+    "a": 9.750454545454545,
+    "b": 11.018636363636364
+   },
+   {
+    "t": "Mal.",
+    "a": 11.018636363636364,
+    "b": 11.350000000000001
+   },
+   {
+    "t": "Und dann sind wir heile wieder",
+    "a": 11.350000000000001,
+    "b": 13.299423076923077
+   },
+   {
+    "t": "zu Hause angekommen.",
+    "a": 13.299423076923077,
+    "b": 14.740000000000002
+   },
+   {
+    "t": "Das war schon einmal ein ganz",
+    "a": 14.740000000000002,
+    "b": 17.117358490566037
+   },
+   {
+    "t": "wichtiger Schritt,",
+    "a": 17.117358490566037,
+    "b": 17.95622641509434
+   },
+   {
+    "t": "dass das geklappt hatte.",
+    "a": 17.95622641509434,
+    "b": 19.175853999999998
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "file": "04 Vorher 880 Kilo",
+  "s": "2:48.90",
+  "e": "3:10.89",
+  "hook": "Wenn sich neben dir 880 Kilo aufregen.",
+  "S2": 168.676,
+  "E2": 191.002,
+  "segs": [
+   [
+    168.676,
+    191.002
+   ]
+  ],
+  "dur": 22.33,
+  "subs": [
+   {
+    "t": "Dadurch wurde ich ruhiger,",
+    "a": 0,
+    "b": 3.0336010722891444
+   },
+   {
+    "t": "dadurch wurde sie ruhiger und",
+    "a": 3.0336010722891444,
+    "b": 4.627576975903622
+   },
+   {
+    "t": "dann schaukelte sich das nicht",
+    "a": 4.627576975903622,
+    "b": 6.274685409638579
+   },
+   {
+    "t": "so fürchterlich auf.",
+    "a": 6.274685409638579,
+    "b": 7.187332999999995
+   },
+   {
+    "t": "Das war immer das Problem,",
+    "a": 7.187332999999995,
+    "b": 8.270707999999985
+   },
+   {
+    "t": "wenn ich dann neben ihr",
+    "a": 8.270707999999985,
+    "b": 9.233708000000007
+   },
+   {
+    "t": "merkte, da regen sich 880 Kilo",
+    "a": 9.233708000000007,
+    "b": 10.809407675324678
+   },
+   {
+    "t": "auf, da bleibe ich dann nicht",
+    "a": 10.809407675324678,
+    "b": 12.422394688311698
+   },
+   {
+    "t": "ruhig oder bin nicht ruhig",
+    "a": 12.422394688311698,
+    "b": 13.904083000000014
+   },
+   {
+    "t": "geblieben, weil ich dann das",
+    "a": 13.904083000000014,
+    "b": 15.26128300000002
+   },
+   {
+    "t": "Bild im Hinterkopf hatte,",
+    "a": 15.26128300000002,
+    "b": 16.478082999999998
+   },
+   {
+    "t": "dann ist sie gleich",
+    "a": 16.478082999999998,
+    "b": 17.444083000000006
+   },
+   {
+    "t": "wahrscheinlich wieder weg und",
+    "a": 17.444083000000006,
+    "b": 18.531583000000012
+   },
+   {
+    "t": "dann war sie weg.",
+    "a": 18.531583000000012,
+    "b": 19.904083000000014
+   },
+   {
+    "t": "Und das hat sich jetzt",
+    "a": 19.904083000000014,
+    "b": 21.140199279069776
+   },
+   {
+    "t": "definitiv geändert.",
+    "a": 21.140199279069776,
+    "b": 22.325646000000006
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "file": "05 Geholfen Mut gefasst",
+  "s": "2:07.56",
+  "e": "2:30.15",
+  "hook": "Als Erstes habe ich den Mut gefasst, es wieder anzugehen.",
+  "S2": 127.46,
+  "E2": 150.462,
+  "segs": [
+   [
+    127.46,
+    150.462
+   ]
+  ],
+  "dur": 23,
+  "subs": [
+   {
+    "t": "Dass ich für mich selber den",
+    "a": 0,
+    "b": 1.9281012658227894
+   },
+   {
+    "t": "Mut gefasst hatte,",
+    "a": 1.9281012658227894,
+    "b": 3.1258227848101114
+   },
+   {
+    "t": "es überhaupt wieder anzugehen.",
+    "a": 3.1258227848101114,
+    "b": 7.47999999999999
+   },
+   {
+    "t": "Und dann haben wir ja diese",
+    "a": 7.47999999999999,
+    "b": 8.97333333333333
+   },
+   {
+    "t": "ganzen Sachen zum",
+    "a": 8.97333333333333,
+    "b": 9.933333333333309
+   },
+   {
+    "t": "Selbstmanagement,",
+    "a": 9.933333333333309,
+    "b": 10.893333333333317
+   },
+   {
+    "t": "dass man sich da irgendwie so",
+    "a": 10.893333333333317,
+    "b": 12.53459459459458
+   },
+   {
+    "t": "einige Sachen einredet,",
+    "a": 12.53459459459458,
+    "b": 15.009999999999991
+   },
+   {
+    "t": "die ganzen Übungen,",
+    "a": 15.009999999999991,
+    "b": 16.328518518518507
+   },
+   {
+    "t": "die wir da gemacht haben,",
+    "a": 16.328518518518507,
+    "b": 18.042592592592598
+   },
+   {
+    "t": "noch einmal mit Freiarbeit und",
+    "a": 18.042592592592598,
+    "b": 20.086296296296297
+   },
+   {
+    "t": "so, dass die Kommunikation",
+    "a": 20.086296296296297,
+    "b": 21.64348837209303
+   },
+   {
+    "t": "einfach besser ist.",
+    "a": 21.64348837209303,
+    "b": 23.00177099999999
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "file": "06 Geholfen Aha beim Longieren",
+  "s": "3:16.74",
+  "e": "3:31.71",
+  "hook": "Sie wollte weg. Und ich konnte sie halten.",
+  "S2": 196.515,
+  "E2": 211.848,
+  "segs": [
+   [
+    196.515,
+    203.119
+   ],
+   [
+    203.919,
+    211.848
+   ]
+  ],
+  "dur": 14.53,
+  "subs": [
+   {
+    "t": "Also ich hatte sie longiert",
+    "a": 0,
+    "b": 1.9851460000000145
+   },
+   {
+    "t": "und sie hatte dann versucht",
+    "a": 1.9851460000000145,
+    "b": 3.745146000000034
+   },
+   {
+    "t": "wegzukommen und da habe ich",
+    "a": 3.745146000000034,
+    "b": 5.535146000000026
+   },
+   {
+    "t": "sie halten können.",
+    "a": 5.535146000000026,
+    "b": 7.164853999999991
+   },
+   {
+    "t": "Und da ist sie nicht über den",
+    "a": 7.164853999999991,
+    "b": 8.503878390243898
+   },
+   {
+    "t": "Reitplatz weg geschossen und",
+    "a": 8.503878390243898,
+    "b": 9.798268634146325
+   },
+   {
+    "t": "das hat mir dann schon einmal",
+    "a": 9.798268634146325,
+    "b": 11.125938337349396
+   },
+   {
+    "t": "die Sicherheit auch für",
+    "a": 11.125938337349396,
+    "b": 12.158227493975886
+   },
+   {
+    "t": "draußen gegeben.",
+    "a": 12.158227493975886,
+    "b": 12.889432313253025
+   },
+   {
+    "t": "Das war sicherlich ein",
+    "a": 12.889432313253025,
+    "b": 13.87870942168675
+   },
+   {
+    "t": "Aha-Moment.",
+    "a": 13.87870942168675,
+    "b": 14.532958000000008
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "file": "07 Geholfen Erst spazieren dann reiten",
+  "s": "0:35.07",
+  "e": "1:00.10",
+  "hook": "Erst spazieren. Dann die erste Schrittrunde allein.",
+  "E2o": 59.75,
+  "S2": 34.843,
+  "E2": 59.75,
+  "segs": [
+   [
+    34.843,
+    45.065
+   ],
+   [
+    45.779,
+    59.75
+   ]
+  ],
+  "dur": 24.19,
+  "subs": [
+   {
+    "t": "Und dann haben wir nach und",
+    "a": 0,
+    "b": 1.8748432820512804
+   },
+   {
+    "t": "nach die Runden erhöht und es",
+    "a": 1.8748432820512804,
+    "b": 3.6406125128205105
+   },
+   {
+    "t": "wurde einfach immer besser mit",
+    "a": 3.6406125128205105,
+    "b": 5.416791999999994
+   },
+   {
+    "t": "dem Spazieren gehen.",
+    "a": 5.416791999999994,
+    "b": 6.447701090909085
+   },
+   {
+    "t": "Es kam immer mehr Routine",
+    "a": 6.447701090909085,
+    "b": 7.724064727272726
+   },
+   {
+    "t": "herein.",
+    "a": 7.724064727272726,
+    "b": 8.596791999999994
+   },
+   {
+    "t": "Dadurch wurden wir beide",
+    "a": 8.596791999999994,
+    "b": 9.664973818181814
+   },
+   {
+    "t": "ruhiger und das war einfach",
+    "a": 9.664973818181814,
+    "b": 11.712078684210518
+   },
+   {
+    "t": "unheimlich schön.",
+    "a": 11.712078684210518,
+    "b": 13.343604999999997
+   },
+   {
+    "t": "Und von daher habe ich mich",
+    "a": 13.343604999999997,
+    "b": 14.828629390243897
+   },
+   {
+    "t": "dann irgendwann auch getraut,",
+    "a": 14.828629390243897,
+    "b": 16.41972695121951
+   },
+   {
+    "t": "mich daraufzusetzen und die",
+    "a": 16.41972695121951,
+    "b": 18.112604999999995
+   },
+   {
+    "t": "erste Schrittrunde zu reiten.",
+    "a": 18.112604999999995,
+    "b": 19.493604999999995
+   },
+   {
+    "t": "Das war dann auch erst einmal",
+    "a": 19.493604999999995,
+    "b": 20.645678170731706
+   },
+   {
+    "t": "wieder die kleine Runde und",
+    "a": 20.645678170731706,
+    "b": 21.720946463414627
+   },
+   {
+    "t": "das haben wir dann auch immer",
+    "a": 21.720946463414627,
+    "b": 23.12499524390244
+   },
+   {
+    "t": "weiter ausgeweitet.",
+    "a": 23.12499524390244,
+    "b": 24.192604999999993
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "file": "08 Geholfen Allein ist anders",
+  "s": "4:17.40",
+  "e": "4:44.10",
+  "hook": "Die Runden kannte sie. Allein war sie trotzdem unsicherer.",
+  "S2": 257.3,
+  "E2": 284.175,
+  "segs": [
+   [
+    257.3,
+    279.438
+   ],
+   [
+    280.586,
+    284.175
+   ]
+  ],
+  "dur": 25.73,
+  "subs": [
+   {
+    "t": "Ja, und vor allen Dingen,",
+    "a": 0,
+    "b": 1.298234567901261
+   },
+   {
+    "t": "wie gesagt, auch alleine,",
+    "a": 1.298234567901261,
+    "b": 2.540777777777862
+   },
+   {
+    "t": "ohne dass man auf andere",
+    "a": 2.540777777777862,
+    "b": 3.7755256410256948
+   },
+   {
+    "t": "angewiesen ist.",
+    "a": 3.7755256410256948,
+    "b": 4.563012820512881
+   },
+   {
+    "t": "Das war natürlich eine Hilfe,",
+    "a": 4.563012820512881,
+    "b": 6.03955128205132
+   },
+   {
+    "t": "sicherlich, dass wir das",
+    "a": 6.03955128205132,
+    "b": 7.300000000000068
+   },
+   {
+    "t": "Gelände schon mit",
+    "a": 7.300000000000068,
+    "b": 8.280000000000086
+   },
+   {
+    "t": "Begleitpferden am Anfang",
+    "a": 8.280000000000086,
+    "b": 9.641111111111172
+   },
+   {
+    "t": "einmal erkundet hatten,",
+    "a": 9.641111111111172,
+    "b": 10.947777777777844
+   },
+   {
+    "t": "sodass sie da nicht ganz ins",
+    "a": 10.947777777777844,
+    "b": 12.568750000000023
+   },
+   {
+    "t": "Ungewisse fiel,",
+    "a": 12.568750000000023,
+    "b": 13.420750000000055
+   },
+   {
+    "t": "als wir draußen unterwegs",
+    "a": 13.420750000000055,
+    "b": 14.805250000000058
+   },
+   {
+    "t": "waren, sondern sie die Runden",
+    "a": 14.805250000000058,
+    "b": 16.366000000000042
+   },
+   {
+    "t": "im Prinzip ja schon kannte.",
+    "a": 16.366000000000042,
+    "b": 18.37000000000006
+   },
+   {
+    "t": "Aber alleine fühlte sie sich",
+    "a": 18.37000000000006,
+    "b": 19.918088235294192
+   },
+   {
+    "t": "dann halt doch noch einmal",
+    "a": 19.918088235294192,
+    "b": 21.359411764705953
+   },
+   {
+    "t": "unsicherer.",
+    "a": 21.359411764705953,
+    "b": 22.50285400000007
+   },
+   {
+    "t": "Da könnte ja doch noch einmal",
+    "a": 22.50285400000007,
+    "b": 23.796963589041184
+   },
+   {
+    "t": "der Säbelzahntiger aus dem",
+    "a": 23.796963589041184,
+    "b": 24.96166221917815
+   },
+   {
+    "t": "Gebüsch kommen.",
+    "a": 24.96166221917815,
+    "b": 25.727062000000046
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "file": "09 Ergebnis Ich wollte unabhaengig werden",
+  "s": "0:00.54",
+  "e": "0:15.30",
+  "hook": "Ich wollte endlich allein mit meinem Pferd raus.",
+  "E2o": 14.85,
+  "S2": 0.44,
+  "E2": 14.85,
+  "segs": [
+   [
+    0.44,
+    14.85
+   ]
+  ],
+  "dur": 14.41,
+  "subs": [
+   {
+    "t": "Ich bin schon immer einmal mit",
+    "a": 0,
+    "b": 1.9944444444444445
+   },
+   {
+    "t": "anderen Pferden draußen",
+    "a": 1.9944444444444445,
+    "b": 3.4611111111111112
+   },
+   {
+    "t": "gewesen, sowohl spazieren",
+    "a": 3.4611111111111112,
+    "b": 5.0809999999999995
+   },
+   {
+    "t": "gehend als auch Schrittrunden",
+    "a": 5.0809999999999995,
+    "b": 6.695615384615384
+   },
+   {
+    "t": "reitend.",
+    "a": 6.695615384615384,
+    "b": 8.26
+   },
+   {
+    "t": "Und für mich war es jetzt",
+    "a": 8.26,
+    "b": 9.723703703703704
+   },
+   {
+    "t": "einfach wichtig,",
+    "a": 9.723703703703704,
+    "b": 10.68074074074074
+   },
+   {
+    "t": "dass ich unabhängig werde und",
+    "a": 10.68074074074074,
+    "b": 12.36962962962963
+   },
+   {
+    "t": "alleine herausgehen kann mit",
+    "a": 12.36962962962963,
+    "b": 14.41
+   },
+   {
+    "t": "Flora.",
+    "a": 14.41,
+    "b": 14.41
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "file": "10 Ergebnis Nicht mehr angewiesen",
+  "s": "1:00.20",
+  "e": "1:15.90",
+  "hook": "Bei schönem Wetter einfach allein raus.",
+  "S2o": 60.55,
+  "S2": 60.55,
+  "E2": 76.032,
+  "segs": [
+   [
+    60.55,
+    76.032
+   ]
+  ],
+  "dur": 15.48,
+  "subs": [
+   {
+    "t": "Und das ist schon echt klasse,",
+    "a": 0,
+    "b": 1.7142073170731749
+   },
+   {
+    "t": "dass ich da jetzt in der",
+    "a": 1.7142073170731749,
+    "b": 3.5010000000000048
+   },
+   {
+    "t": "Richtung unabhängig bin von",
+    "a": 3.5010000000000048,
+    "b": 5.040666666666667
+   },
+   {
+    "t": "den anderen und einfach bei",
+    "a": 5.040666666666667,
+    "b": 6.580333333333343
+   },
+   {
+    "t": "schönem Wetter Flora nehmen",
+    "a": 6.580333333333343,
+    "b": 8.180000000000007
+   },
+   {
+    "t": "kann und sagen kann,",
+    "a": 8.180000000000007,
+    "b": 9.35650602409639
+   },
+   {
+    "t": "wir gehen jetzt einfach hinaus",
+    "a": 9.35650602409639,
+    "b": 11.093253012048194
+   },
+   {
+    "t": "und ich bin da nicht irgendwie",
+    "a": 11.093253012048194,
+    "b": 12.86
+   },
+   {
+    "t": "auf jemanden angewiesen oder",
+    "a": 12.86,
+    "b": 14.126842105263165
+   },
+   {
+    "t": "muss auf dem Platz bleiben.",
+    "a": 14.126842105263165,
+    "b": 15.481813000000002
+   }
+  ]
+ },
+ {
+  "n": 11,
+  "file": "11 Empfehlung Am Stall weiterempfohlen",
+  "s": "3:53.61",
+  "e": "4:08.91",
+  "hook": "Man kann auch allein rausgehen.",
+  "S2": 233.51,
+  "E2": 249.06,
+  "segs": [
+   [
+    233.51,
+    249.06
+   ]
+  ],
+  "dur": 15.55,
+  "subs": [
+   {
+    "t": "Aber da habe ich dann auch",
+    "a": 0,
+    "b": 1.5026829268292659
+   },
+   {
+    "t": "gesagt, das hilft,",
+    "a": 1.5026829268292659,
+    "b": 2.4897560975609565
+   },
+   {
+    "t": "man kommt hinaus,",
+    "a": 2.4897560975609565,
+    "b": 3.424878048780471
+   },
+   {
+    "t": "man kommt weg vom Stall,",
+    "a": 3.424878048780471,
+    "b": 4.8779518072288965
+   },
+   {
+    "t": "man kann auch alleine",
+    "a": 4.8779518072288965,
+    "b": 6.317228915662639
+   },
+   {
+    "t": "hinausgehen und von daher,",
+    "a": 6.317228915662639,
+    "b": 8.083614457831317
+   },
+   {
+    "t": "also eigentlich allen,",
+    "a": 8.083614457831317,
+    "b": 9.588313253012046
+   },
+   {
+    "t": "die das Problem haben,",
+    "a": 9.588313253012046,
+    "b": 10.959283950617248
+   },
+   {
+    "t": "dass sie nicht vom Stall weg",
+    "a": 10.959283950617248,
+    "b": 12.559296296296253
+   },
+   {
+    "t": "können, würde ich das",
+    "a": 12.559296296296253,
+    "b": 13.773098765432053
+   },
+   {
+    "t": "empfehlen, auf jeden Fall.",
+    "a": 13.773098765432053,
+    "b": 15.549999999999983
+   }
+  ]
+ },
+ {
+  "n": 12,
+  "file": "12 Vorher komplett Abgehauen ohne Vorwarnung",
+  "s": "1:21.69",
+  "e": "2:01.32",
+  "hook": "Sie ist mir mehrfach abgehauen. Und ich habe es nie kommen sehen.",
+  "S2": 81.495,
+  "E2": 121.39,
+  "segs": [
+   [
+    81.495,
+    121.39
+   ]
+  ],
+  "dur": 39.9,
+  "subs": [
+   {
+    "t": "Dass ich nicht sicher war,",
+    "a": 0,
+    "b": 1.7669527142857078
+   },
+   {
+    "t": "ob sie draußen beim Spazieren",
+    "a": 1.7669527142857078,
+    "b": 3.5133812857142885
+   },
+   {
+    "t": "gehen bei mir bleibt,",
+    "a": 3.5133812857142885,
+    "b": 4.794095571428571
+   },
+   {
+    "t": "weil sie mir halt schon",
+    "a": 4.794095571428571,
+    "b": 5.908751905660381
+   },
+   {
+    "t": "mehrfach abgehauen ist im",
+    "a": 5.908751905660381,
+    "b": 6.953657566037734
+   },
+   {
+    "t": "Galopp, also im gestreckten",
+    "a": 6.953657566037734,
+    "b": 9.683327919540233
+   },
+   {
+    "t": "Galopp dann bis zum Stall",
+    "a": 9.683327919540233,
+    "b": 10.902937114942532
+   },
+   {
+    "t": "durchgelaufen ist und ich",
+    "a": 10.902937114942532,
+    "b": 12.12254631034483
+   },
+   {
+    "t": "nicht mehr die Kontrolle",
+    "a": 12.12254631034483,
+    "b": 13.631541999999996
+   },
+   {
+    "t": "draußen hatte und das vorher",
+    "a": 13.631541999999996,
+    "b": 15.796029500000003
+   },
+   {
+    "t": "auch nicht lesen konnte,",
+    "a": 15.796029500000003,
+    "b": 17.661967000000004
+   },
+   {
+    "t": "wann die Gefahr besteht,",
+    "a": 17.661967000000004,
+    "b": 19.384530636363635
+   },
+   {
+    "t": "dass sie sich losreißt.",
+    "a": 19.384530636363635,
+    "b": 22.005167
+   },
+   {
+    "t": "Anders als bei Hochblütern ist",
+    "a": 22.005167,
+    "b": 24.097667
+   },
+   {
+    "t": "es beim Kalti halt frisst in",
+    "a": 24.097667,
+    "b": 26.055166999999997
+   },
+   {
+    "t": "sich hinein und da kann man es",
+    "a": 26.055166999999997,
+    "b": 29.191793506024098
+   },
+   {
+    "t": "dann eben nicht erkennen durch",
+    "a": 29.191793506024098,
+    "b": 30.96215495180722
+   },
+   {
+    "t": "Schnaufen oder Aufbauen,",
+    "a": 30.96215495180722,
+    "b": 32.38986579518071
+   },
+   {
+    "t": "sondern das war für mich",
+    "a": 32.38986579518071,
+    "b": 33.8336913902439
+   },
+   {
+    "t": "spontan von jetzt auf gleich",
+    "a": 33.8336913902439,
+    "b": 35.45663041463415
+   },
+   {
+    "t": "und dann hat sie den Hals",
+    "a": 35.45663041463415,
+    "b": 36.91167919512195
+   },
+   {
+    "t": "steif gemacht und ist dann",
+    "a": 36.91167919512195,
+    "b": 38.260461117647054
+   },
+   {
+    "t": "wirklich durchgeschossen und",
+    "a": 38.260461117647054,
+    "b": 39.45457876470587
+   },
+   {
+    "t": "war weg.",
+    "a": 39.45457876470587,
+    "b": 39.895542000000006
+   }
+  ]
+ },
+ {
+  "n": 13,
+  "file": "13 Weg in die Unabhaengigkeit",
+  "s": "0:35.07",
+  "e": "1:15.90",
+  "hook": "Erst spazieren, dann reiten. Heute bin ich unabhängig.",
+  "S2": 34.843,
+  "E2": 76.032,
+  "segs": [
+   [
+    34.843,
+    45.065
+   ],
+   [
+    45.779,
+    59.732
+   ],
+   [
+    60.413,
+    76.032
+   ]
+  ],
+  "dur": 39.79,
+  "subs": [
+   {
+    "t": "Und dann haben wir nach und",
+    "a": 0,
+    "b": 1.8748432820512804
+   },
+   {
+    "t": "nach die Runden erhöht und es",
+    "a": 1.8748432820512804,
+    "b": 3.6406125128205105
+   },
+   {
+    "t": "wurde einfach immer besser mit",
+    "a": 3.6406125128205105,
+    "b": 5.416791999999994
+   },
+   {
+    "t": "dem Spazieren gehen.",
+    "a": 5.416791999999994,
+    "b": 6.447701090909085
+   },
+   {
+    "t": "Es kam immer mehr Routine",
+    "a": 6.447701090909085,
+    "b": 7.724064727272726
+   },
+   {
+    "t": "herein.",
+    "a": 7.724064727272726,
+    "b": 8.596791999999994
+   },
+   {
+    "t": "Dadurch wurden wir beide",
+    "a": 8.596791999999994,
+    "b": 9.664973818181814
+   },
+   {
+    "t": "ruhiger und das war einfach",
+    "a": 9.664973818181814,
+    "b": 11.712078684210518
+   },
+   {
+    "t": "unheimlich schön.",
+    "a": 11.712078684210518,
+    "b": 13.343604999999997
+   },
+   {
+    "t": "Und von daher habe ich mich",
+    "a": 13.343604999999997,
+    "b": 14.828629390243897
+   },
+   {
+    "t": "dann irgendwann auch getraut,",
+    "a": 14.828629390243897,
+    "b": 16.41972695121951
+   },
+   {
+    "t": "mich daraufzusetzen und die",
+    "a": 16.41972695121951,
+    "b": 18.112604999999995
+   },
+   {
+    "t": "erste Schrittrunde zu reiten.",
+    "a": 18.112604999999995,
+    "b": 19.493604999999995
+   },
+   {
+    "t": "Das war dann auch erst einmal",
+    "a": 19.493604999999995,
+    "b": 20.645678170731706
+   },
+   {
+    "t": "wieder die kleine Runde und",
+    "a": 20.645678170731706,
+    "b": 21.720946463414627
+   },
+   {
+    "t": "das haben wir dann auch immer",
+    "a": 21.720946463414627,
+    "b": 23.12499524390244
+   },
+   {
+    "t": "weiter ausgeweitet.",
+    "a": 23.12499524390244,
+    "b": 24.174229999999994
+   },
+   {
+    "t": "Und das ist schon echt klasse,",
+    "a": 24.174229999999994,
+    "b": 26.025312317073166
+   },
+   {
+    "t": "dass ich da jetzt in der",
+    "a": 26.025312317073166,
+    "b": 27.812104999999995
+   },
+   {
+    "t": "Richtung unabhängig bin von",
+    "a": 27.812104999999995,
+    "b": 29.351771666666657
+   },
+   {
+    "t": "den anderen und einfach bei",
+    "a": 29.351771666666657,
+    "b": 30.891438333333333
+   },
+   {
+    "t": "schönem Wetter Flora nehmen",
+    "a": 30.891438333333333,
+    "b": 32.491105
+   },
+   {
+    "t": "kann und sagen kann,",
+    "a": 32.491105,
+    "b": 33.66761102409638
+   },
+   {
+    "t": "wir gehen jetzt einfach hinaus",
+    "a": 33.66761102409638,
+    "b": 35.404358012048185
+   },
+   {
+    "t": "und ich bin da nicht irgendwie",
+    "a": 35.404358012048185,
+    "b": 37.17110499999999
+   },
+   {
+    "t": "auf jemanden angewiesen oder",
+    "a": 37.17110499999999,
+    "b": 38.437947105263156
+   },
+   {
+    "t": "muss auf dem Platz bleiben.",
+    "a": 38.437947105263156,
+    "b": 39.79291799999999
+   }
+  ]
+ }
+]

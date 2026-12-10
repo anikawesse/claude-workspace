@@ -14,8 +14,9 @@ Stand: 26.10.2026
 | Videotraining | 0 € | Videotraining / Verlasspferd |
 | Facebook-Gruppe | 0 € | Gruppe |
 | Notfall-Paket | 27 € | Gelände |
-| Energetik-Webinar | 0 € | Webinar / Magie |
+| Energetik-Webinar | 0 € | Magie / Magi („Webinar“ am 08.12.2026 entfernt, gehört jetzt allein zum Gelände-Workshop) |
 | Gelände-Schlüssel Kurs (direkt) | 27 € (EB) | Schlüssel |
+| Gelände-Workshop (Anmeldung, IG + FB „Gelände-Webinar") | 0 € | **Workshop6** / Workshop 6 (seit 08.12.2026), weiter auch Webinar, webina, geländeausflug, ausflug |
 
 ## Automation „Willkommen Follower“ (Follow to DM)
 

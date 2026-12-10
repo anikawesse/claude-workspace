@@ -39,3 +39,7 @@ ffmpeg -y -ss 0 -t 7 -i <clip.mp4> -i <hookN.png> -filter_complex "[0:v]scale=10
 4. Rendern: `bash render_shorts.sh <plan.json> <overlay-ordner> <rohclip-ordner> "<...>\Vorlage Reels\Fertig"` → `Fertig\MM-TT Titel\Short 1..5.mp4`. Ablauf: 0 bis 3,2 s Situation allein, ab 3,2 s oben + Ansatz 1, ab 6 s Ansatz 2, 9 s.
 5. ffmpeg: das aus der CapCut-Installation (`AppData\Local\CapCut\Apps\<version>\ffmpeg.exe`). Dort fehlt libx264 und `h264_mf` stürzt ab, deshalb NVIDIA-Encoder `h264_nvenc`. Ein frisch geladenes ffmpeg darf Claude im Auto-Modus nicht starten.
 6. Clip-Notizen 06.11.: `3.mp4` ist identisch mit `Flow_VID_20260822_150130_02_011_1.mp4`, `20250401_094107.mp4` hat nur 4 s → beide nicht nutzen.
+
+## Interview-Snippets (seit 08.12.2026)
+
+Erfolgsinterviews als hochkante Reels mit Hook und Untertiteln: Skripte und Anleitung in `interview-snippets/README.md`. Schnittdaten von Susanne und Sabine in `outputs/gelaende-calls/snippets-schnittdaten/`.

@@ -64,3 +64,85 @@ Gemeint ist, dass Flora die Runden zwar von den Ausritten mit Begleitpferden kan
 - **Reel/Karussell „Das Bild im Hinterkopf“:** Das 880-Kilo-Zitat zeigt, wie sich Kopfkino und Stress beim Pferd gegenseitig aufschaukeln.
 - **Tinas Kern-Einwand „allein umsetzbar?“:** Sabines Wort „unabhängig“ und „nicht auf jemanden angewiesen“ ist ihr eigenes Wording dafür.
 - ⚠️ **Positionierung:** Der Empfehlungssatz „vom Stall weg“ passt eher zum Gelände-Schlüssel oder zu Frontend-Content. Fürs Programm lieber die Zitate zu Unabhängigkeit, Kontrolle und „jede Situation meistern“ nehmen (Mentorin: Programm nicht über „vom Hof kommen“ verkaufen).
+
+---
+
+## Susanne H. mit Beach Boy (KWPN-Wallach, 20 Jahre, 1,74 m)
+
+**Interview:** 01.12.2026, nach Programmende. Volltext: `transkripte/2026-12-01-erfolgsinterview-susanne.md` (Rohdatei `…-roh.vtt`).
+**Ihre Geschichte in einem Satz:** Beach Boy blieb am Hoftor stehen „wie ein Felsblock“, stieg und schlug mit den Vorderhufen, sie hatte schon beim Gedanken ans Rausgehen Panik. Heute gehen sie eine halbe Stunde spazieren, in der Gruppe ist er sogar vorausgegangen, und beide vertrauen einander.
+
+### Vorher (das Problem)
+
+> „Der Beach ist partout nicht vom Hof runtergegangen. Also, es war, der ging einfach nicht. Der ist dann stehen geblieben und wirklich wie ein Felsblock gestanden.“
+
+> „Er hat sich reingesteigert. Ich habe mich reingesteigert. Ich habe so geschwitzt, ich hätte eigentlich gleich heimfahren können.“
+
+> „Wenn [ich] nur daran denke, dass ich jetzt rausgehe mit dem, dann geht mein Puls nach oben. Ich fange zu schwitzen an und ich krieg einfach also so eine Vorstufe von Panik.“
+
+> „Ich hatte im Kopf schon dieses Bild: Okay, jetzt steigt er gleich, dann lässt du los, dann weißt du eigentlich gar nicht, was du machst, dann rennt er weg. […] Aber gleich ist es so weit. Das war in meinem Kopf.“
+
+### Was ihr im Programm geholfen hat
+
+> „Aber am besten war eigentlich wirklich dieses Visualisieren, von zu Hause aus immer wieder durchspielen.“
+
+> „[…] auch für mein Nervensystem, dass es merkt: Guck mal, heute ist ja gar nichts passiert, auch wenn gar kein Pferd dabei war. Ja, weil es ja nur in meinem Kopf war. Aber dieses Erfolgserlebnis war irgendwie trotzdem bei mir da, und das hat mir sehr geholfen.“
+
+> „Ich war immer der Meinung, wenn ich heute bis zum Tor komme, dann muss ich morgen eigentlich einen Schritt weitergehen.“ … „Also, mir hat geholfen, Annäherung und Rückzug und eben das aus meinem Kopf zu streichen, dass man ein gewisses Ziel hat, sondern einfach üben, einfach machen und aufeinander Rücksicht nehmen […], weil jeder Tag ist anders.“
+
+### Aha (kein Moment, ein Prozess)
+
+> „Es war kein Aha-Moment in dem Sinn. Das war bei mir irgendwie so ein schleichender Übergang.“ … „Ja, guck mal, wie weit wir jetzt schon gekommen sind.“
+
+### Das Ergebnis: Gelände und Vertrauen
+
+> „Spazieren gehen: Wir können, eine halbe Stunde sind wir schon unterwegs.“
+
+> „Also unser Erfolg ist, wir können überhaupt grundsätzlich mal ins Gelände gehen, und das Vertrauen, das wir zueinander haben.“
+
+> „Ich habe ihn jetzt auch erst seit einem Jahr. Aber zum ersten Mal ist es wirklich da, wo ich sag: Ich vertraue ihm, und er vertraut aber definitiv auch mir.“
+
+**In der Gruppe vorausgegangen** (früher hing er sich immer hinten an):
+> „Ich wollte ihm nicht das Gefühl geben, jetzt muss er sich noch irgendwie perfekt hinstellen, Kopf nach unten, oder irgendwie so, sondern ich dachte jetzt: Lauf einfach, mach dein Ding.“
+
+> „Wir haben uns unterhalten. Also, ich habe immer wieder mit ihm geredet, und er hat dann wieder geguckt, irgendwie, wo was raschelt. Und dann habe ich gesagt: Ach, siehst du, das ist nur ein Baum.“
+
+> „Er hat das Vertrauen in mich gefunden. […] Aber ich glaube tatsächlich auch ein Vertrauen in sich selbst, dass er das kann.“
+
+### Ruhe, auch an schlechten Tagen
+
+> „Früher hätte ich auch gedacht, zum Beispiel an dem einen Tag, wo er dann nicht rausgegangen ist, da hätte ich mir bestimmt gedacht: Ach, Scheiße, morgen gleich noch mal. Und dann muss das aber funktionieren. […] Und ich dachte mir: Nee, es wird schon alles wieder werden.“
+
+> „Also, da ist einfach mittlerweile so eine Ruhe eingekehrt. Ich muss sagen, das hat sich aber auch auf alles übertragen.“
+
+### Übertragung auf den ganzen Alltag
+
+> „Ich habe so ein tiefes Vertrauen in ihn einfach mittlerweile, auch beim Putzen. Ich weiß, wenn er sich umdreht, da passiert nichts.“
+
+> „Also diese Erfahrung, die wir im Gelände gemacht haben, die hat sich einfach komplett auf unser ganzes Miteinander übertragen.“
+
+> „Das hat er einfach verdient, dass er da jetzt in Ruhe Sachen machen kann, die ihm auch Spaß machen. Und jetzt galoppieren wir fleißig durch die Halle.“ (Galoppieren in der Halle hatte sie lange vermieden.)
+
+> „Weil er wirklich so ein Herzensguter ist, und die Angst, die ich dann da hatte, auch wirklich unbegründet war.“
+
+### Die große Erkenntnis (Phase 1)
+
+> „Ich war der festen Überzeugung davon: Ich brauche unbedingt einen Fahrplan. Also, ich muss wissen, wie ich mit meinem Pferd umzugehen habe, in Situation XY.“ … „[…] sondern ich über mich eigentlich mehr lernen musste als über mein Pferd.“
+
+> „Und wenn jemand vorher zu mir gesagt hätte, ja, du musst an dir arbeiten und an deinen Gedanken, […] das hätte ich gar nicht ernst genommen. Wirklich nicht.“
+
+> „Also die Sicherheit in meinem Handeln, dass ich weiß, was ich zu tun habe, Schritt für Schritt, Anleitung, und auch die Sicherheit zu wissen: Ich komme irgendwann an mein Ziel.“
+
+> „Das kann mir keiner abnehmen. Da kann mir keiner helfen. Da muss ich jetzt an mir arbeiten.“
+
+### Empfehlung
+
+> „Es ist quasi für jeden, egal wer wo irgendwie welche Probleme hat. Oder ich sag mal, egal wer wo hängt. Es wird schon irgendwas dabei sein.“
+
+### Einsatz-Ideen
+
+- **Mails:** Die Vertrauens-Zitate und „Lauf einfach, mach dein Ding“ als Ergebnis-Beweis. Das Visualisieren-Zitat passt in jede Mail zu Phase 1 oder Kopfkino.
+- **Einwand „Ich brauche erst einen Plan für jede Situation“:** Ihr Fahrplan-Zitat plus „über mich mehr lernen als über mein Pferd“. Der Plan gab ihr die Sicherheit, sich auf die Arbeit an sich selbst einzulassen.
+- **Einwand „Ich kann das nicht allein“ (Tina):** Sie hat kaum Live-Calls gebraucht und es trotzdem geschafft. Vorsicht, ihr „da kann mir keiner helfen“ nicht so nutzen, dass die Betreuung überflüssig wirkt.
+- **Älteres Pferd:** Beach Boy ist 20. Für Tina (junge Stute) eher ergänzend als Hauptbeispiel; stark für „Vertrauen kommt in jedem Alter“.
+- ⚠️ Für die Mail **nicht** verwenden: Hinlegen und Tiergespräch, Helm-Detail („dann kann meinem Kopf zumindest schon mal nicht viel passieren“) nur mit Bedacht, weil es Angst vor Stürzen anspricht.

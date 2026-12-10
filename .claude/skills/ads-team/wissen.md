@@ -1097,3 +1097,48 @@ Creative-IDs der Workshop-Gewinner (bestehende Beiträge, Social Proof bleibt): 
 
 ## Anikas drei Werte nach außen (03.12.2026)
 1. **Unabhängigkeit** (Kundin wird unabhängig von Meinungen anderer Trainer, Stallkollegin usw.) · 2. **Kompetenz** (sie lernt wirklich eine Kompetenz) · 3. **Liebe zum Pferd** (das Pferd ist **kein Sportgerät**). Das sind Unternehmens- und Kundinnen-Werte, nicht Anikas Privatwerte. In Texten und Entscheidungen berücksichtigen.
+
+### ⛔ Devine-Funnel-Statistik: NIE auf „Zurücksetzen“ klicken (03.12.2026)
+Der rote Knopf **„Zurücksetzen“** neben dem Datumsfeld auf der Statistik-Seite **löscht die Funnel-Statistik unwiderruflich** (Rückfrage „Statistiken zurücksetzen? … nicht mehr rückgängig“). Am 01.–03.12. versehentlich als „Datumsfilter zurücksetzen“ benutzt, Rückfrage jeweils nicht bestätigt bzw. mit **Abbrechen** geschlossen → nichts gelöscht. Zum Auslösen des Stats-Abrufs (Header mitschneiden, `scripts/devine-besucher.js`) **nur das Datumsfeld** benutzen: Datum anklicken, Start- und Endtag wählen, **Bestätigen**.
+**Sicherer Weg für die Header (04.12.2026):** Statistik-Seite per navigate laden, nach ~8 s den XHR-Hook setzen; die Seite lädt die Tabelle beim Start oft noch nach und der Hook fängt die Header von selbst. Klappt das nicht: Datumsfeld anklicken → Tage wählen → Bestätigen. Kein Klick auf „Zurücksetzen“.
+Echte Anmeldungen pro Tag: Devine-API `GET /forms/submissions?locationId=…&formId=…&startAt=…&endAt=…` (Formulare „Gelände Webinar 12.26 Ads“ 0OHwYSF7FX1Q7d5JgNxG, organisch VTRic6m5kMcAxc0BhTrr). Seiten-IDs im Funnel: Ads-Anmeldeseite Step 2f0a7329-b472-4ca6-8aaf-d262707ee8be, organisch 12bced50-3cd0-4df1-b001-afae3d9da36a.
+
+## ⭐ Marketing-Grundregeln (Anika aus Golriz-Webinar, 04.12.2026): immer beachten
+- Leserin fragt: „Ergibt das für mich Sinn? Was habe ich davon? Ist die Person kompetent?" Nutzen und Kompetenz immer zeigen.
+- **Sales-Frame, nicht Freundinnen-Frame.** Keine Opfer anziehen (zu verzweifelt oder blockiert zum Umsetzen).
+- **Bildhaft mit allen Sinnen**, Kopfkino, Geschichten, Gefühle wecken.
+- **Ein Problem, eine Lösung, ein Produkt.** Eine Kernmessage, saubere Storyline.
+- **Keine Schachtelsätze**, einfache Sätze.
+- **Autorität:** Expertise, Hype, Resultate, USP in allen Facetten.
+Wortlaut: `context/golriz-rayal/webinar-notizen/2026-12-04-anikas-notizen.md`.
+
+### Video-Kampagne Dezember-Workshop: Hooks (06.12.2026, von Anika gewählt)
+B-Roll-Shorts als Ads (neue Kampagne „Gelände Workshop – Dezember- 07.12.26“, ca. 30 €/Tag, bis 13.12. 18:00). Unten im Bild „Live Gelände-Workshop für 0 €“.
+1. „Wenn du an der Stelle, an der sich dein Pferd schon einmal losgerissen hat, jedes Mal Herzklopfen bekommst.“
+2. „Wenn dein Pferd im Gelände immer nervöser wird und du nur noch nach Hause willst, bevor es sich losreißt.“
+3. „Wenn du Angst hast, dass dein Pferd dich im Gelände überrennt und dann einfach wegläuft.“
+**Lehre (Anika):** Ad-Hook muss zur Anmeldeseite passen (Kundenreise). Ads-Seite verspricht „Trainingsplan, mit dem dein Pferd im Gelände sicher an deiner Seite bleibt“, Thema Angst/Losreißen. Gewinner-Shorts mit anderem Thema (z. B. „keinen Meter vorwärts“) taugen nicht als Workshop-Ad, nur ihre Form „Wenn dein Pferd [Gelände-Situation] …“.
+**Anikas Brücke + CTA für die Video-Ads (06.12.2026, wortgleich von Anika):**
+Brücke: „Dann ist es an der Zeit, dass du die Verbindung zu deinem Pferd stärkst und tiefes Vertrauen aufbaust. So wirst du zum Fels in der Brandung.“
+CTA: „Wie dir das gelingt und du dabei auch noch endlich dein Kopfkino unter Kontrolle bekommst, zeige ich dir in meinem Gelände-Workshop. Klicke einfach unten auf den Link und melde dich an.“
+Zusatz: „Zusätzlich bekommst du danach sogar auch noch meinen 6 Tage Kurs "Entspannt im Gelände" geschenkt. Diese Übungen sorgen dafür, dass sich dein Pferd mehr an dir orientiert und du deine Ängste regulieren kannst. Einfach auf den Link klicken und schon geht es los.“
+Meine Vorschläge (Brücke/CTA ohne Datum) gefielen ihr nicht: zu glatt. Ihr Ton: Verbindung/Vertrauen, „Fels in der Brandung“ (= Bild der Anmeldeseite „fels“), Kopfkino, Geschenk-Kurs als Zusatznutzen.
+
+### Regel Frequenz + Laufzeit (Maximilian Saal, von Anika am 07.12.2026)
+- **Frequenz muss vorne eine 1 haben** (unter 2,0). Ab 2 nutzen sich Anzeigen ab.
+- Bei Tagesbudget unter 1.000 € brauchen Anzeigen laut Saal eigentlich nur alle 3 bis 8 Wochen Ersatz.
+- **Bei Anika kippen Anzeigen nach wenigen Tagen, obwohl die Frequenz bei 1,1 bis 1,5 bleibt** (Beispiel Comic Losreißen: 03.12. 4,13 €, 06.12. 30,73 € bei Frequenz 1,19). Erklärung: keine Wiederholungs-Ermüdung, sondern (1) Meta schöpft zuerst die „heißen“ Leute ab und geht dann an kältere (Frequenz bleibt niedrig, weil es NEUE, kältere Leute sind), (2) kleine Budgets bleiben dauerhaft in der Lernphase und schwanken stark (schon am 31.07. so gemessen), (3) Dezember-CPM steigt (11 → 18 bis 22 €), (4) viele Anzeigen mit derselben Botschaft „Angst/Losreißen“ im Konto (Gegenauktion). Folge für Anika: Anzeigen eher alle 4 bis 7 Tage durch neue Hooks/Formate ergänzen (Guide 2027: 20 bis 30 verschiedene Ads pro Launch), Kosten pro Anzeige täglich prüfen, nicht auf die Frequenz allein verlassen.
+
+### Wochenbericht KW 49 (07.12.2026)
+30.11. bis 06.12. Workshop 507,82 € / 80 Meta-Leads / 85 Devine-Ads-Anmeldungen = **5,97 € echt** (Meta zählt hier eher zu wenig). Kampagne 21.11. 6,85 €, 02.12. 8,34 € (06.12. gekippt, ab 07.12. keine Ausgaben), Video-Kampagne „06.12.26“ Tag 1 1,10 € („Video: Herzklopfen“ 13 Leads für 14 €). Raus: Gesucht Losreißer, Kopfkino, Losreißen; Comic Losreißen verbraucht. 8 VIP à 9 € ohne UTM. Skript bucht Workshop-Spend weiter als Gelände-Schlüssel-Verlust. Bericht: `outputs/ads-auswertung/ads-wochenbericht-2026-12-07.md`.
+**Korrektur 07.12.2026 (nachgemessen):** Potenzielle Zielgruppe laut Meta `delivery_estimate`: 23 bis 27 Mio. (Europa, Frauen, Deutsch) bzw. 18 bis 22 Mio. (nur DE). Die Zielgruppe ist also NICHT klein. ABER: Alle Workshop-Kampagnen zusammen haben seit 13.11. nur **32.755 Menschen** erreicht, bei 102.271 Einblendungen = **Frequenz 3,1 über das ganze Konto**. Pro Anzeige liegt die Frequenz bei 1,2 bis 1,6 (Saal-Regel scheinbar erfüllt), Kampagne 21.11. gesamt 2,13. Die Summe der Reichweiten pro Anzeige (~71.000) ist mehr als doppelt so hoch wie die echte Reichweite → **dieselben Leute sehen mehrere Anzeigen mit derselben Botschaft**. Meta konzentriert die Auslieferung auf einen kleinen „passenden“ Kern. Frequenz deshalb **kontoweit über alle aktiven Workshop-Kampagnen** prüfen (level=account mit Filter Kampagnenname), nicht pro Anzeige.
+
+### ⭐ Leadpreis = CPM × CTR × Landingpage-Conversion (Maximilian Saal, von Anika am 08.12.2026)
+Der Leadpreis hat drei Stellschrauben. Steigt er, liegt es an einer davon. **Ab jetzt in JEDER Ads-Auswertung alle drei pro Kampagne/Anzeige ausweisen:**
+1. **CPM** (Kosten pro 1.000 Einblendungen): Saals Richtwert „50 bis 80“. ⚠️ Anikas CPM liegt bei 11 bis 20 €, also weit darunter. Unklar, ob Saal eine andere Einheit/Markt meint; bei Anika ist CPM nicht der Engpass, nur der Trend zählt (Dezember steigt).
+2. **Link-CTR** (`inline_link_click_ctr`, NICHT die Gesamt-CTR): Richtwert **1 bis 2 %**. Anika: Comics 1,1 bis 1,8 %, Videos 2,2 bis 3,5 %.
+3. **Landingpage-Conversion** mindestens **25 %**. Messung: Meta `lead` / `landing_page_view` pro Kampagne, oder Devine-Anmeldungen / einzigartige Seitenaufrufe für die Ads-Seite gesamt.
+Abfrage: `insights?level=campaign&time_increment=1&fields=campaign_name,spend,cpm,inline_link_click_ctr,inline_link_clicks,actions` (landing_page_view und lead aus actions).
+
+### ⭐ Ad-Botschaft: Umstände und Probleme spiegeln (Saal, 08.12.2026)
+In der Ad immer die **Umstände und Probleme** der Zielgruppe beschreiben, sodass sie sich darin wiederfindet, gegebenenfalls zusätzlich das Zielbild. Bestätigt durch die Video-Hooks (Herzklopfen an der Stelle, weiche Knie allein am Hoftor, Kopfkino) mit 1 bis 3 € pro Lead. Gilt für alle künftigen Ad-Hooks und -Texte und als Prüfkriterium bei Auswertungen.

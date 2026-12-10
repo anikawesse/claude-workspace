@@ -19,6 +19,10 @@ Wörtliche Zitate, Aha-Momente, Fortschritte. Rohmaterial für Testimonials und 
 - **Andrea Schäfer (Programm-Teilnehmerin) bestätigt live im Chat:** „da bin ich ja auch ein Teilnehmer und kann das nur bestätigen, es hilft". Live-Social-Proof von einer Kundin wirkt stärker als Folien. → Testimonial-Freigabe anfragen.
 - **Anikas stärkster eigener Satz im Webinar:** „keine Landgewinnungsmentalität". Deckt sich mit Sabines Game Changer vom 11.09. („dass ich nicht irgendwo ankommen muss"). → **Zähler: 2 Quellen**, Kernbotschaft bestätigt.
 
+**Erfolgsinterview Susanne, 01.12.2026:**
+
+- Komplett mit Zitaten in `outputs/gelaende-calls/erfolgsinterviews.md`. Stärkste Stelle: „Zum ersten Mal ist es wirklich da, wo ich sag: Ich vertraue ihm, und er vertraut aber definitiv auch mir.“ Dazu ihre Phase-1-Erkenntnis: Sie musste „über mich eigentlich mehr lernen als über mein Pferd“, und das hätte sie vorher „gar nicht ernst genommen“.
+
 **Onboarding Runde 2, 30.11.2026 (Beatrice, Kristina):**
 
 - **Kristina über ihr neues Kopfkino:** „Meine Tochter hat gesagt: Mama, du hast jedes Vieh geritten. Und warum geht es jetzt nicht mehr?“ → Der Kern von Phase 1: Früher mutig, nach Stürzen plötzlich blockiert.

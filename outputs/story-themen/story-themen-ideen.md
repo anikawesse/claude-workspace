@@ -4,6 +4,8 @@ Grundlage: Anikas Vorgaben vom 27.11.2026 und Golriz' Challenge-Impuls (Autorit�
 
 ## Die Regeln
 
+⭐ **Warum und Werte sind zwei verschiedene Bereiche, nicht vermischen** (Anika 04.12.2026). **Warum** = warum es das Produkt gibt und was es bei der Kundin verändert. **Werte** = wofür Anika steht (Unabhängigkeit, Kompetenz, Liebe zum Pferd).
+
 1. **Die Story ist kein Tagebuch.** Aktuelles aus Anikas Alltag ist ok, wenn es **eine Brücke zum Produkt** baut.
 2. **Jede Story ist auf Sales geframed.** Aber nicht jede Story bietet das Programm an. Oft ist sie **indirekt:** Autorität aufbauen, Beweis zeigen, Einwand lösen, Wunschkundin ansprechen.
 3. **Den USP immer wieder herausstellen:** Warum ist Anika einzigartig, und das Warum ihres Produkts.
@@ -28,6 +30,7 @@ Legende: ✅ Stoff liegt schon vor (echt, von Anika genannt) · ❓ Anika muss S
 - ❓ Anikas Ausbildungen und Zusatzqualifikationen (bitte auflisten). Pro Ausbildung eine Story: „Das habe ich dort gelernt, was ich heute in jedem Kurs nutze." 🔗 Methode.
 
 - 🔗 Aus Golriz' Story vom 01.12.: Ausbildungen als „Finde mir eine Einzige"-Staffel („Und die auch noch …"), Anikas echte Qualifikationen eintragen.
+- 🔗 Aus Golriz' Story vom 10.12.: Ausbildung beiläufig im Nebensatz nennen („ein Griff, den ich in meiner TCM-Ausbildung gelernt habe").
 
 **3. Background**
 - ✅ Pflegepferd Leroy, erster Ritt gegen den Zaun. 🔗 „Warum ich keine Vorbilder hatte und es jetzt anders mache."
@@ -47,6 +50,7 @@ Legende: ✅ Stoff liegt schon vor (echt, von Anika genannt) · ❓ Anika muss S
 **6. Struggles**
 - ✅ Heulen vor dem Pferd, kaum vom Hof kommen. 🔗 „Ich weiß, wie sich das anfühlt."
 - ❓ Aktuelle Rückschläge im Alltag oder Business (ehrlich, kurz, dann die Lehre). 🔗 Umgang damit = Programm-Haltung.
+- 🔗 Aus Golriz' Story vom 10.12.: „Better done than perfect" zeigen, z. B. ein Reel mit kleinem Versprecher trotzdem posten und dazu sagen, warum.
 
 **7. Sprache**
 - ✅ Eigene Begriffe erklären: Verlasspferd, Verlassmensch, Pferdemagnet, Löschanker, Blinker setzen. Je Story ein Wort, 🔗 „Das lernst du im Programm."
@@ -54,14 +58,18 @@ Legende: ✅ Stoff liegt schon vor (echt, von Anika genannt) · ❓ Anika muss S
 
 **8. Hobbys**
 - ❓ Was Anika neben den Pferden macht. Nur zeigen, wenn eine Brücke da ist (Beispiel für die Brücke: ein Hobby, das ihr Ruhe gibt → Selbstregulation → Baustein „Sicherheitsanker").
+- 🔗 Aus Golriz' Story vom 07.12.: Hobby-Beweis als stiller Kalender-Screenshot (Konzerte 2027) zwischen zwei Text-Slides, ohne Erklärung.
 
 **9. Vorlieben**
 - ❓ Lieblingsstrecke, Lieblingsübung, Lieblingsort am Stall. 🔗 „Genau das üben wir im Programm."
+- 🔗 Aus Golriz' Story vom 07.12.: eine Vorliebe aus dem Alltag zeigen (bei ihr ein Mantelkauf) und daraus sofort einen Lehrsatz ziehen („Ich gehe nie ohne Plan ins Gelände. Jedes einzelne Mal.").
 
 **10. Werte**
 - ✅ „Liebevoll, aber konsequent." „Kein Dominanz-Chef, aber klare Führung."
 - ✅ „Wenn du nicht umsetzt, gibt es von mir einen liebevollen Tritt." (Wunschkundin: Macherin.)
 - ✅ Wer nicht zu mir passt, sage ich klar, deutlich und freundlich. (Selektions-Story, 🔗 Programm.)
+- 🔗 Aus Golriz' Story vom 04.12.: eigenes Bild beim Erklären zeigen mit dem Satz „Genau für diese Macherinnen mache ich das!" direkt unter einer echten Kundinnen-Nachricht.
+- 🔗 Aus Golriz' Story vom 08.12.: Werte als Thesen-Karussell („Das hören nicht alle gern:"), am Ende die Selektion offen erklären („damit die Richtigen wissen: Hier bist du richtig").
 - 🔗 Aus Golriz' Story vom 02.12.: Ehrlichkeit nicht behaupten, sondern mit einer echten Nachricht zeigen, in der Anika von einem Kauf abrät (Anika liefert den Fall).
 
 **11. Humor**
@@ -109,7 +117,7 @@ Legende: ✅ Stoff liegt schon vor (echt, von Anika genannt) · ❓ Anika muss S
 - Immer mal ein **Video mit der Tochter** auf dem Pferd. Das zeigt das Ergebnis der Methode.
 - 🔗 Brücke: „Mein Traum, mit meiner Tochter zusammen auszureiten, funktioniert nur mit einem Verlasspferd. Das ist auch dein Ziel." (Tina-Facette Mutter-Tochter, vgl. Avatar)
 
-**Größter Wert: Unabhängigkeit (Warum, Werte, USP)**
+**Größter Wert: Unabhängigkeit (Bereich WERTE, nicht mit dem Warum des Produkts vermischen)**
 - Für sich: unabhängig von einem Mann, eigene Einnahmen, selbstständig, unabhängig von Arbeitgebern.
 - **Brücke zur Schülerin:** unabhängig von **Stallbetreibern, anderen Einstellerinnen, Reitkolleginnen, der Reitlehrerin und dem Tierarzt.** Sie wird **selbst zur Ausbilderin ihres Pferdes.**
 - **Warum:** Niemand hat dein Pferd so lieb. Niemand hat so viel Zeit für dein Pferd wie du.
@@ -158,6 +166,43 @@ Wirkung auf Stories: Jede Story darf die Bedeutung hinter dem Produkt zeigen, ni
 
 ## Fortlaufende Ideenliste aus Golriz' Stories
 Die geplante Aufgabe „Golriz-Story beobachten" ergänzt hier **täglich** neue Themen und Kniffe aus ihrer Story, übersetzt auf Anika. Neueste oben. Quelle je Eintrag: `context/golriz-rayal/stories/JJJJ-MM-TT.md`.
+
+### 10.12.2026
+- **Teaser am nächsten Tag einlösen (10.12.):** Gestern „morgen was ganz Besonderes", heute die Auflösung mit Überleitung „Und deswegen habe ich jetzt etwas für dich:". 🔗 Anika: nach dem Workshop „Morgen habe ich etwas für alle, die heute nicht dabei waren" und am Folgetag die echte Auflösung (Aufzeichnung, Warteliste, nächster Termin).
+- **Zeit-Einwand mit späterem Einstieg auffangen (10.12.):** „Wenn dir der Start jetzt im Dezember zu stressig war, komm auf die Turboliste 2027, zum Invest von 2026." 🔗 Anika: „Wenn dir der Start im Winter gerade zu viel ist …" plus echter späterer Einstieg ins Gelände-Programm, nur wenn es ihn wirklich gibt.
+- **Angebot als Weihnachtsgeschenk (10.12.):** Schnee-Foto mit Krone, „diese Chance ist dein Weihnachtsgeschenk". 🔗 Anika: saisonales Stallfoto im Winter, echtes Dezember-Angebot (z. B. Workshop-Bonus) als Geschenk einrahmen, ohne Druck.
+- **Kundinnen-Satz doppelt (10.12., Design):** Mail-Screenshot mit gelbem Marker, darunter der Kernsatz noch einmal groß als Zitat. 🔗 Anika: echte Nachricht, Schlüsselsatz („Sie bleibt draußen jetzt bei mir.") groß unter den Screenshot setzen.
+- **Kundinnen-Story teilen statt selbst loben (10.12.):** geteilte Story einer Kundin mit Blumen-Willkommensgruß zeigt Wertschätzung. 🔗 Anika: wenn eine Kundin über Programm oder Workshop postet, die Story mit einem Satz Dank teilen.
+- **Ausbildung im Nebensatz (10.12.):** „mit kleinen psychologischen Mitteln, die ich schon im Studium gelernt habe". 🔗 Anika: „ein Griff, den ich in meiner TCM-Ausbildung gelernt habe" beiläufig in eine Übungs-Story einbauen.
+- **„Better done than perfect" (10.12.):** Teilnehmerin lädt das erste Video mit kleinem Fehler hoch. 🔗 Anika: „Lieber heute fünf Minuten am Hoftor üben als auf den perfekten Tag warten." (Macherin-Frame, Videotraining/Traumteam)
+
+### 09.12.2026
+- **Benannte Mini-Übung (09.12.):** „Knochenübung" (Knochen finden und ansprechen). Der Name macht sie merkbar, erklärt wird sie nur im Programm. 🔗 Anika: eine Gelände-Übung mit eigenem Namen, z. B. „Anker-Übung", in der Story nur Name und Ergebnis nennen.
+- **Aha-Moment als Chat-Karte (09.12.):** Teilnehmerinnen-Nachricht „jetzt habe ich es mit dem Knochen verstanden" als weiße Karte auf dunkelblauer Vorlage mit goldenem Anführungszeichen. 🔗 Anika: echte Kundinnen-Nachricht nach dem Workshop, Schlüsselwort gelb markiert.
+- **Teaser für die Verpassten (09.12.):** „Du hast die Runde verpasst? Morgen habe ich was ganz Besonderes für dich. Spoiler: You will love it!" 🔗 Anika: nach dem Workshop freundlich auf den nächsten Schritt neugierig machen, ohne Druck.
+- **Weißer Textkasten statt Foto-Schrift (09.12., Design):** Kernsatz im weißen Instagram-Kasten, Nebensatz klein in Weiß darunter. 🔗 Anika: für Schlüsselsätze auf Videos/Fotos, Gesicht bleibt frei.
+
+### 08.12.2026
+- **Ablehnungs-Hook als Karussell (08.12.):** „FÜR DIESE AUSSAGEN HASSEN MICH DIE LEUTE:" plus 13 klare Thesen, in der Story nur mit „Tacheles Talk in die Woche" geteilt. 🔗 Anika: Karussell „Das hören nicht alle gern:" mit eigenen Gelände-Sätzen („Losreißen ist das Symptom, nicht das Problem." „Ein Verlasspferd kauft man nicht, man bildet es aus.").
+- **Auflösung „Deshalb spreche ich so" (08.12.):** Nach den Thesen erklärt sie das Prinzip: Die Richtigen denken „ENDLICH sagt das mal jemand", die Falschen entfolgen. 🔗 Anika: am Ende einer Klartext-Story „Ich sage das so deutlich, damit die Richtigen wissen: Hier bist du richtig."
+- **„Dein Mentor ist nicht deine Erfolgsgarantie" (08.12.):** nimmt die Erwartung vorweg, das Programm erledige alles. 🔗 Anika: „Ich zeige dir den Weg. Gehen musst du ihn selbst, und genau das kannst du." (Unabhängigkeit, Videotraining/Traumteam)
+- **„Wer von allen gemocht werden will, wird nicht gebucht" (08.12.):** Nett-sein als Verkaufsbremse. 🔗 Anika: Story über ihren Mut zur klaren Meinung im Stall („Ich muss nicht jeder Stallkollegin gefallen, ich will, dass dein Pferd draußen bei dir bleibt.").
+- **Pointe farbig abgesetzt (08.12., Design):** einfarbige Textkarten, Hauptsatz weiß, Pointe gold. 🔗 Anika: auf ihren Textkarten die Pointe in einer Akzentfarbe ihrer Vorlage.
+
+### 07.12.2026
+- **Pause als Hook (07.12.):** „Was ich die letzten 3 Tage offline gemacht habe…" auf einem Selfie, macht neugierig und erklärt die Story-Lücke. 🔗 Anika: nach einem Stall- oder Familienwochenende „Was ich am Wochenende ohne Handy gemacht habe…", dann ein echter Moment mit dem Pferd.
+- **Alltagskauf → Lehrsatz (07.12.):** Mantel gekauft, daraus „Ich gehe mit der Intention rein, um zu kaufen. Jedes einzelne Mal." 🔗 Anika: „Ich gehe nie ohne Plan ins Gelände. Jedes einzelne Mal." Brücke zum Sicherheitsanker im Gelände-Programm.
+- **Luxus begründet mit Skill (07.12.):** „Ich gönne mir doch sonst auch alles" → „Warum kann ich so leben? Weil ich verkaufen KANN." 🔗 Anika: entspannter Ausritt mit der jungen Stute, dann „Warum ich so gelassen bin? Weil ich weiß, was ich tue, wenn sie sich erschreckt." (Wert Kompetenz)
+- **Zitatgrafik gegen Grübeln (07.12.):** „Schnelligkeit bringt Ergebnisse. Grübeln bringt Kopfweh." 🔗 Anika: „Üben bringt Vertrauen. Kopfkino bringt Bauchweh." auf eigener Vorlage (Videotraining/Traumteam).
+- **Kalender-Screenshot als Hobby-Beweis (07.12.):** Konzerttermine 2027 ohne Kommentar. 🔗 Anika: echter Kalenderausschnitt (Turnier, Kurs, Ausritt-Termin) als stiller Einblick, nur mit echten Terminen.
+- **Einladung zum Gespräch statt Checkout (07.12.):** „An alle meine Macherinnen, die es noch juckt, morgen dabei zu sein" plus Link „JETZT VOLLGAS GEBEN" zum Call mit der Launchmanagerin. 🔗 Anika: vor Programmstart „Wenn es dich noch juckt, schreib mir ‚Gelände' und wir klären in Ruhe, ob es passt."
+
+### 04.12.2026
+- **Abgebrochener Satz als Hook (04.12.):** „Stell dir vor, du pitchst live dein Offer und dann…", die Auflösung ist erst die Kundennachricht auf der nächsten Slide. 🔗 Anika: „Stell dir vor, du erklärst im Workshop den Sicherheitsanker und dann…" mit echtem Chat-Kommentar.
+- **Gelber Textmarker im Chat (04.12.):** Nur Ursache und Ergebnis sind im Screenshot markiert. 🔗 Anika: in einer echten Nachricht (mit Erlaubnis, ohne Namen) die zwei entscheidenden Stellen gelb anstreichen.
+- **Ergebnis schon vor Kursstart (04.12.):** Käuferin meldet Erfolg allein durch die Videos davor. 🔗 Anika: echte Rückmeldung zu den Aufwärmvideos oder zum Workshop zeigen: „Das Programm hat noch gar nicht begonnen."
+- **Anfängerin kauft trotzdem (04.12.):** „Ich stehe erst vor der Gründung aber ich kaufe jetzt" unter „Welcome Welcome 🤝". 🔗 Anika: Willkommens-Slide mit der echten Stimme einer Reiterin, die noch nie im Gelände war oder ein junges Pferd hat.
+- **Wiederkäuferin lobt das Angebot (04.12.):** Die Kundin nennt das Angebot „irre", Golriz ergänzt nur den Grund „2027 steigt das Invest". 🔗 Anika: Stimme einer Schlüssel-Kundin, die ins Programm geht, dazu ein echter Grund für jetzt.
 
 ### 03.12.2026
 - **Nachrichten-Hook mit Zitat-Brücke (03.12.):** „Warren Buffet ist tot" → sein Zitat zur Investition in sich selbst → Einladung zum Live. 🔗 Anika: eine echte, geprüfte Meldung oder ein Zitat aus der Pferdewelt, dann Brücke zum Workshop oder Videotraining (bei Todesfällen nur mit echtem Bezug).
@@ -230,3 +275,6 @@ Deep-Dive-Kandidaten aus Anikas eigenem Material (Vorschläge von Claude, von An
 
 ## Anikas drei Werte nach außen (03.12.2026)
 **Unabhängigkeit · Kompetenz · Liebe zum Pferd (kein Sportgerät).** Im Wechsel in Stories zeigen.
+
+## Story-Aufbau „HERO" (Golriz, 04.12.2026)
+Hypen · Entertainment · Relevance · Ownership. Story-Arten aus den Folien: AHA-Story, Meinungs-Story („Ich glaube nicht, dass …"), Werte-Story („Darum mache ich das nicht mehr …"), Haltungs-Story, Hype-Story mit Zeitrahmen, Humor-Story. Volltext: `context/golriz-rayal/webinar-notizen/hero-aufbau.md`.

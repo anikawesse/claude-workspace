@@ -1,0 +1,97 @@
+[
+ {
+  "n": 1,
+  "file": "01 Vorher Mehrfach abgehauen",
+  "s": "1:21.69",
+  "e": "1:42.21",
+  "hook": "Sie ist mir mehrfach im Galopp bis zum Stall abgehauen."
+ },
+ {
+  "n": 2,
+  "file": "02 Vorher Von jetzt auf gleich",
+  "s": "1:43.50",
+  "e": "2:01.32",
+  "hook": "Kein Schnaufen, keine Vorwarnung. Und dann war sie weg."
+ },
+ {
+  "n": 3,
+  "file": "03 Vorher Happy Birthday",
+  "s": "0:15.40",
+  "e": "0:34.26",
+  "hook": "So nervös, dass ich nur noch Happy Birthday gesungen habe.",
+  "S2o": 15.2
+ },
+ {
+  "n": 4,
+  "file": "04 Vorher 880 Kilo",
+  "s": "2:48.90",
+  "e": "3:10.89",
+  "hook": "Wenn sich neben dir 880 Kilo aufregen."
+ },
+ {
+  "n": 5,
+  "file": "05 Geholfen Mut gefasst",
+  "s": "2:07.56",
+  "e": "2:30.15",
+  "hook": "Als Erstes habe ich den Mut gefasst, es wieder anzugehen."
+ },
+ {
+  "n": 6,
+  "file": "06 Geholfen Aha beim Longieren",
+  "s": "3:16.74",
+  "e": "3:31.71",
+  "hook": "Sie wollte weg. Und ich konnte sie halten."
+ },
+ {
+  "n": 7,
+  "file": "07 Geholfen Erst spazieren dann reiten",
+  "s": "0:35.07",
+  "e": "1:00.10",
+  "hook": "Erst spazieren. Dann die erste Schrittrunde allein.",
+  "E2o": 59.75
+ },
+ {
+  "n": 8,
+  "file": "08 Geholfen Allein ist anders",
+  "s": "4:17.40",
+  "e": "4:44.10",
+  "hook": "Die Runden kannte sie. Allein war sie trotzdem unsicherer."
+ },
+ {
+  "n": 9,
+  "file": "09 Ergebnis Ich wollte unabhaengig werden",
+  "s": "0:00.54",
+  "e": "0:15.30",
+  "hook": "Ich wollte endlich allein mit meinem Pferd raus.",
+  "E2o": 14.85
+ },
+ {
+  "n": 10,
+  "file": "10 Ergebnis Nicht mehr angewiesen",
+  "s": "1:00.20",
+  "e": "1:15.90",
+  "hook": "Bei schönem Wetter einfach allein raus.",
+  "S2o": 60.55
+ },
+ {
+  "n": 11,
+  "file": "11 Empfehlung Am Stall weiterempfohlen",
+  "s": "3:53.61",
+  "e": "4:08.91",
+  "hook": "Man kann auch allein rausgehen."
+ },
+ {
+  "n": 12,
+  "file": "12 Vorher komplett Abgehauen ohne Vorwarnung",
+  "s": "1:21.69",
+  "e": "2:01.32",
+  "hook": "Sie ist mir mehrfach abgehauen. Und ich habe es nie kommen sehen."
+ },
+ {
+  "n": 13,
+  "file": "13 Weg in die Unabhaengigkeit",
+  "s": "0:35.07",
+  "e": "1:15.90",
+  "hook": "Erst spazieren, dann reiten. Heute bin ich unabhängig."
+ }
+]

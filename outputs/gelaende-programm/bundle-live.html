@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vom Nervenbündel zum Pferdemagneten</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{ --rust:#7B3F28; --caramel:#C58B5C; --beige:#F5EDE2; --boxbeige:#F1E4D3; --sage:#E4EADD; --text:#2C2C2C; --red:#691212; --white:#fff; }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Montserrat',sans-serif;color:var(--text);background:var(--beige);line-height:1.65;font-size:18px}
+  .wrap{max-width:960px;margin:0 auto;padding:0 22px}
+  h1,h2,h3{font-family:'Playfair Display',serif;color:var(--rust);line-height:1.2}
+  h1{font-size:40px;margin-bottom:16px}
+  h2{font-size:30px;margin-bottom:16px}
+  h3{font-size:22px;margin-bottom:10px}
+  p{margin-bottom:16px}
+  section{padding:54px 0}
+  .center{text-align:center}
+  .kicker{font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:13px;color:var(--caramel);margin-bottom:12px}
+  .accent{height:6px;background:linear-gradient(90deg,var(--rust),var(--caramel));width:100%}
+  .topbar{background:var(--rust);color:#fff;text-align:center;padding:10px 16px;font-weight:700;letter-spacing:1px;font-size:13px;text-transform:uppercase}
+  .hero{background:var(--boxbeige);text-align:center;padding:60px 0 54px}
+  .hero .sub{font-size:21px;max-width:760px;margin:0 auto 26px;color:var(--text)}
+  .mock{max-width:620px;width:100%;margin:26px auto 14px;border:2px dashed var(--caramel);border-radius:14px;padding:46px 20px;background:#fff;color:var(--caramel);font-weight:700}
+  .cta{display:inline-block;background:var(--rust);color:var(--white)!important;text-decoration:none;font-weight:700;font-size:19px;padding:18px 40px;border-radius:40px;box-shadow:0 8px 20px rgba(123,63,40,.25);transition:transform .15s}
+  .cta:hover{transform:translateY(-2px)}
+  .cta.big{font-size:22px;padding:22px 48px}
+  .price-teaser{font-weight:700;color:var(--rust);margin-top:14px}
+  .box{background:var(--white);border-left:6px solid var(--caramel);border-radius:10px;padding:26px 30px;margin:18px 0;box-shadow:0 4px 14px rgba(0,0,0,.05)}
+  ul.check{list-style:none;margin:10px 0}
+  ul.check li{position:relative;padding-left:34px;margin-bottom:12px}
+  ul.check li:before{content:"\2713";position:absolute;left:0;top:0;color:var(--rust);font-weight:700;font-size:20px}
+  ul.cross li:before{content:"\2717";color:var(--red)}
+  .modcard{display:flex;gap:26px;align-items:flex-start;background:var(--white);border-radius:14px;padding:26px;margin:22px 0;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+  .modcard .no{font-family:'Playfair Display',serif;color:var(--caramel);font-size:40px;font-weight:700;line-height:1;flex:0 0 auto}
+  @media(max-width:600px){.modcard{flex-direction:column;gap:10px}}
+  .teil{background:var(--boxbeige);border-radius:14px;padding:26px 28px;margin:22px 0;border-top:5px solid var(--rust)}
+  .teil .tnr{font-weight:700;letter-spacing:1px;text-transform:uppercase;font-size:13px;color:var(--caramel);text-align:center}
+  .teil h3{text-align:center}
+  .valuestack{max-width:720px;margin:18px auto 0}
+  .vrow{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:11px 4px;border-bottom:1px solid rgba(123,63,40,.14)}
+  .vrow>span:first-child{flex:1}
+  .vrow .v{color:#9b8574;white-space:nowrap;font-weight:600}
+  .vrow .v::before{content:"Wert "}
+  .vrow.total{border-top:2px solid var(--rust);border-bottom:none;margin-top:8px;font-weight:700;color:var(--rust);font-size:21px}
+  .price{background:var(--rust);color:var(--white);border-radius:16px;padding:40px;text-align:center;margin-top:30px}
+  .price .big{font-family:'Playfair Display',serif;font-size:52px;font-weight:700;color:var(--white);margin:6px 0}
+  .price .strike{text-decoration:line-through;opacity:.7}
+  .price .cta{background:var(--white);color:var(--rust)!important;margin-top:18px}
+  .testi{background:var(--sage);border-radius:14px;padding:24px;margin:18px 0;overflow:hidden}
+  .testi img{float:left;width:240px;height:auto;margin:0 22px 10px 0;border-radius:10px}
+  .testi .who{font-weight:700;color:var(--rust);margin-bottom:6px}
+  @media(max-width:600px){.testi img{float:none;width:100%;margin:0 0 14px 0}}
+  .guarantee{background:var(--sage);border-radius:14px;padding:30px;margin:18px 0;display:flex;gap:22px;align-items:center}
+  .guarantee .ic{font-size:56px;flex:none}
+  .about{display:flex;gap:30px;align-items:center;flex-wrap:wrap}
+  .about .ph{flex:0 0 220px;height:260px;border:2px dashed var(--caramel);border-radius:14px;display:flex;align-items:center;justify-content:center;color:var(--caramel);font-weight:700;text-align:center;background:#fff}
+  .about .txt{flex:1;min-width:280px}
+  .faq{max-width:760px;margin:0 auto}
+  .faq details{background:var(--white);border-radius:10px;margin:12px 0;box-shadow:0 3px 10px rgba(0,0,0,.05);overflow:hidden}
+  .faq summary{cursor:pointer;list-style:none;padding:18px 48px 18px 22px;font-weight:700;color:var(--rust);position:relative}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";position:absolute;right:20px;top:14px;font-size:26px;color:var(--caramel)}
+  .faq details[open] summary::after{content:"\2013"}
+  .faq details p{padding:0 22px 18px;margin:0}
+  .final{background:var(--boxbeige);text-align:center}
+  .footer{background:var(--rust);color:#e9d9cb;text-align:center;padding:30px;font-size:14px}
+  .mbr{display:inline}
+  @media(max-width:640px){h1{font-size:30px}h2{font-size:24px}body{font-size:17px}.mbr{display:block;margin-top:12px}
+    section{padding:40px 0}
+    .wrap{padding:0 18px}
+    .hero{padding:44px 0 40px}
+    .hero .sub{font-size:18px}
+    .cta.big{font-size:17px;padding:15px 24px}
+    .cta{font-size:15px;padding:12px 22px}
+    .price{padding:28px 20px}
+    .price .big{font-size:40px}
+    .box,.teil{padding:22px 20px}
+    .vrow{flex-wrap:wrap;gap:4px 14px}
+    .topbar{font-size:11px;letter-spacing:.6px}
+    .about{gap:18px}
+    .about img{flex:0 0 auto;width:100%;max-width:300px;margin:0 auto}}
+</style>
+</head>
+<body>
+
+<!-- PLATZHALTER: Deadline anpassen -->
+<div class="topbar">🎄 Weihnachts-Angebot für Workshop-Teilnehmerinnen · endet am 23. Dezember um Mitternacht</div>
+<div class="accent"></div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <p class="kicker">Dein Einstieg nach dem Gelände-Workshop</p>
+    <h1>Du wirst vom Nervenbündel zum Pferdemagneten</h1>
+    <p class="sub">Schluss mit Kopfkino: Dein Pferd bleibt bei dir und orientiert sich an dir.</p>
+    <img src="https://files.leadconnectorhq.com/file/694a580dd1c7b00b293d9ee3/p1184654-1.jpg" alt="Anika in der Freiarbeit mit ihrem Pferd" style="max-width:620px;width:100%;height:auto;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.18);margin:26px auto 14px;display:block">
+    <a href="https://anikas-pferdeakademie.thrivecart.com/workshop-bundle/" class="cta big">Ja, ich will Ruhe im Kopf und ein Pferd, das bei mir bleibt</a>
+    <p class="price-teaser">Einmalig 199 € statt <span style="text-decoration:line-through">299 €</span></p>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section>
+  <div class="wrap">
+    <h2 class="center">Im Kopf läuft der Film und dein Pferd spürt jedes Bild</h2>
+    <p class="center" style="max-width:720px;margin:0 auto 28px">In unserem Gelände-Workshop habe ich gespürt, wie es dir geht. Du liebst dein Pferd. Aber sobald es ernst wird, bist du <b>vor allem mit deinem eigenen Kopf beschäftigt</b>. Und <b>genau das überträgt sich</b>.</p>
+
+    <p>Schon auf dem Weg zum Stall laufen die <b>Worst-Case-Bilder</b>. Was, wenn er heute erschrickt? Wenn sie sich losreißt? <span class="mbr">Draußen hältst du den <b>Strick lieber fester in der Hand</b>, lange bevor überhaupt etwas passiert.</span></p>
+
+    <p>Und dann kommt der Moment, den du kennst. Dein Pferd erschreckt sich vor einem lauten Geräusch und statt deinem Pferd klar zu zeigen, dass alles in Ordnung ist, <b>wirst du immer passiver</b>. Genau in diesem Moment <b>orientiert sich dein Pferd nicht mehr an dir</b>, <b>weil du ihm in dem Moment keine Sicherheit geben kannst.</b></p>
+
+    <div class="box">
+      <h3>Im Workshop hast du mir genau das als deine größte Herausforderung geschrieben</h3>
+      <ul class="check" style="margin-bottom:0">
+        <li>„Kein schlimmes Erlebnis, nur einfach Kopfkino. Und dann kommt die Wut auf mich selbst."</li>
+        <li>„Ich weiß, dass er es gut kann, mein Kopf blockiert."</li>
+        <li>„Immer dann, wenn mein Pferd merkt, dass ich ihm gerade keine Hilfe bin."</li>
+        <li>„Mit einem zweiten Pferd ist es kein Problem, nur alleine."</li>
+      </ul>
+    </div>
+
+    <p>Hörst du es? Es läuft fast immer auf dasselbe hinaus. Es liegt selten am Training deines Pferdes. Es entscheidet sich <b>bei dir im Kopf</b> und daran, <b>ob dein Pferd sich an dir orientiert.</b> An genau diesen zwei Punkten setzen wir jetzt an.</p>
+  </div>
+</section>
+
+<!-- ZUKUNFT -->
+<section style="background:var(--boxbeige)">
+  <div class="wrap">
+    <h2 class="center">So könnte sich dein Stalltag bald anfühlen</h2>
+    <p>Es ist ein ganz normaler Tag. Du fährst zum Stall und freust dich auf dein Pferd, statt dich schon unterwegs verrückt zu machen. Du holst es von der Weide und <b>es bleibt mit seiner Aufmerksamkeit bei dir</b>, selbst wenn die Herde ruft.</p>
+    <p>Draußen zuckt dein Pferd kurz, weil etwas raschelt. Früher wäre dir das Herz in die Hose gerutscht. Heute <b>atmest du einmal ruhig aus</b>. Dein Pferd schaut zu dir und <b>findet in deiner Ruhe die Orientierung</b>, die es gebraucht hat. Ihr geht weiter, als wäre nichts gewesen.</p>
+    <div class="box">
+      <h3>Wie würde sich das für dich anfühlen, wenn…</h3>
+      <ul class="check" style="margin-bottom:0">
+        <li>dein Kopf leiser wird und du dich auf dein Pferd freust, statt dir vorher Sorgen zu machen?</li>
+        <li>du im Schreckmoment entspannt bleibst, statt vor Schreck zu erstarren?</li>
+        <li>dein Pferd sich frei für dich entscheidet und dir folgt, ohne auf die Idee zu kommen, sich loszureißen?</li>
+        <li>du nach Hause fährst und denkst: „Ich bin stolz auf uns, das haben wir gut gemacht."?</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUKTVORSTELLUNG -->
+<section class="center">
+  <div class="wrap">
+    <p style="max-width:720px;margin:0 auto 18px">Dieses Gefühl entsteht aus zwei Dingen: deiner Ruhe im Kopf und der Orientierung deines Pferdes. Genau dafür habe ich dir zwei meiner beliebtesten Kurse mitgebracht und zu einem brandneuen Bundle zusammengestellt.</p>
+    <p class="kicker">Darf ich vorstellen</p>
+    <h1>Das Workshop-Bundle: Vom Nervenbündel zum Pferdemagneten</h1>
+    <p class="sub" style="max-width:720px;margin:0 auto">Zwei Kurse, die ineinandergreifen. Der eine macht <b>dich</b> innerlich ruhig. Der andere sorgt dafür, dass <b>dein Pferd</b> sich an dir orientiert und dir frei folgt.</p>
+  </div>
+</section>
+
+<!-- WAS IST DRIN: 2 Teile -->
+<section style="background:var(--boxbeige)">
+  <div class="wrap">
+    <h2 class="center">Das ist in deinem Paket</h2>
+
+    <div class="teil">
+      <p class="tnr">Teil 1 für dich</p>
+      <h3>Schluss mit Kopfkino: Du wirst zur ruhigen Führungsperson</h3>
+      <img src="https://files.leadconnectorhq.com/file/6982166c99f1bf88ad651493/mockups-produkte-pesp-1.png" alt="Kurs Schluss mit Kopfkino" style="max-width:460px;width:100%;height:auto;display:block;margin:16px auto 22px;padding:8px;background:#fff;border:2px solid var(--caramel);border-radius:12px;box-shadow:0 8px 20px rgba(0,0,0,.12)">
+      <p>Statt noch mehr Übungen fürs Pferd zu sammeln, arbeitest du an deiner inneren Ruhe. In fünf Bausteinen bekommst du dein Kopfkino leiser:</p>
+      <ul class="check">
+        <li><b>Baustein 1: Verstehen, was in dir passiert.</b> Warum dein Körper auf Alarm schaltet, obwohl objektiv nichts Schlimmes passiert.</li>
+        <li><b>Baustein 2: Kopfkino und Stress gezielt stoppen.</b> Konkrete Techniken, um innere Bilder zu verändern und in brenzligen Momenten wieder klar zu denken.</li>
+        <li><b>Baustein 3: Neues Selbstvertrauen aufbauen.</b> Deinen inneren Kritiker leiser und deine innere Verbündete lauter machen.</li>
+        <li><b>Baustein 4: Übertragung in deinen Stallalltag.</b> Deine eigenen Notfall-Strategien für Aufsteigen, Gelände, Platz und fremde Umgebung.</li>
+        <li><b>Baustein 5: Dranbleiben und vertiefen.</b> Audio-Übungen und Reflexionsfragen, damit dein ruhigeres Ich dein Normalzustand wird.</li>
+      </ul>
+      <p style="margin-bottom:0"><b>Dazu:</b> Mitgliederbereich mit kurzen Videos, begleitendes Workbook, Audio-Übungen und konkrete Notfall-Übungen für kritische Momente.</p>
+    </div>
+
+    <div class="teil">
+      <p class="tnr">Teil 2 für dein Pferd</p>
+      <h3>Der Freiarbeits-Kurs: Dein Pferd orientiert sich an dir</h3>
+      <img src="https://files.leadconnectorhq.com/file/6b043326306ac23751a8d086/mockups-produkte-pesp-38.png" alt="Freiarbeits-Kurs" style="max-width:460px;width:100%;height:auto;display:block;margin:16px auto 22px;padding:8px;background:#fff;border:2px solid var(--caramel);border-radius:12px;box-shadow:0 8px 20px rgba(0,0,0,.12)">
+      <p>Hier wirst du zum echten Pferdemagneten. Dein Pferd entscheidet sich aktiv für dich und folgt dir frei, aus Vertrauen und nicht aus Druck.</p>
+      <ul class="check" style="margin-bottom:0">
+        <li>Du lernst, <b>Tempo und Richtung vorzugeben</b> und den Abstand zwischen euch zu bestimmen.</li>
+        <li>Dein Pferd lernt, <b>sich an dir zu orientieren</b> und bei dir zu bleiben, statt wegzudriften.</li>
+        <li>So baust du die <b>Vertrauensbasis</b>, auf der dein Pferd draußen gar nicht erst auf die Idee kommt, sich loszureißen.</li>
+        <li>Dein Pferd folgt dir am Ende <b>frei wie ein Hund</b>, weil es bei dir sein will.</li>
+      </ul>
+    </div>
+
+    <!-- WERT + PREIS -->
+    <div class="valuestack">
+      <div class="vrow"><span>Kurs „Schluss mit Kopfkino" mit Workbook und Audios</span><span class="v">700 €</span></div>
+      <div class="vrow"><span>Freiarbeits-Kurs „Dein Pferd orientiert sich an dir"</span><span class="v">399 €</span></div>
+      <div class="vrow total"><span>Gesamtwert</span><span>1.099 €</span></div>
+    </div>
+
+    <div class="price">
+      <p style="margin:0">Als Herzstück aus meinem großen Gelände-Programm (<span class="strike">549 €</span>) bekommst du beide Kurse jetzt als kompaktes Paket.</p>
+      <p style="margin:12px 0 0">Statt regulär <span class="strike">299 €</span></p>
+      <div class="big">einmalig 199 €</div>
+      <p style="margin:0">Du sicherst dir 100 € Preisvorteil. Kleinere Teilzahlungen kannst du dir über Klarna und Paypal aussuchen.</p>
+      <a href="https://anikas-pferdeakademie.thrivecart.com/workshop-bundle/" class="cta">Ja, ich sichere mir mein Paket</a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section>
+  <div class="wrap">
+    <h2 class="center">Das erleben Reiterinnen mit dieser Arbeit</h2>
+
+    <h3 style="margin-top:4px">Ruhiger im Kopf</h3>
+    <div class="testi">
+      <img src="https://files.leadconnectorhq.com/file/694910878dda728f322e5d06/screenshot-2025-12-22-103346.png" alt="Feedback von Julia" style="height:auto">
+      <p class="who">Julia mit ihrem Isi Fjoli</p>
+      <p style="margin:0">„Nach einem Sturz hatte ich beim Aufsteigen <b>jedes Mal Panik</b>, mir schossen alle Horrorbilder durch den Kopf und oft bin ich einfach wieder abgestiegen. Durch Schluss mit Kopfkino habe ich zum ersten Mal verstanden, <b>dass mit mir nichts kaputt ist</b>, sondern dass mein Körper einfach auf Alarm geschaltet hat. <b>Heute atme ich, mache meine kleinen Übungen aus dem Kurs und reite los.</b> Neulich habe ich mich dabei ertappt, wie ich nach dem Reiten dachte: <b>Wow, ich hab heute gar nicht mehr ans Runterfallen gedacht.</b>"</p>
+    </div>
+
+    <h3 style="margin-top:26px">Mein Pferd bleibt bei mir</h3>
+    <div class="testi">
+      <img src="https://files.leadconnectorhq.com/file/6b0436f7d50d9db7969d0c5e/img-20230501-wa0011.jpg" alt="Andrea mit Fury in der Freiarbeit" style="height:auto">
+      <p class="who">Andrea mit Fury</p>
+      <p style="margin:0">„Ich bin noch Anfängerin in der Freiarbeit und manchmal hakte es, dass mein Pferd auch wirklich bei mir bleibt und <b>zwischendurch nicht einfach wegbummelt</b>. <b>Mittlerweile bleibt es tatsächlich wie ein Magnet bei mir.</b> Mein Aha-Moment war, dass ich mein Pferd nicht die ganze Zeit anschauen soll, sondern nur dann, wenn ich etwas von ihm will. <b>Unsere Kommunikation ist schon viel besser geworden.</b>"</p>
+    </div>
+    <div class="testi">
+      <img src="https://files.leadconnectorhq.com/file/6b0436f42c68ebcf46aefaea/img-20230501-wa0002.jpg" alt="Uschi mit Duna in der Freiarbeit" style="height:auto">
+      <p class="who">Uschi mit ihrer jungen Spanierin Duna</p>
+      <p style="margin:0">„Mein Band zu meiner jungen Spanierin <b>riss häufig ab</b> und es war schwierig, ihre Aufmerksamkeit zu halten. Jetzt bin ich klarer in meinen Anweisungen und <b>genieße ihre volle Aufmerksamkeit und eine gemeinsame Ruhe</b> in unserer Arbeit."</p>
+    </div>
+  </div>
+</section>
+
+<!-- FÜR DICH WENN -->
+<section style="background:var(--boxbeige)">
+  <div class="wrap">
+    <h2 class="center">Das Paket ist genau richtig für dich, wenn…</h2>
+    <ul class="check" style="max-width:700px;margin:0 auto">
+      <li>du merkst, dass <b>Kopfkino und Unsicherheit</b> euch im Gelände immer wieder ausbremsen.</li>
+      <li>du dir wünschst, eine <b>ruhige, klare Führungsperson</b> für dein Pferd zu sein, dich innerlich aber <b>noch nicht so fühlst</b>.</li>
+      <li>du willst, dass <b>dein Pferd sich an dir orientiert und bei dir bleibt</b>, statt wegzudriften oder sich loszureißen.</li>
+      <li>du mit deinem Pferd zusammenwachsen und dabei <b>auch bei dir selbst</b> etwas verändern möchtest.</li>
+      <li>du <b>einfache Übungen</b> suchst, die in deinen Alltag passen.</li>
+    </ul>
+    <h3 class="center" style="margin-top:34px">Nicht das Richtige ist es, wenn…</h3>
+    <ul style="list-style:none;max-width:700px;margin:0 auto;padding:0">
+      <li style="position:relative;padding-left:34px;margin-bottom:12px"><span style="position:absolute;left:0;top:0;color:var(--red);font-weight:700;font-size:20px">✗</span>du glaubst, dein Pferd sei das ganze Problem und müsse einfach nur funktionieren.</li>
+      <li style="position:relative;padding-left:34px;margin-bottom:12px"><span style="position:absolute;left:0;top:0;color:var(--red);font-weight:700;font-size:20px">✗</span>du schnelle Zack-zack-Lösungen erwartest, dir aber keine kleinen Momente fürs Üben nehmen willst.</li>
+      <li style="position:relative;padding-left:34px;margin-bottom:0"><span style="position:absolute;left:0;top:0;color:var(--red);font-weight:700;font-size:20px">✗</span>du nicht auf deine inneren Themen schauen möchtest.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ÜBER MICH -->
+<section style="background:var(--boxbeige)">
+  <div class="wrap">
+    <h2 class="center">Schön, dass wir uns kennenlernen</h2>
+    <div class="about">
+      <img src="https://files.leadconnectorhq.com/file/6932bbde1d466e1ad4c8243c/p1184782-1.jpg" alt="Anika Wesse" style="flex:0 0 300px;width:300px;max-width:100%;height:auto;border-radius:14px;box-shadow:0 8px 22px rgba(0,0,0,.18)">
+      <div class="txt">
+        <p>Hi, ich bin Anika, deine Expertin für die Ausbildung von Pferd und Reiterin. Seit über 20 Jahren arbeite ich mit Pferden, als Trainerin, Therapeutin, Ernährungsberaterin und Haltungsexpertin.</p>
+        <p>Meine Überzeugung: Der Weg zu entspannten Geländeausflügen führt über dich. Wenn du innerlich klar und ruhig wirst <b>und</b> dein Pferd sich an dir orientiert, wird draußen vieles von allein leichter. Genau dafür habe ich dir diese beiden Kurse zu einem Paket gebündelt.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSPIRATION VIDEO -->
+<section>
+  <div class="wrap center">
+    <h2>Ein Blick auf das, was möglich wird</h2>
+    <p style="max-width:680px;margin:0 auto 26px">Zur Inspiration: mein Friese Ids und ich in der Freiarbeit, bis hin zu hohen Lektionen wie Passage und Piaffe. Es beginnt mit dem einen Schritt, dass dein Pferd sich an dir orientiert und bei dir bleibt.</p>
+    <div style="position:relative;padding-top:56.25%;max-width:860px;margin:0 auto;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.18)">
+      <iframe src="https://player.vimeo.com/video/1239840865?h=746e33a32a" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Freiarbeit mit Ids"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="final">
+  <div class="wrap">
+    <h2>Mache endlich Schluss mit deinem Kopfkino und dein Pferd wird sich nur noch auf dich fokussieren</h2>
+    <p style="max-width:640px;margin:0 auto 24px">Du kennst jetzt den Weg. Ruhe im Kopf für dich und Orientierung an dir für dein Pferd. Ich lade dich herzlich ein, diesen ersten Schritt mit mir zu gehen.</p>
+    <a href="https://anikas-pferdeakademie.thrivecart.com/workshop-bundle/" class="cta big">Ja, ich will vom Nervenbündel zum Pferdemagneten werden</a>
+    <p class="price-teaser">Einmalig 199 € statt <span style="text-decoration:line-through">299 €</span></p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="wrap">
+    <h2 class="center">Häufige Fragen</h2>
+    <div class="faq">
+      <details><summary>Wann kann ich starten?</summary><p>Sofort. Beide Kurse sind reine Selbstlernkurse, die du in deinem Tempo gehst und beliebig oft wiederholen kannst.</p></details>
+      <details><summary>Wie viel Zeit brauche ich?</summary><p>Die Einheiten sind kurz und alltagstauglich. Schon ein paar kleine Momente pro Woche reichen, um dranzubleiben.</p></details>
+      <details><summary>Ist das nicht dasselbe wie dein großes Gelände-Programm?</summary><p>Nein. Das Paket ist der kompakte Einstieg zum Selbstlernen. Im großen Gelände-Programm begleite ich dich zusätzlich bis zum entspannten Spaziergang, mit Live-Calls, persönlicher Betreuung und weiteren Videolektionen mit verschiedenen Schwerpunkten, zum Beispiel Notfallstrategien.</p></details>
+      <details><summary>Funktioniert das auch bei meinem Pferd?</summary><p>Ja, egal ob jung, alt oder schreckhaft. Beide Kurse arbeiten mit Vertrauen und kleinen Schritten und das ist für jedes Pferd-Mensch-Team umsetzbar.</p></details>
+    </div>
+  </div>
+</section>
+
+<div class="footer">
+  Anikas Pferdeakademie · anikas-pferdeakademie.de<br>
+  <a href="https://anikas-pferdeakademie.de/impressum" style="color:#e9d9cb;text-decoration:underline">Impressum</a> · <a href="https://anikas-pferdeakademie.de/datenschutz" style="color:#e9d9cb;text-decoration:underline">Datenschutz</a>
+</div>
+
+</body>
+</html>

@@ -136,6 +136,23 @@ Problem: Gegenseitiges Vertrauen aufbauen, Stute hat sich losgerissen
 **Ramona W.** ⭐⭐⭐⭐⭐
 > "Jede Menge Inspiration und Tipps, für die ich unfassbar dankbar bin. Er **nimmt einem sehr viel Kopfzerbrechen ab** und man vermeidet viele Fehler im Vorfeld."
 
+**Jaqueline H.** ⭐⭐⭐⭐⭐ (Problem: Bodenbefestigung)
+> "Ich weiß jetzt, welche Methoden es gibt, um einen Offenstall zu befestigen und wie ich auch im Winter **mit dem Trecker auf den Paddock komme, ohne zu versacken.**" Dazu: Gefahrenstellen an Raufen, "die mir vorher gar nicht in den Sinn gekommen sind".
+
+**Melanie D.** ⭐⭐⭐⭐⭐ (eigener Stall, zum Offenstall umgebaut)
+> "Ich fand den Kurs sehr wertvoll und konnte für alle Bereiche neue Ideen sammeln. ... Im Kurs konnte ich dazu einiges mitnehmen und kann nun **mit der Planung und hoffentlich schnellen Umsetzung beginnen.**"
+
+**Nina S.** ⭐⭐⭐⭐⭐ (bestehender Stall, optimiert)
+> "In der Theorie ist vieles super, die Praxis hält dann doch manchmal anderes bereit." Erfahrungen mit Heuraufen und Netzen helfen ihr bei Kaufentscheidungen. "Es ist **sein Geld auf jeden Fall wert**, sowohl für Einsteiger und Aufsteiger, Private und Gewerbliche."
+
+**Stefanie W.** ⭐⭐⭐⭐ (Paddocktrail-Fahrplan)
+> "Bei dem Überhang an Angeboten und Materialien, die es auf dem Markt gibt, weiß man ja gar nicht mehr, was wie und überhaupt." Am interessantesten: Wege- und Bodenbefestigung.
+
+**Noemi E.** ⭐⭐⭐⭐ (Fehler vorher vermeiden)
+> "Wie wichtig eine gute Planung ist, um **Zeit, Geld und Stress bei den Pferden** zu vermeiden." "Man kommt doch manchmal auf die einfachsten Sachen nicht."
+
+Weitere O-Töne (Umfrage März bis Juni 2026, 9 Antworten): Lydia (14 Jahre Offenstall, jedes Jahr mehr Matsch, Lösung Recycling-Schotter 0-16 + Heuraufe mit 5x5-m-Dach). Irena: "dass die Befestigung des Untergrundes auch sehr simpel sein kann". Wünsche für neue Inhalte: Mistlagerung/Misthaufen (2×), Begrünung im Trail, Bodengewebe/Vlies, konkrete Kosten. ⚠️ Sabine B. (Einstallerin) gab 1 Stern, nicht verwenden.
+
 ---
 
 ## Kopfkino / Schluss mit Kopfkino (aus Google-Formular)

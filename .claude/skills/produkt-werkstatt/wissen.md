@@ -133,3 +133,12 @@ Video, das auf dem Desktop gut aussieht, wird in einer **Canva-Präsentation (19
 
 ## Anikas drei Werte nach außen (03.12.2026)
 1. **Unabhängigkeit** (Kundin wird unabhängig von Meinungen anderer Trainer, Stallkollegin usw.) · 2. **Kompetenz** (sie lernt wirklich eine Kompetenz) · 3. **Liebe zum Pferd** (das Pferd ist **kein Sportgerät**). Das sind Unternehmens- und Kundinnen-Werte, nicht Anikas Privatwerte. In Texten und Entscheidungen berücksichtigen.
+
+## ⭐ Marketing-Grundregeln (Anika aus Golriz-Webinar, 04.12.2026): immer beachten
+- Leserin fragt: „Ergibt das für mich Sinn? Was habe ich davon? Ist die Person kompetent?" Nutzen und Kompetenz immer zeigen.
+- **Sales-Frame, nicht Freundinnen-Frame.** Keine Opfer anziehen (zu verzweifelt oder blockiert zum Umsetzen).
+- **Bildhaft mit allen Sinnen**, Kopfkino, Geschichten, Gefühle wecken.
+- **Ein Problem, eine Lösung, ein Produkt.** Eine Kernmessage, saubere Storyline.
+- **Keine Schachtelsätze**, einfache Sätze.
+- **Autorität:** Expertise, Hype, Resultate, USP in allen Facetten.
+Wortlaut: `context/golriz-rayal/webinar-notizen/2026-12-04-anikas-notizen.md`.

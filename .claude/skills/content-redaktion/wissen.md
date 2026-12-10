@@ -127,14 +127,21 @@ Nicht immer aus dem Portrait-Ordner nehmen. Zum Thema Offenstall → Stall-/Offe
 
 ---
 
-### CTA-Überleitung: Logische Brücke zum letzten Slide
+### CTA-Überleitung: Logische Brücke zum letzten Slide (⭐⭐ Anika, 09.12.2026, wiederholte Korrektur)
 
-**Why:** Ein abrupter CTA ohne Überleitung wirkt aufgesetzt. Die Leserin muss spüren, warum jetzt der richtige Moment ist, das Codewort zu schreiben.
+**Regel:** Der Call to Action geht immer spezifisch auf genau die Situation ein, die der Post schildert, und davor steht eine saubere Brücke. Das gilt für jeden Text: Karussell, Caption oben und unten, Shorts, Stories, Mails.
 
-**How to apply:** Vorletzter Slide (S6) muss eine logische Brücke zum CTA bauen — entweder eine Zusammenfassung ("Das ist der erste Schritt"), eine offene Frage ("Wo stehst du gerade?") oder ein Angebot ("Genau dafür habe ich..."). Der CTA-Slide (S7) greift das dann auf. Kein harter Schnitt von Inhalt → "Schreib XYZ".
+**Why:** Ein allgemeiner Pitch passt unter jeden Post und gibt der Leserin keinen Grund, genau jetzt zu kommentieren. Ein CTA ohne Bezug wird ihr „vor die Füße geklatscht“. Anika korrigiert das ständig von Hand.
 
-Beispiel-Überleitung S6: "Wenn du weißt, wo bei dir und deinem Pferd der Hebel liegt, ändert sich alles."
-Dann S7: "Schreib „CHECK" in die Kommentare — und ich schicke dir den Beziehungs-Check direkt per Nachricht."
+**How to apply:**
+- ⛔ Verboten: „Ich zeige dir in wenigen Minuten, wo bei euch auf dem Weg ins Gelände der größte Hebel ist“, „wo bei dir und deinem Pferd der Hebel liegt“, „wo ihr gerade steht“, „was dein Pferd (dafür) noch braucht“, „zeigt es dir“.
+- ✅ Der Quiz- oder Videotraining-Pitch nennt die Situation aus dem Post und das konkrete Ergebnis für genau diese Situation. Beispiel Kreuzung: „Dein Pferd dreht sich an der Kreuzung schon Richtung Stall? Kommentiere „Quiz“ und mein kostenloses Gelände-Quiz zeigt dir, ob es seine Sicherheit gerade beim Stall oder bei dir sucht.“ Beispiel Hund am Zaun: „Das Quiz zeigt dir, warum dein Pferd am Gartenzaun schon vorher den Kopf hochnimmt und woran ihr arbeiten müsst, damit ihr ruhig vorbeikommt.“
+- **Test vor der Abgabe:** Würde der Satz auch unter einem anderen Post funktionieren? Dann ist er zu allgemein.
+- **Brücke im Karussell:** Die vorletzte Slide greift die Situation oder Aussage davor auf und benennt die Frage, die sich die Leserin jetzt stellt. Erst dann kommt der CTA als Antwort auf genau diese Frage. Eine persönliche Story allein ist keine Brücke.
+- ❌ „Ich habe selbst mal heulend vor meinem Pferd gesessen …“ → „Schreib „QUIZ“ …“
+- ✅ „Vielleicht fragst du dich jetzt, warum dein Pferd sich im entscheidenden Moment losreißt, obwohl es zu Hause so brav ist.“ → „Genau das zeigt dir mein kostenloses Gelände-Quiz …“
+
+Volltext: Memory `feedback_quiz_cta_situationsbezug.md`.
 
 ---
 
@@ -317,6 +324,21 @@ Siehe auch: [[reference-anika-positionen]], [[reference-karussell-traumkundin-st
 ---
 
 ## Caption-Stil (Insta+FB)
+
+### ⭐⭐ Karussell-Captions kurz (Anika, 09.12.2026)
+
+Anika kürzt jede Karussell-Caption von Hand. Darum gleich kurz schreiben, ca. **150 bis 450 Zeichen**, ohne nummerierte Tipps, ohne 🧠/☝️-Kästen, ohne „Wenn du dich beim Lesen wiedererkannt hast …“ (der Inhalt steht im Karussell).
+
+Aufbau:
+1. Eine Zeile mit der Situation als Frage plus 1 bis 2 Emojis.
+2. Leerzeile.
+3. **Eigener Absatz:** „👉🏻 Kommentiere mit „Codewort“ und ich schicke dir …“
+4. Optional ein kurzer Absatz, was die Leserin genau zu dieser Situation bekommt (situationsbezogen nach der CTA-Regel im Abschnitt „CTA-Überleitung“).
+
+Der „Kommentiere …“-Satz steht IMMER in einem eigenen Absatz mit Leerzeile davor, nie direkt an der Einstiegsfrage oder Überschrift, damit das Codewort auffällt. Vorbilder sind ihre freigegebenen Fassungen (z. B. Reh am Waldrand, Pferd lässt sich nicht satteln oder trensen). Volltext: Memory `feedback_karussell_caption_kurz.md`.
+
+⚠️ **Die langen Caption-Muster darunter (Tipplisten, Pre-CTA-Qualifizierung, Emoji-Absätze, CTA unten in zwei Absätzen) gelten für Karussells nicht mehr.** Sie bleiben nur für Reel-, Short- und Yapping-Captions.
+
 
 ### Anikas Caption-Stil
 
@@ -1288,3 +1310,30 @@ Wortlaut: `context/golriz-rayal/webinar-notizen/2026-12-04-anikas-notizen.md`.
 - Erste Umsetzung 07.12.2026: „Warum fast alle ins Gelände wollen“ (aus 28.11., Post 21.12.) und „Das Bild im Kopf: Visualisieren“ (aus 04.12., ohne Datum). Beide Codewort „QUIZ“. Canva-Bau erst nach Freigabe.
 
 - **„Heute zu posten“ sauber halten (Anika, 07.12.2026):** Devine veröffentlicht Karussells automatisch, die Karten wurden aber nie abgehakt. Seit 07.12. hakt die Content-Vorproduktion jeden Werktag zuerst ab: Karussells mit `devinePostId` und vergangenem Datum → `status`/`freigabe` „Gepostet“; nie fertige Ideen und ungepostete B-Roll-Termine mit vergangenem Datum → Datum leeren. Freigegebene Karten, die ihr Datum verpasst haben (z. B. „Kühe auf der Weide“ 01.12.), stehen ganz oben im Bericht mit neuem Werktag. ⚠️ Hat Anika die Content-Maschine offen, überschreibt ihr Fenster Skript-Änderungen: vorher neu laden lassen.
+
+- **Hinweise in `freigabeNotiz` bei freigegebenen Karten (08.12.2026):** Anika schreibt Canva-Wünsche auch in die Notiz einer schon freigegebenen Karte (z. B. „Bild von Slide 1 auf alle Slides übertragen“ bei „Dämmerung auf dem Heimweg“). Solche Notizen beim Einplanen umsetzen und danach leeren. Bildübertragung geht in einem Durchgang: `update_fill` plus `crop_media` mit der imageBox von Slide 1 auf alle Hintergrund-Rechtecke.
+
+### Workshop-Shorts vor jedem Gelände-Workshop (Anika, 08.12.2026)
+- In den **2 Wochen vor einem Gelände-Workshop** laufen Shorts mit **CTA Workshop-Anmeldung** (Codewort „Workshop6“ seit 08.12.2026, vorher „Webinar“; Karten-CTA „Live-Webinar (Anmeldung)“). Bei Bedarf dürfen dafür auch die Traumteam-Tage genutzt werden, die verdrängten Shorts rücken nach hinten.
+- **Hooks kommen aus den Aussagen der Schülerinnen:** Call-Notizen (`outputs/gelaende-calls/marketing-insights.md`), Webinar-Umfrage (`outputs/webinar-gelaende/umfrage-auswertung.md`) und Workshop-Umfrage (Google Sheet „Umfrage zum Gelände Workshop (Antworten)“, Kopie `outputs/webinar-gelaende/umfrage-gelaende-workshop-antworten-2026-12-08.csv`, 170 Antworten). Form: „Wenn [konkreter Umstand] … [Gefühl]“, Umstände und Probleme spiegeln (Saal-Regel).
+- Dezember-Workshop 13.12.: 09.–12.12. vier Workshop-Shorts (Augen und Ohren überall, Stimmung kippt, Draußen ein anderes Pferd, Neues Pferd im Gelände). Sattel, Mülltonnen, Decke, Plane auf 01.–04.01.2027 verschoben. 7 weitere Workshop-Hooks als Karten ohne Datum für den Januar-Workshop (Captions folgen).
+- **Clip-Notiz (Anika, 08.12.2026):** `20260705_115755` ab ca. 90 s (Reitersicht am Bach) nicht nehmen, Pferd kaum zu sehen, Hintergrund unruhig. Bei Reitersicht-Clips darauf achten, dass Kopf und Ohren klar im Bild sind. Ersatz war `20250130_140557` ab 17 s, Situation unten (Schimmel mit rotem Halfter vor Bäumen, gut sichtbar).
+
+## Interview-Snippets schneiden (Erfolgsinterview Susanne, 08.12.2026)
+- **Transkript:** Das Zoom-.vtt passt zeitlich nicht zur Aufnahme (Zeitmarken der ganzen Sitzung). Anika lädt das Video zu **Vimeo** hoch und gibt das Vimeo-.vtt (`auto_generated_captions.vtt`), das passt sekundengenau. Hörfehler am Ton korrigieren (z. B. „Beef Boy“ = Beach Boy, „Vorstellung von Panik“ = Vorstufe).
+- **Erst Auswahl, dann Schnitt:** HTML-Übersicht zum Abhaken (Thema, Zitat, Zeitmarke, Länge, Reel/Story, Hook-Vorschlag, Format-Vorschau, Button „Auswahl kopieren“). Bei Susanne: 31 Vorschläge, Anika nahm 27. Raus flogen Singen, „erst reiten, dann raus“, Helm und „Herde, Wind, Magen“.
+- **Format, das funktioniert:** quadratisches Fenster (Zoom-Bild 806×806 → 1080×1080, ab y=400) auf weichgezeichnetem Hintergrund. Hook als weiße Box oben (Poppins Medium 48, Unterkante y=375), Untertitel als dunkle halbtransparente Box mit weißer Schrift (Poppins Medium 60, Unterkante y=1600). Ein schmales 4:5-Fenster war zu eng, weil die Sprecherin beim Erzählen zur Seite rutscht. Vollbild-Zuschnitt ist zu unscharf. Zoom-Namensschild (voller Nachname) liegt außerhalb des Ausschnitts.
+- **Schnittpunkte:** Grob aus dem VTT, dann an echte Sprechpausen ausrichten (`silencedetect` −38 dB, 0,25 s). Pausen über 1 s im Clip auf 0,5 s kürzen. An kritischen Stellen Feinanalyse (−30 dB, 0,04 s). Wörter am Rand („Und“, „Also“ vom nächsten Satz) aus den Untertiteln streichen.
+- **Technik:** Das CapCut-ffmpeg hat **keine** `subtitles`-, `drawtext`- oder `eq`-Filter. Untertitel deshalb als PNGs per PowerShell/GDI+ und als ffconcat-Liste drüberlegen. Encoder `h264_qsv`, Ton `highpass` + `loudnorm` −14 LUFS. Nach `scale` immer `setsar=1`, sonst stimmt das Seitenverhältnis nicht.
+- **Ablage:** `Desktop\Snippets Susanne\Susanne NN Thema Titel.mp4`. Arbeitsdateien (Plan, Skripte) liegen im Scratchpad der Session, Muster zum Wiederverwenden steht hier.
+- **Regel:** echte Kundin, nur echte Aussagen. Hooks sind Anikas Overlay, sie dürfen nichts behaupten, was die Kundin nicht gesagt hat. Für **Ads** braucht es das ausdrückliche Ja der Kundin.
+- **Anikas Korrektur (08.12.2026):** Clip 7 („So ein Vertrauen kannte ich nicht“, 10 s, endete hart) und Clip 10 („Vertrauen auch beim Putzen“) hat sie zu **einem** Clip zusammenschneiden lassen (26 s). Kurze Clips mit gleichem Gedanken lieber verbinden als hart abschneiden. „Vorstufe von Panik“ ist richtig.
+- **Themen-Zusammenschnitt (Anika, 08.12.2026):** Aus mehreren Originalstellen zu einem Thema ein eigenes Reel bauen, z. B. „tiefes Vertrauen“ aus 4 Stellen (46 s, Clip 32). Jeder Satz bleibt vollständig und wird nicht umgedeutet. Mit Abstand zu den Einzelclips posten, die dieselben Stellen enthalten.
+- **Ähnliche Clips auf einen Kern bringen (Anika, 08.12.2026):** Clip 26, 27 und 28 (alle Fahrplan und Sicherheit) waren ihr zu ähnlich und zu gemischt. Lösung Clip 33 (50 s) als Bogen in 4 Stellen: Überzeugung vorher („ich brauche unbedingt einen Fahrplan“) → was der Plan gab („Sicherheit in meinem Handeln … ich komme irgendwann an mein Ziel“) → Wendung („mehr an mir gearbeitet als an ihm“) → Pointe („hätte ich gar nicht ernst genommen“). Wiederholungen und Nebensätze fliegen raus.
+- **Zweites Interview Sabine (08.12.2026):** gleicher Ablauf, 13 Stellen vorgeschlagen, alle genommen. Ausgabe `Desktop\Snippets Sabine\`. Zoom-Kachel von Sabine sitzt weiter rechts: Ausschnitt `crop=806:806:640:137` (bei Susanne x=532). Ausschnitt pro Interview an Standbildern prüfen. Korrekturen: „Streckengalopp“ = „im gestreckten Galopp“, „Seelenzzieger“ = Säbelzahntiger (Anika). Gebiss-Teil bewusst weggelassen. Anika nimmt längere Zusammenschnitte gern statt zwei kurzer Einzelclips (Sabine 1 und 2 → 12, Einzelclips gelöscht). Hooks darf Anika frei formulieren, z. B. Susanne 34: „Er ging das erste Mal von der Gruppe weg und lief total mutig alleine vor.“
+- **Anikas Werte-Story 09.12.2026** (`outputs/story-themen/anikas-stories/2026-12-09.md`): 5 Slides: konkreter Hook („Teilnehmerin aus dem Gelände-Programm … Happy Birthday in Dauerschleife") → **Proof früh** (Zitat plus Video) → Wert in **einem Satz mit großem Schlüsselwort** („Genau das wünsche ich mir für dich: UNABHÄNGIGKEIT") → CTA mit Ergebnis („Unabhängigkeit und entspannte Ausflüge alleine im Gelände") und Platz-Frage. Kürzer als Claudes 8-Slides-Entwurf.
+
+### Einplanen 10.12.2026 (Donnerstag, Schritt A)
+- Eingeplant: „Nerven verlieren“ (17.12., Bild von Slide 1 auf alle 9 Seiten übertragen, 3 Slides angeglichen) und „Satteln/Trensen“ (18.12., Slides 4 bis 8 angeglichen). Anika hat beim Satteln-Karussell die Slide „Viele binden fester an …“ gestrichen und dafür eine eigene Brücke („Wenn du mehr über Vertrauensaufbau erfahren möchtest …“) eingefügt. Gleiche Slide-Anzahl heißt nicht gleiche Slides: immer Zeile für Zeile vergleichen.
+- Die Box-Höhe lässt sich in einem Aufruf setzen, wenn man `replace_text(...).lines` ausliest und Kasten plus Text nach der Zeilentabelle (2/3/4/5 Zeilen) setzt. Canva misst aber nur das letzte Element im Aufruf; für die anderen Seiten die Vorschaubilder prüfen.
+- **Anikas Familien-Story 10.12.2026** (`outputs/story-themen/anikas-stories/2026-12-10.md`): 6 Slides, eigene Idee. Emotion zuerst („Ich lebe meinen Mutter-Tochter-Traum") → **ein Brückensatz** über den Wert Verlässlichkeit („dass unsere Pferde brav sind und ich mich auf sie verlassen kann") → **Autorität als eigene Textkarte** in der Mitte („Über 30 Jahre im Sattel, seit 20 Jahren helfe ich Frauen …") → Nutzen („Familienpferd ausbilden") → CTA **filtert über die Situation** („Wenn dir im Moment vor allem das Thema Gelände Sorgen bereitet …" + Link). Persönliches ist erlaubt, wenn ein Satz die Brücke baut. Anikas Zahlen jetzt: 30 Jahre Sattel, 20 Jahre Frauen helfen.

@@ -812,3 +812,40 @@ Beim Webinar-Reminder-Workflow „Gelände Webinar" stand die Frage, ob ein rela
 - Für **Spät-Anmelderinnen** ist er aber nötig: Wer sich anmeldet, wenn die „vorher"-Anker schon in der Vergangenheit liegen (letzte Tage vor dem Webinar), bei dem feuern mehrere Schritte sofort hintereinander. Der relative Wait ist dann der einzige Abstand zwischen zwei Mails, sonst landen sie fast gleichzeitig im Postfach.
 
 **Fazit:** Während einer laufenden Anmeldephase den relativen Wait NICHT entfernen, er ist der Kollisionsschutz für Last-Minute-Anmeldungen. Die Zahl am Schritt (Kontakte, die dort gerade warten) zeigt, dass er aktiv arbeitet. Aufräumen höchstens nach dem Launch. Und wie immer: relativer Wait nie auf „24 h + Exact", nur die reine Dauer.
+
+## Devine: Webinar-Mails immer morgens um 7:00 (02.12.2026)
+
+Gilt für das Feld `webinardatum_gelaende` (reines Datum = intern 0:00). Die Workshop-Uhrzeit spielt keine Rolle.
+
+- N Tage vorher um 7:00 = „Vor diesem Datum“ (N-1) Tage 17 Std (nur Stunden: N × 24 - 7).
+- Workshoptag 7:00 = „Nach diesem Datum“ 7 Std.
+- Workshop So 13.12.: 06.12. = 6 T 17 Std (161) · 07.12. = 5 T 17 (137) · 08.12. = 4 T 17 (113) · 09.12. = 3 T 17 (89) · 10.12. = 2 T 17 (65) · 11.12. = 1 T 17 (41) · 12.12. = 17 Std · 13.12. = nach 7 Std.
+- Zwischen datumsbezogenen Waits kein zusätzliches „Wait 24 Std“; Skip-Bedingung für vergangene Waits bleibt. Zeitumstellung beachten.
+- Dezember-Automation (Willkommensmail → 24 Std → VIP-Angebot → Aufwärmkurs-Mails) hat Anika am 02.12.2026 fertig angelegt.
+
+### November 2026 gebucht (03.12.2026)
+- Ordner `Desktop\November`: TC-420 bis TC-447 (27 Belege, 3.667 €, mit PDF; 428 ist eine 0-€-Bestellung), dazu TC-306-R4, TC-340-R3 und die Gutschriften TC-423-GS, TC-427-GS (je 497 €, Traumteam). Summen gegen ThriveCart geprüft.
+- PDFs mit Anhang `_N` im ThriveCart-Export sind die N-te Folgerate (`..._000000306_3.pdf` → `TC-306-R4`). Das Skript überspringt sie als „bereits gebucht“. PayPal-Raten von Hand anlegen und PDF anhängen, Stripe-Raten kommen automatisch.
+- Offen: Jasmin Heller Longentraining 6 × 49 € (Rate 4 ~08.12.).
+
+### Lexware-API und UStVA-Berichtigung (03.12.2026)
+- ⚠️ `voucherlist`-Abfragen für Vollständigkeitsprüfungen IMMER mit `voucherStatus=open,paid,paidoff,voided,transferred` (plus `sepadebit`). Ohne `paidoff` fehlen ausgeglichene Gutschriften; so blieb TC-94-GS am 27.11. unentdeckt auf OSS.
+- Berichtigte UStVA: Buchhaltung → Steuerliche Meldungen → Voranmeldung öffnen → alten Zeitraum wählen; Lexware markiert Änderungen und zeigt unten die Differenz. Einen Übertrag in die laufende Voranmeldung gibt es nicht.
+
+### Buchungsmuster und Prüfregeln (03.12.2026)
+- PayPal holt Geld vom Bankkonto (Bankzeile „PayPal Europe … Ihr Einkauf bei …"): der Beleg wird an EINE Seite gehängt, die PayPal-Transferzeilen sind Geldtransit.
+- Zurückgesendeter Einkauf braucht eine Lieferanten-Gutschrift (`purchasecreditnote`), keinen Einnahmenbeleg.
+- Zinsen: Weist die Bank im Verwendungszweck USt aus, gehört sie abgetrennt (gezahlte Vorsteuer bzw. Beleg mit 19 %). Kategorie „Darlehen" zählt nicht als Ausgabe, Zinsen auf „Darlehenszinsen".
+- Prüfung nach Massenzuordnung: offene Belege, doppelte Rechnungsnummern (TC-x gegen 000000x) und falsch zugeordnete gleiche Beträge (27 €) kontrollieren.
+
+### Tote Digistore-Bilder auf Devine-Seiten (09.12.2026)
+- **Alte Digistore-Bild-Links sterben.** Der Digistore-Bildserver `cch-files.edge.live.ds25.io` ist abgeschaltet (DNS weg). Alle Seiten, die beim Umzug aus dem Digistore-Baukasten noch Bilder von dort luden, zeigten leere Bilder. **Regel: Bilder immer in die Devine-Medienbibliothek hochladen und von dort einbinden, nie auf fremde Server verlinken.** Auch keine relativen Pfade wie `../offenstall/modul-1.png` (gab es auf `/df`, lief nie).
+- Betroffen waren 8 Seiten auf `aw.anikas-pferdeakademie.de`: /offenstall, /df, /fehler, /gespenst, /quiz, /gruppe, /danke-1, /danke-1-m. Alle repariert, 39 Bilder liegen in Devine im Medien-Ordner „Gerettete Digistore-Bilder“ (ID `6b19580d23d7e7372b70099e`). Zuordnung alt → neu, gesicherte Bilder und alter/neuer Code: `outputs/offenstall-seite/`.
+- Quellen für verlorene Bilder: Internet Archive (`https://archive.org/wayback/available?url=…`, Originaldatei mit `<zeitstempel>id_/`), sonst lokal `Documents\Anika\Gewerbe\Onlineprodukte\<Produkt>\…` (dort lagen fast alle Gespensterecke-, Quiz- und Testimonial-Bilder).
+- **Medien-Upload per API geht:** `POST /medias/upload-file` (multipart `file`, `name`, `parentId`), Ordner anlegen mit `POST /medias/folder {altId, altType:"location", name}`. Antwort-URL liegt auf `files.leadconnectorhq.com/file/<id>/<name>`.
+- **Seiten-Code lesen ohne Login:** Die Live-Seite enthält im `<script id="__NUXT_DATA__">` den kompletten Code des HTML-Blocks (`elements[].extra.customCode.value.rawCustomCode`). Damit Ist-Stand sichern und nach dem Veröffentlichen byte-genau prüfen. Liste aller Seiten: `GET /funnels/funnel/list` (Feld `steps[].url`); `pageId` steht im Live-HTML.
+- **Seiten-Code ändern geht nur im Builder** (keine API): Chrome (eingeloggt) → `app.devinefunnels.de/location/<loc>/page-builder/<pageId>` → HTML-Block anklicken → „Code-Editor öffnen“ → Strg+A, Strg+V → Speichern → Veröffentlichen. Der Editor steckt in einem fremden iframe, JS kommt nicht rein, Tastatur schon. Der eingebaute Browser ist in Devine nicht eingeloggt.
+- ⚠️ Zwischenablage wird mit Anika und anderen Sitzungen geteilt: einmal landete ein fremder Text im Editor. Direkt vor dem Einfügen neu setzen und vor dem Speichern die Zeilenzahl im Editor gegen die Datei prüfen.
+- Handy-Fix (09.12.): Bilder mit `max-width:580px` (Klasse oder inline) waren auf dem Handy breiter als der Bildschirm. ⚠️ NICHT pauschal `img{max-width:100% !important}` setzen: das hebelt auch kleine Begrenzungen aus (Footer-Logo wurde riesig). Richtig: jede `max-width:Npx` ab 300 px in `max-width:min(Npx,100%)` ändern (eingebaut auf /offenstall, /df, /gespenst, /quiz). Vorher auf der Live-Domain mit `iframe.srcdoc` in 375 und 1280 px testen.
+- 14-Tage-Garantie auf /offenstall und /df entfernt (Anika, 09.12.2026): Garantie-Block und Hinweis unter dem Kauf-Button.
+- Offen: Im Footer von /df und /offenstall steht noch „© 2022 Digistore24 GmbH, alle Rechte vorbehalten“ (Baukasten-Rest).

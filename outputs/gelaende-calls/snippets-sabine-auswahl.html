@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snippets Sabine</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f1ea;--card:#fffdf9;--ink:#2f2a24;--muted:#7a7066;--line:#e4d9cb;--acc:#8a6a4a;--acc2:#5f7a57;--star:#c08a2e;--warn:#b5523b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Poppins,system-ui,sans-serif;font-size:15px;line-height:1.5}
+.wrap{max-width:1000px;margin:0 auto;padding:24px 16px 120px}
+h1{font-size:26px;margin:0 0 4px}
+h2{font-size:19px;margin:34px 0 10px;color:var(--acc)}
+.sub{color:var(--muted);margin:0 0 18px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0}
+.box b{color:var(--acc)}
+.warn{border-left:4px solid var(--warn)}
+.formats{display:flex;gap:16px;flex-wrap:wrap}
+.formats label{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:10px;cursor:pointer;flex:1;min-width:260px}
+.formats input{margin-top:6px}
+.formats img{width:120px;border-radius:6px;display:block}
+.formats label:has(input:checked){border-color:var(--acc2)}
+.clip{display:grid;grid-template-columns:34px 1fr;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
+.clip:has(input:checked){border-color:var(--acc2);box-shadow:0 0 0 2px var(--acc2) inset}
+.clip input{width:22px;height:22px;margin-top:3px;accent-color:var(--acc2)}
+.top{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:6px}
+.nr{font-weight:600}
+.tag{font-size:12px;padding:2px 9px;border-radius:20px;background:#efe6da;color:var(--acc)}
+.tag.reel{background:#e3ecdf;color:var(--acc2)}
+.tag.star{background:#f7ead2;color:var(--star)}
+.tag.warn{background:#f6e0da;color:var(--warn)}
+.time{font-variant-numeric:tabular-nums;color:var(--muted);font-size:13px}
+.hook{font-weight:600;margin:4px 0}
+.hook span{font-weight:400;color:var(--muted);font-size:13px}
+blockquote{margin:6px 0 0;padding:0 0 0 12px;border-left:3px solid var(--line);color:#4a433b}
+.note{font-size:13px;color:var(--warn);margin-top:6px}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--ink);color:#fff;padding:12px 16px;display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap}
+.bar button{font:inherit;background:#fff;color:var(--ink);border:0;border-radius:8px;padding:8px 16px;cursor:pointer;font-weight:600}
+.bar button.sec{background:transparent;color:#fff;border:1px solid #fff}
+#out{width:100%;max-width:1000px;margin-top:8px;display:none;font:13px monospace;padding:8px;border-radius:8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Snippets aus dem Erfolgsinterview mit Sabine</h1>
+<p class="sub">Gelände-Programm, Flora · Video „sabine_interview_v1 (1080p).mp4“ (4:52 Min.) · 13 Stellen nach Thema sortiert</p>
+
+<div class="box">
+<b>So geht's:</b> Hake die Stellen an, die ich schneiden soll. Wähle unten das Format. Dann klickst du auf <b>„Auswahl kopieren“</b> und fügst den Text im Chat ein.<br>
+⭐ = meine Top-Empfehlung. Zeiten sind auf eine halbe Sekunde genau, den sauberen Schnitt am Satzanfang setze ich beim Schneiden.<br>
+Die Zitate stammen aus dem Vimeo-Transkript. Hörfehler korrigiere ich (z.B. „Seelenzzieger“ = Säbelzahnziege).</div>
+
+<div class="box warn">
+<b>Wichtig für Ads:</b> Organisch (Reels, Stories) ist das Interview abgesprochen. Für <b>bezahlte Werbung</b> brauchst du Sabines ausdrückliches Ja, am besten schriftlich per Mail oder WhatsApp.<br>
+Das Zoom-Namensschild schneide ich weg. Den Teil mit dem Umstellen aufs Gebiss (2:31 bis 2:48) habe ich bewusst nicht vorgeschlagen.</div>
+
+<h2>Format</h2>
+<div class="formats"><label><input type="radio" name="fmt" value="Fenster wie Susanne" checked><img src="data:image/jpeg;base64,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" alt="Vorschau"><div><b>Wie bei Susanne</b><br>Quadratisches Fenster auf weichgezeichnetem Hintergrund, Hook-Box oben, Untertitel unten.</div></label></div>
+
+<div id="list"></div>
+</div>
+
+<div class="bar">
+<span id="count">0 ausgewählt</span>
+<button onclick="toggleAll(true)" class="sec">Alle ⭐ anhaken</button>
+<button onclick="copySel()">Auswahl kopieren</button>
+<textarea id="out" rows="3" readonly></textarea>
+</div>
+
+<script>
+const T = {"A":"Vorher: das Problem","B":"Der Weg: was geholfen hat","C":"Ergebnis: unabhängig im Gelände","D":"Empfehlung","E":"Längere Zusammenschnitte"};
+const C = [
+ [
+  "A",
+  "Mehrfach abgehauen im Galopp",
+  "1:21.7",
+  "1:42.2",
+  "Reel + Story",
+  1,
+  "Sie ist mir mehrfach im Galopp bis zum Stall abgehauen.",
+  "Dass ich nicht sicher war, ob sie draußen beim Spazierengehen bei mir bleibt, weil sie mir halt schon mehrfach abgehauen ist im Galopp, also im Streckengalopp dann bis zum Stall durchgelaufen ist und ich nicht mehr die Kontrolle draußen hatte und das vorher auch nicht lesen konnte, wann die Gefahr besteht, dass sie sich losreißt.",
+  "Beginnt mit „Dass ich …“, weil es die Antwort auf deine Frage ist. Die Hook gibt den Zusammenhang."
+ ],
+ [
+  "A",
+  "Von jetzt auf gleich",
+  "1:43.5",
+  "2:01.3",
+  "Reel",
+  1,
+  "Kein Schnaufen, keine Vorwarnung. Und dann war sie weg.",
+  "Anders als bei Hochblütern ist es beim Kalti halt, frisst in sich hinein und da kann man es dann eben nicht erkennen durch Schnaufen oder Aufbauen, sondern das war für mich spontan von jetzt auf gleich und dann hat sie den Hals steif gemacht und ist dann wirklich durchgeschossen und war weg."
+ ],
+ [
+  "A",
+  "So nervös: Happy Birthday",
+  "0:14.8",
+  "0:34.3",
+  "Reel + Story",
+  1,
+  "So nervös, dass ich nur noch Happy Birthday gesungen habe.",
+  "Und als wir angefangen hatten, das war ja im März, wo sie Geburtstag hatte, und da war ich so nervös, dass ich dann wirklich nur Happy Birthday to you gesungen habe, einmal nach dem anderen Mal. Und dann sind wir heile wieder zu Hause angekommen. Das war schon einmal ein ganz wichtiger Schritt, dass das geklappt hatte."
+ ],
+ [
+  "A",
+  "880 Kilo regen sich auf",
+  "2:48.9",
+  "3:10.9",
+  "Reel",
+  1,
+  "Wenn sich neben dir 880 Kilo aufregen.",
+  "Dadurch wurde ich ruhiger, dadurch wurde sie ruhiger und dann schaukelte sich das nicht so fürchterlich auf. Das war immer das Problem, wenn ich dann neben ihr merkte, da regen sich 880 Kilo auf, da bleibe ich dann nicht ruhig … weil ich dann das Bild im Hinterkopf hatte, dann ist sie gleich wahrscheinlich wieder weg und dann war sie weg. Und das hat sich jetzt definitiv geändert.",
+  "Davor erzählt sie vom Umstellen aufs Gebiss. Das ist hier bewusst nicht drin."
+ ],
+ [
+  "B",
+  "Den Mut gefasst",
+  "2:07.6",
+  "2:30.2",
+  "Reel",
+  0,
+  "Als Erstes habe ich den Mut gefasst, es wieder anzugehen.",
+  "Dass ich für mich selber den Mut gefasst hatte, es überhaupt wieder anzugehen. Und dann haben wir ja diese ganzen Sachen zum Selbstmanagement … die ganzen Übungen, die wir da gemacht haben, noch einmal mit Freiarbeit und so, dass die Kommunikation einfach besser ist."
+ ],
+ [
+  "B",
+  "Aha beim Longieren",
+  "3:16.7",
+  "3:31.7",
+  "Reel + Story",
+  1,
+  "Sie wollte weg. Und ich konnte sie halten.",
+  "Also ich hatte sie longiert und sie hatte dann versucht wegzukommen und da habe ich sie halten können. Und da ist sie nicht über den Reitplatz weggeschossen und das hat mir dann schon einmal die Sicherheit auch für draußen gegeben. Das war sicherlich ein Aha-Moment."
+ ],
+ [
+  "B",
+  "Erst spazieren, dann reiten",
+  "0:35.1",
+  "1:03.0",
+  "Reel",
+  0,
+  "Erst spazieren. Dann die erste Schrittrunde allein.",
+  "Und dann haben wir nach und nach die Runden erhöht und es wurde einfach immer besser mit dem Spazierengehen. Es kam immer mehr Routine herein. Dadurch wurden wir beide ruhiger und das war einfach unheimlich schön. Und von daher habe ich mich dann irgendwann auch getraut, mich daraufzusetzen und die erste Schrittrunde zu reiten. Das war dann auch erst einmal wieder die kleine Runde und das haben wir dann auch immer weiter ausgeweitet."
+ ],
+ [
+  "B",
+  "Allein ist für das Pferd anders",
+  "4:17.6",
+  "4:44.1",
+  "Reel",
+  0,
+  "Die Runden kannte sie. Allein war sie trotzdem unsicherer.",
+  "Ja, und vor allen Dingen, wie gesagt, auch alleine, ohne dass man auf andere angewiesen ist. Das war natürlich eine Hilfe, sicherlich, dass wir das Gelände schon mit Begleitpferden am Anfang einmal erkundet hatten … Aber alleine fühlte sie sich dann halt doch noch einmal unsicherer. Da könnte ja doch noch einmal die Säbelzahnziege aus dem Gebüsch kommen.",
+  "Mit Humor am Ende (Säbelzahnziege)."
+ ],
+ [
+  "C",
+  "Ich wollte unabhängig werden",
+  "0:00.5",
+  "0:14.8",
+  "Story oder Reel",
+  0,
+  "Ich wollte endlich allein mit meinem Pferd raus.",
+  "Ich bin schon immer einmal mit anderen Pferden draußen gewesen, sowohl spazieren gehend als auch Schrittrunden reitend. Und für mich war es jetzt einfach wichtig, dass ich unabhängig werde und alleine herausgehen kann mit Flora."
+ ],
+ [
+  "C",
+  "Nicht mehr auf andere angewiesen",
+  "1:02.5",
+  "1:15.9",
+  "Reel + Story",
+  1,
+  "Bei schönem Wetter einfach allein raus.",
+  "Und das ist schon echt klasse, dass ich da jetzt in der Richtung unabhängig bin von den anderen und einfach bei schönem Wetter Flora nehmen kann und sagen kann, wir gehen jetzt einfach hinaus und ich bin da nicht irgendwie auf jemanden angewiesen oder muss auf dem Platz bleiben."
+ ],
+ [
+  "D",
+  "Am Stall weiterempfohlen",
+  "3:53.6",
+  "4:08.9",
+  "Reel + Story",
+  0,
+  "Man kann auch allein rausgehen.",
+  "Aber da habe ich dann auch gesagt, das hilft, man kommt hinaus, man kommt weg vom Stall, man kann auch alleine hinausgehen und von daher, also eigentlich allen, die das Problem haben, dass sie nicht vom Stall weg können, würde ich das empfehlen, auf jeden Fall.",
+  "„Vom Stall weg“ passt eher zum Gelände-Schlüssel als zum Programm (Mentorin: Programm nicht über „vom Hof kommen“ verkaufen)."
+ ],
+ [
+  "E",
+  "Vorher komplett: abgehauen ohne Vorwarnung",
+  "1:21.7",
+  "2:01.3",
+  "Reel",
+  0,
+  "Sie ist mir mehrfach abgehauen. Und ich habe es nie kommen sehen.",
+  "Nr. 1 und 2 am Stück: mehrfach im Galopp bis zum Stall abgehauen, nicht lesen können, wann es passiert, beim Kaltblut keine Vorwarnung, Hals steif, durchgeschossen und weg."
+ ],
+ [
+  "E",
+  "Der Weg in die Unabhängigkeit",
+  "0:35.1",
+  "1:15.9",
+  "Reel",
+  0,
+  "Erst spazieren, dann reiten. Heute bin ich unabhängig.",
+  "Nr. 7 und 10 am Stück: Runden erhöht, Routine, beide ruhiger, erste Schrittrunde, heute unabhängig und nicht mehr auf andere angewiesen."
+ ]
+];
+const sec = t => { const [m,s] = t.split(":"); return (+m)*60 + (+s); };
+const esc = s => s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+let html = "", cur = "";
+C.forEach((c,i) => {
+  const [th,ti,a,b,use,top,hook,quote,note] = c;
+  if (th !== cur) { cur = th; html += `<h2>${esc(T[th])}</h2>`; }
+  const len = Math.round(sec(b) - sec(a));
+  html += `<label class="clip"><input type="checkbox" data-n="${i+1}" data-top="${top}">
+  <div><div class="top"><span class="nr">${i+1}. ${esc(ti)}</span>
+  <span class="time">${a.replace(/\.\d$/,"")} bis ${b.replace(/\.\d$/,"")} · ${len} s</span>
+  <span class="tag ${use.includes("Reel")?"reel":""}">${esc(use)}</span>
+  ${top?'<span class="tag star">⭐ Top</span>':""}${note?'<span class="tag warn">Hinweis</span>':""}</div>
+  <div class="hook">Hook: ${esc(hook)} <span>(Vorschlag für die Box oben)</span></div>
+  <blockquote>„${esc(quote)}“</blockquote>${note?`<div class="note">${esc(note)}</div>`:""}</div></label>`;
+});
+document.getElementById("list").innerHTML = html;
+const KEY = "snippets-sabine";
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify({sel:[...document.querySelectorAll(".clip input:checked")].map(x=>x.dataset.n), fmt:document.querySelector("input[name=fmt]:checked").value})); }catch(e){} upd(); }
+function upd(){ document.getElementById("count").textContent = document.querySelectorAll(".clip input:checked").length + " ausgewählt"; }
+try{ const s = JSON.parse(localStorage.getItem(KEY)||"null"); if(s){ s.sel.forEach(n=>{const el=document.querySelector(`.clip input[data-n="${n}"]`); if(el) el.checked=true;}); const f=document.querySelector(`input[name=fmt][value="${s.fmt}"]`); if(f) f.checked=true; } }catch(e){}
+document.addEventListener("change", save); upd();
+function toggleAll(){ document.querySelectorAll('.clip input[data-top="1"]').forEach(x=>x.checked=true); save(); }
+function copySel(){
+  const sel=[...document.querySelectorAll(".clip input:checked")].map(x=>x.dataset.n);
+  const txt=`Snippets Sabine: Auswahl ${sel.join(", ")||"(keine)"} · Format: ${document.querySelector("input[name=fmt]:checked").value}`;
+  const o=document.getElementById("out"); o.style.display="block"; o.value=txt; o.select();
+  try{ navigator.clipboard.writeText(txt); }catch(e){ try{document.execCommand("copy");}catch(_){} }
+}
+</script>
+</body>
+</html>
