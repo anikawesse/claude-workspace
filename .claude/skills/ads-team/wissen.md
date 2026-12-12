@@ -1142,3 +1142,6 @@ Abfrage: `insights?level=campaign&time_increment=1&fields=campaign_name,spend,cp
 
 ### ⭐ Ad-Botschaft: Umstände und Probleme spiegeln (Saal, 08.12.2026)
 In der Ad immer die **Umstände und Probleme** der Zielgruppe beschreiben, sodass sie sich darin wiederfindet, gegebenenfalls zusätzlich das Zielbild. Bestätigt durch die Video-Hooks (Herzklopfen an der Stelle, weiche Knie allein am Hoftor, Kopfkino) mit 1 bis 3 € pro Lead. Gilt für alle künftigen Ad-Hooks und -Texte und als Prüfkriterium bei Auswertungen.
+
+### Test: Angemeldete ausschließen (11.12.2026)
+Custom Audience „Angemeldete Workshop“ (Pixel `Lead`, 30 Tage) nur in Kampagne 07.12. unter „Einschränkungen → Diese Custom Audiences ausschließen“ (harte Grenze, gilt auch mit Advantage+). Ergebnis 11.12.: LP-Conversion 07.12. 13 → 20 %, aber 06.12. ohne Ausschluss 17 → 30 %, 10.12. 16 → 18 %; 12.12. mittags 07.12. nur 6 %. **Vermutung „bereits Angemeldete klicken erneut“ nicht bestätigt.** Die sinkende LP-Conversion am Launchende kommt eher von kühleren Klickerinnen + Tagesrauschen. Ausschluss trotzdem sinnvoll für künftige Launches (kostet nichts), dann gleich zum Start in alle Anzeigengruppen setzen statt mitten im Lauf (vermeidet Lernphasen-Reset).

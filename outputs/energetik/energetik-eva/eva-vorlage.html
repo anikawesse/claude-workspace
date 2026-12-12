@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Energetik Eva</title>
+<meta name="claude:search" content="Energetik Eva ist eine Chat-Assistentin für Pferdebesitzerinnen. Man schildert eine Situation mit dem eigenen Pferd, beantwortet einzelne Rückfragen und bekommt Ja-/Nein-Fragen für energetische Tests, sortiert nach Lebensbereichen. Ruhiges Chatfenster in Beige und Grün, gut am Handy bedienbar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, ruhig, wie ein Gespräch im Stallstübchen
+   IDEA: ein Notizbuch neben der Box, in das Eva die Testfragen sauber einträgt
+   PICTURE: der Chat selbst, Evas Antworten als helle Karten mit Kategorien-Überschriften
+   COLOUR and TYPE: Heu-Beige als Grund, tiefes Weidegrün, Haferaccent; Nunito
+   LAYOUT: eine Spalte, Kopf oben, Eingabe unten fest, bis 760px breit */
+:root{color-scheme:light dark;
+--bg:light-dark(#f3ecdf,#17201a);--card:light-dark(#fffdf8,#212c24);--ink:light-dark(#26301f,#ece6d8);
+--soft:light-dark(#6b705f,#a9ad9c);--green:light-dark(#3f6534,#8fbf78);--green-ink:light-dark(#fff,#132013);
+--me:light-dark(#dfe8d2,#2d3f2a);--line:light-dark(#e2d8c4,#33402f);--oat:light-dark(#c9a45c,#d8b66c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip;display:flex;flex-direction:column}
+header{display:flex;align-items:center;gap:12px;padding:14px max(4vw,16px);border-bottom:1px solid var(--line);background:var(--bg)}
+header svg{flex:none;width:42px;height:42px}
+header h1{font:800 22px/1.1 Nunito,sans-serif;margin:0;white-space:nowrap}
+header p{margin:2px 0 0;font-size:13px;color:var(--soft)}
+header .sp{flex:1}
+.new{font:700 14px Nunito,sans-serif;color:var(--green);background:none;border:1.5px solid var(--green);border-radius:999px;padding:0 14px;min-height:40px;cursor:pointer;white-space:nowrap}
+main{flex:1;overflow-y:auto;padding:20px max(4vw,16px) 8px}
+.log{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+.msg{max-width:92%;padding:12px 16px;border-radius:18px;overflow-wrap:anywhere}
+.eva{align-self:flex-start;background:var(--card);border:1px solid var(--line);border-bottom-left-radius:6px;box-shadow:0 1px 0 var(--line)}
+.me{align-self:flex-end;background:var(--me);border-bottom-right-radius:6px;white-space:pre-wrap}
+.eva h3,.eva h4{font:800 17px/1.25 Nunito,sans-serif;color:var(--green);margin:14px 0 6px}
+.eva h3:first-child,.eva h4:first-child,.eva p:first-child{margin-top:0}
+.eva p{margin:0 0 10px}.eva p:last-child,.eva ul:last-child,.eva ol:last-child{margin-bottom:0}
+.eva ul,.eva ol{margin:0 0 10px;padding-left:22px}.eva li{margin:3px 0}
+.eva ul li::marker{color:var(--oat)}
+.eva hr{border:0;border-top:1px solid var(--line);margin:12px 0}
+.eva li.q{list-style:none;margin:0 0 0 -22px;padding:9px 0;border-bottom:1px dashed var(--line)}
+.eva li.q:last-child{border-bottom:0}
+.wahl{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.wahl button{font:700 13px "Nunito Sans",sans-serif;color:var(--soft);background:none;border:1.5px solid var(--line);border-radius:999px;padding:0 12px;min-height:36px;cursor:pointer}
+.wahl button[aria-pressed=true][data-w=ja]{background:var(--green);border-color:var(--green);color:var(--green-ink)}
+.wahl button[aria-pressed=true][data-w=nein]{background:light-dark(#9a5b3c,#d08a66);border-color:light-dark(#9a5b3c,#d08a66);color:light-dark(#fff,#1d130d)}
+.wahl button[aria-pressed=true][data-w=vielleicht]{background:var(--oat);border-color:var(--oat);color:#2a2410}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.ergebnis{font:700 13px "Nunito Sans",sans-serif;color:var(--green-ink);background:var(--green);border:0;border-radius:999px;padding:0 14px;min-height:34px;cursor:pointer}
+.ergebnis:disabled{opacity:.45;cursor:default}
+.copy{font:600 13px "Nunito Sans",sans-serif;color:var(--soft);background:none;border:1px solid var(--line);border-radius:999px;padding:0 12px;min-height:34px;cursor:pointer}
+.dots::after{content:"Eva denkt nach …";color:var(--soft);font-style:italic}
+.note{max-width:760px;margin:0 auto;padding:12px 16px;border-radius:14px;background:light-dark(#f8e6c8,#3a3020);font-size:15px}
+form{padding:10px max(4vw,16px) max(14px,env(safe-area-inset-bottom));border-top:1px solid var(--line);background:var(--bg)}
+.row{max-width:760px;margin:0 auto;display:flex;gap:10px;align-items:flex-end}
+textarea{flex:1;font:16px/1.45 "Nunito Sans",sans-serif;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:11px 14px;resize:none;max-height:160px;min-height:48px}
+textarea:focus,button:focus-visible{outline:3px solid color-mix(in srgb,var(--green) 45%,transparent);outline-offset:1px;border-color:var(--green)}
+.send{flex:none;font:800 16px Nunito,sans-serif;color:var(--green-ink);background:var(--green);border:0;border-radius:16px;min-height:48px;padding:0 20px;cursor:pointer}
+.send:disabled{opacity:.5;cursor:default}
+.fine{max-width:760px;margin:8px auto 0;font-size:13px;color:var(--soft);text-align:center}
+@media(max-width:600px){header p{display:none}header{gap:10px}header svg{width:36px;height:36px}header h1{font-size:20px}.msg{max-width:100%}.send{padding:0 16px}}
+@media(prefers-reduced-motion:no-preference){.msg{animation:in .25s ease-out}@keyframes in{from{opacity:0;transform:translateY(6px)}}}
+</style>
+</head>
+<body>
+<header>
+  <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="var(--green)"/><path d="M24 36c-7-4-10-10-8-18 6 1 10 5 10 12m-2 6c5-3 9-8 9-15-4 1-7 4-8 8" fill="none" stroke="var(--bg)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <div><h1>Energetik Eva</h1><p>Deine Begleiterin für energetische Testfragen</p></div>
+  <span class="sp"></span>
+  <button class="new" id="new" type="button">Neues Gespräch</button>
+  <claude-share></claude-share>
+</header>
+<main id="main">
+  <div class="log" id="log"></div>
+</main>
+<form id="f">
+  <div class="row">
+    <textarea id="t" rows="1" placeholder="Was ist bei deinem Pferd los?" aria-label="Deine Nachricht an Eva"></textarea>
+    <button class="send" id="s" type="submit">Senden</button>
+  </div>
+  <p class="fine">Eva ersetzt keine tierärztliche Untersuchung. Das Gespräch bleibt nur in diesem Browser.</p>
+</form>
+<script type="application/json" id="anweisung">__PROMPT__</script>
+<script>
+{
+const GRUSS = "Hallo, schön, dass du da bist! Ich bin Energetik Eva.\n\nIch helfe dir, klare Ja-/Nein-Fragen für deine energetischen Tests zu finden, sortiert nach den Lebensbereichen deines Pferdes.\n\nWobei kann ich dir und deinem Pferd heute helfen?";
+const KEY = "energetik-eva-verlauf-v1";
+const ANW = JSON.parse(document.getElementById("anweisung").textContent);
+const log = document.getElementById("log"), main = document.getElementById("main");
+const form = document.getElementById("f"), ta = document.getElementById("t"), btn = document.getElementById("s");
+let verlauf = [], busy = false, samplePromise = null;
+
+const esc = s => s.replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const inl = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/(^|[^*])\*([^*\s][^*]*?)\*(?!\*)/g, "$1<em>$2</em>");
+const WAHL = [["ja", "Ja"], ["nein", "Nein"], ["vielleicht", "Vielleicht"]];
+const plain = s => s.replace(/\*\*/g, "").replace(/(^|[^*])\*([^*\s][^*]*?)\*(?!\*)/g, "$1$2").trim();
+// Zerlegt Evas Antwort in Blöcke. Listenpunkte, die mit "?" enden, sind Testfragen (q = laufende Nummer).
+function zerlegen(src) {
+  const b = []; let bereich = "", q = 0;
+  for (const raw of src.replace(/\r/g, "").split("\n")) {
+    const l = raw.trim(); let m;
+    if (!l) { b.push({ t: "leer" }); continue; }
+    if (/^(-{3,}|\*{3,}|_{3,})$/.test(l)) { b.push({ t: "hr" }); continue; }
+    if ((m = l.match(/^#{1,3}\s+(.*)$/))) { bereich = plain(m[1]); b.push({ t: "h3", s: m[1] }); continue; }
+    if ((m = l.match(/^#{4,6}\s+(.*)$/)) || (m = l.match(/^\*\*([^*]+)\*\*:?$/))) { bereich = plain(m[1]); b.push({ t: "h4", s: m[1] }); continue; }
+    if ((m = l.match(/^[-*•]\s+(.*)$/)) || (m = l.match(/^\d+[.)]\s+(.*)$/))) {
+      const ul = /^[-*•]/.test(l), frage = /\?\s*$/.test(plain(m[1]));
+      b.push({ t: ul ? "ul" : "ol", s: m[1], q: frage ? q++ : null, bereich }); continue;
+    }
+    b.push({ t: "p", s: l });
+  }
+  return b;
+}
+function md(src, marks) {
+  const out = []; let list = null;
+  const close = () => { if (list) { out.push(`</${list}>`); list = null; } };
+  for (const x of zerlegen(src)) {
+    if (x.t === "leer") { close(); continue; }
+    if (x.t === "hr") { close(); out.push("<hr>"); continue; }
+    if (x.t === "h3" || x.t === "h4") { close(); out.push(`<${x.t}>${inl(x.s)}</${x.t}>`); continue; }
+    if (x.t === "ul" || x.t === "ol") {
+      if (list !== x.t) { close(); out.push(`<${x.t}>`); list = x.t; }
+      if (x.q === null || !marks) { out.push(`<li>${inl(x.s)}</li>`); continue; }
+      const knoepfe = WAHL.map(([w, n]) => `<button type="button" data-q="${x.q}" data-w="${w}" aria-pressed="${marks[x.q] === w}">${n}</button>`).join("");
+      out.push(`<li class="q"><span>${inl(x.s)}</span><span class="wahl" role="group" aria-label="Testergebnis">${knoepfe}</span></li>`); continue;
+    }
+    close(); out.push(`<p>${inl(x.s)}</p>`);
+  }
+  close(); return out.join("");
+}
+// Text zum Kopieren, mit Markierungen hinter den Fragen.
+function kopierText(src, marks) {
+  return zerlegen(src).map(x => {
+    if (x.t === "leer") return ""; if (x.t === "hr") return "---";
+    if (x.t === "h3" || x.t === "h4") return plain(x.s);
+    if (x.t === "ul" || x.t === "ol") { const w = x.q !== null && marks[x.q]; return "• " + plain(x.s) + (w ? "  → " + WAHL.find(a => a[0] === w)[1] : ""); }
+    return plain(x.s);
+  }).join("\n").replace(/\n{3,}/g, "\n\n").trim();
+}
+// Nachricht an Eva mit allen markierten Fragen, sortiert nach Ja, Nein, Vielleicht.
+function ergebnisText(src, marks) {
+  const fragen = zerlegen(src).filter(x => x.q !== null && x.q !== undefined && marks[x.q]);
+  const teile = ["Hier sind meine Testergebnisse:"];
+  for (const [w, n] of WAHL) {
+    const f = fragen.filter(x => marks[x.q] === w);
+    if (f.length) teile.push(n + ":\n" + f.map(x => "• " + plain(x.s) + (x.bereich ? " (" + x.bereich + ")" : "")).join("\n"));
+  }
+  return teile.join("\n\n");
+}
+
+function speichern() { try { localStorage.setItem(KEY, JSON.stringify(verlauf)); } catch (e) {} }
+function laden() {
+  try {
+    const v = JSON.parse(localStorage.getItem(KEY) || "[]");
+    if (Array.isArray(v)) return v.filter(x => x && typeof x.text === "string" && (x.role === "user" || x.role === "assistant"))
+      .map(x => ({ role: x.role, text: x.text, marks: (x.marks && typeof x.marks === "object") ? x.marks : {} }));
+  } catch (e) {}
+  return [];
+}
+const unten = () => { main.scrollTop = main.scrollHeight; };
+
+// eintrag: Objekt aus dem Verlauf (bei Eva mit marks), oder null für Begrüßung und laufende Antwort
+function blase(role, text, eintrag) {
+  const d = document.createElement("div");
+  d.className = "msg " + (role === "user" ? "me" : "eva");
+  if (role === "user") d.textContent = text; else setEva(d, text, eintrag || null);
+  log.appendChild(d); return d;
+}
+function setEva(d, text, eintrag) {
+  if (!text) { d.innerHTML = '<span class="dots"></span>'; return; }
+  if (!eintrag) { d.innerHTML = md(text, null); return; }
+  const marks = eintrag.marks || (eintrag.marks = {});
+  d.innerHTML = md(text, marks);
+  const t = document.createElement("div"); t.className = "tools";
+  const hatFragen = !!d.querySelector("li.q");
+  let erg = null;
+  const zaehlen = () => {
+    if (!erg) return;
+    const n = Object.keys(marks).length;
+    erg.disabled = n === 0 || busy;
+    erg.textContent = n ? `Ergebnisse an Eva schicken (${n})` : "Ergebnisse an Eva schicken";
+  };
+  if (hatFragen) {
+    d.addEventListener("click", e => {
+      const k = e.target.closest(".wahl button"); if (!k) return;
+      const q = k.dataset.q, w = k.dataset.w;
+      if (marks[q] === w) delete marks[q]; else marks[q] = w;
+      for (const b of k.parentElement.children) b.setAttribute("aria-pressed", String(marks[q] === b.dataset.w));
+      speichern(); zaehlen();
+    });
+    erg = document.createElement("button"); erg.type = "button"; erg.className = "ergebnis";
+    erg.addEventListener("click", () => { if (Object.keys(marks).length) senden(ergebnisText(text, marks)); });
+    t.appendChild(erg); zaehlen();
+    d._zaehlen = zaehlen;
+  }
+  const b = document.createElement("button"); b.type = "button"; b.className = "copy"; b.textContent = "Fragen kopieren";
+  b.addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(kopierText(text, marks)); b.textContent = "Kopiert"; }
+    catch (e) { b.textContent = "Kopieren ging nicht"; }
+    setTimeout(() => { b.textContent = "Fragen kopieren"; }, 1800);
+  });
+  t.appendChild(b); d.appendChild(t);
+}
+const zaehlerAuffrischen = () => { for (const d of log.querySelectorAll(".eva")) if (d._zaehlen) d._zaehlen(); };
+function hinweis(text) { const n = document.createElement("div"); n.className = "note"; n.textContent = text; log.appendChild(n); unten(); }
+
+function neu() {
+  verlauf = []; speichern(); log.innerHTML = ""; blase("assistant", GRUSS); ta.value = ""; groesse();
+}
+function anfrage() {
+  const msgs = [{ role: "user", content: "Hier ist deine Anweisung. Halte dich in der ganzen Unterhaltung genau daran.\n\n<anweisung>\n" + ANW + "\n</anweisung>\n\nDie Unterhaltung beginnt jetzt. Begrüße die Nutzerin." },
+                { role: "assistant", content: GRUSS }];
+  for (const v of verlauf) msgs.push({ role: v.role, content: v.text });
+  return msgs;
+}
+const getSample = () => {
+  if (samplePromise) return samplePromise;
+  if (!(window.claude && window.claude.use)) return Promise.resolve(null);
+  return samplePromise = window.claude.use("sample");
+};
+
+async function senden(text) {
+  if (busy || !text.trim()) return;
+  busy = true; btn.disabled = true; zaehlerAuffrischen();
+  verlauf.push({ role: "user", text: text.trim() }); speichern();
+  blase("user", text.trim());
+  const d = blase("assistant", ""); unten();
+  let teil = "";
+  try {
+    const sample = await getSample();
+    if (!sample) throw { code: "unavailable" };
+    const r = await sample(anfrage(), { cache: false, modelTier: "default", onText: ({ text }) => { teil = text; setEva(d, text, null); unten(); } });
+    const antwort = (r && r.text) || teil;
+    const eintrag = { role: "assistant", text: antwort, marks: {} };
+    verlauf.push(eintrag); speichern();
+    setEva(d, antwort, eintrag);
+  } catch (e) {
+    d.remove(); verlauf.pop(); speichern();
+    log.lastElementChild && log.lastElementChild.classList.contains("me") && log.lastElementChild.remove();
+    ta.value = text; groesse();
+    const c = e && e.code;
+    if (c === "unavailable") hinweis("Eva kann hier gerade nicht antworten. Öffne den Link bitte in Claude und melde dich mit deinem Claude-Konto an.");
+    else if (c === "not_granted") hinweis("Eva braucht deine Erlaubnis, Claude zu fragen. Tippe noch einmal auf Senden und bestätige die Abfrage.");
+    else if (c === "rate_limited") hinweis("Dein Claude-Kontingent ist gerade aufgebraucht. Versuch es bitte später noch einmal. Deine Nachricht steht noch im Feld.");
+    else hinweis("Da ist etwas schiefgegangen. Deine Nachricht steht noch im Feld, versuch es bitte gleich noch einmal.");
+  } finally { busy = false; btn.disabled = false; zaehlerAuffrischen(); unten(); ta.focus(); }
+}
+
+function groesse() { ta.style.height = "auto"; ta.style.height = Math.min(ta.scrollHeight, 160) + "px"; }
+ta.addEventListener("input", groesse);
+ta.addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey && !matchMedia("(pointer:coarse)").matches) { e.preventDefault(); form.requestSubmit(); } });
+form.addEventListener("submit", e => { e.preventDefault(); const v = ta.value; ta.value = ""; groesse(); senden(v); });
+document.getElementById("new").addEventListener("click", neu);
+
+verlauf = laden();
+blase("assistant", GRUSS);
+for (const v of verlauf) blase(v.role, v.text, v);
+unten();
+getSample();
+}
+</script>
+</body>
+</html>

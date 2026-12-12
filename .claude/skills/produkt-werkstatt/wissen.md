@@ -142,3 +142,16 @@ Video, das auf dem Desktop gut aussieht, wird in einer **Canva-Präsentation (19
 - **Keine Schachtelsätze**, einfache Sätze.
 - **Autorität:** Expertise, Hype, Resultate, USP in allen Facetten.
 Wortlaut: `context/golriz-rayal/webinar-notizen/2026-12-04-anikas-notizen.md`.
+
+## KI-Assistentin als Claude-Artifact: Energetik Eva (11.12.2026)
+Der ChatGPT-GPT „Energetik Eva" ist als **Claude-Artifact mit Claude im Artifact** umgezogen (Anikas Wahl; Alternative wäre eine Netlify-App mit API-Key gewesen, wie beim Futterrechner).
+- **Seite:** https://claude.ai/artifact/5dGi3mGQxkTHHTKBcvfvuF (Slug `257502b5-b442-4985-8896-5d4372b424ea`). Quelle: `outputs/energetik/energetik-eva/eva-vorlage.html` + `gpt-anweisung-original.md`, daraus baut `node outputs/energetik/energetik-eva/eva-bauen.js` die `eva.html` (Anweisung wird als JSON eingesetzt). Bei Änderungen an der Anweisung: Vorlage + Original bleiben die Quelle, `eva.html` neu bauen, mit `publish_files` neu veröffentlichen.
+- **Ergänzung zur Anweisung** (Anika, 11.12.26) in `anweisung-ergaenzung-anika.md`, wird hinter das Original gehängt und hat Vorrang: keine Tierarzt-Hinweise im Chat (steht unten fest auf der Seite, „ist sowieso klar"), kurze Einleitung, höchstens eine Rückfrage mit genau einer Frage, Testfragen immer in Anikas Struktur (Überschrift je Lebensbereich, 3–5 Einzelfragen). Erster Live-Test vorher: Eva schrieb einen langen Tierarzt-Absatz und eine Doppel-Rückfrage, das war Anika zu viel.
+- **Ja/Nein/Vielleicht-Knöpfe** (Anika, 11.12.26): Jeder Listenpunkt in Evas Antwort, der mit „?" endet, bekommt drei Knöpfe; die Markierungen werden pro Antwort im Verlauf gespeichert (`marks`). „Ergebnisse an Eva schicken" baut daraus eine Nachricht (Ja/Nein/Vielleicht mit Bereich), „Fragen kopieren" hängt die Markierung an. Getestet mit einer Testkopie, in der eine vorgefertigte Antwort statt Claude kommt (lokale Vorschau ist eine data:-URL ohne localStorage).
+- Eva ist **öffentlich geteilt**: jede Veröffentlichung braucht `shared_live: "public"`. Das Teilen-Menü („Alle mit dem Link") zeigte nach dem Neuveröffentlichen keinen Versions-Hinweis, der Link zeigt also gleich die neueste Version. Anika muss nichts umschalten.
+- **Keine vorgegebenen Einstiegsfragen oder Tipp-Knöpfe** (Anika, 11.12.26): Die Situationen sind zu individuell, die Teilnehmerin schreibt frei in den Chat.
+- **Technik:** Fähigkeiten `sample` (Claude fragen) und `ui` erklärt. `sample` ist gedächtnislos, deshalb schickt die Seite bei jeder Nachricht die ganze Anweisung plus Verlauf mit. Begrüßung ist fest eingebaut (kostet nichts). Verlauf bleibt nur im Browser der Teilnehmerin (localStorage), „Neues Gespräch" löscht ihn.
+- **Voraussetzung für Teilnehmerinnen:** eigenes Claude-Konto (kostenlos reicht), beim ersten Senden einmal zustimmen. Die Nutzung läuft über **ihr** Kontingent, nicht über Anika. Im Gratis-Plan kann das Kontingent knapp werden, dann zeigt Eva einen Hinweis.
+- **Teilen** macht Anika selbst auf claude.ai (Teilen → Link). Claude kann die Sichtbarkeit nicht ändern.
+- Ein Claude-**Projekt** taugt nicht für Kundinnen: Projekte lassen sich nur im Team-Abo teilen.
+- Testen kann Claude die Live-Seite nur, wenn Anika im Browser-Fenster bei claude.ai angemeldet ist. Ohne Anmeldung wurde die Anweisung mit Testgesprächen geprüft.

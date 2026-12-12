@@ -50,6 +50,7 @@ Legende: ✅ Stoff liegt schon vor (echt, von Anika genannt) · ❓ Anika muss S
 **6. Struggles**
 - ✅ Heulen vor dem Pferd, kaum vom Hof kommen. 🔗 „Ich weiß, wie sich das anfühlt."
 - ❓ Aktuelle Rückschläge im Alltag oder Business (ehrlich, kurz, dann die Lehre). 🔗 Umgang damit = Programm-Haltung.
+- 🔗 Aus Golriz' Story vom 11.12.: ein Kundinnen-Wort aufgreifen und daraus die eigene Herkunft erzählen („Ich bin keine klassische Reitlehrerin. Ich bin …"), inklusive einer Zeit, in der Anika belächelt wurde (Anika liefert den Stoff).
 - 🔗 Aus Golriz' Story vom 10.12.: „Better done than perfect" zeigen, z. B. ein Reel mit kleinem Versprecher trotzdem posten und dazu sagen, warum.
 
 **7. Sprache**
@@ -63,6 +64,7 @@ Legende: ✅ Stoff liegt schon vor (echt, von Anika genannt) · ❓ Anika muss S
 **9. Vorlieben**
 - ❓ Lieblingsstrecke, Lieblingsübung, Lieblingsort am Stall. 🔗 „Genau das üben wir im Programm."
 - 🔗 Aus Golriz' Story vom 07.12.: eine Vorliebe aus dem Alltag zeigen (bei ihr ein Mantelkauf) und daraus sofort einen Lehrsatz ziehen („Ich gehe nie ohne Plan ins Gelände. Jedes einzelne Mal.").
+- 🔗 Aus Golriz' Story vom 12.12.: eine Genuss-Vorliebe in einer Slide nebenbei zeigen („Übrigens: … macht den Winter erträglich").
 
 **10. Werte**
 - ✅ „Liebevoll, aber konsequent." „Kein Dominanz-Chef, aber klare Führung."
@@ -70,10 +72,12 @@ Legende: ✅ Stoff liegt schon vor (echt, von Anika genannt) · ❓ Anika muss S
 - ✅ Wer nicht zu mir passt, sage ich klar, deutlich und freundlich. (Selektions-Story, 🔗 Programm.)
 - 🔗 Aus Golriz' Story vom 04.12.: eigenes Bild beim Erklären zeigen mit dem Satz „Genau für diese Macherinnen mache ich das!" direkt unter einer echten Kundinnen-Nachricht.
 - 🔗 Aus Golriz' Story vom 08.12.: Werte als Thesen-Karussell („Das hören nicht alle gern:"), am Ende die Selektion offen erklären („damit die Richtigen wissen: Hier bist du richtig").
+- 🔗 Aus Golriz' Story vom 11.12.: einen Wert über eine kleine echte Alltagsgeschichte im „Ich so / Sie so"-Dialog zeigen, Pointe = Anikas Handlung, statt den Wert zu behaupten.
 - 🔗 Aus Golriz' Story vom 02.12.: Ehrlichkeit nicht behaupten, sondern mit einer echten Nachricht zeigen, in der Anika von einem Kauf abrät (Anika liefert den Fall).
 
 **11. Humor**
 - ❓ Anikas Humor-Momente am Stall (Anika erzählt, was ihr einfällt). Kurz, ehrlich, 🔗 dann der Lerneffekt.
+- 🔗 Aus Golriz' Story vom 12.12.: ein Tier als wiederkehrende Humor-Figur (bei ihr „Prinzessin Coco").
 
 ## Wiederkehrende Story-Typen (Vorschläge von Claude)
 
@@ -166,6 +170,24 @@ Wirkung auf Stories: Jede Story darf die Bedeutung hinter dem Produkt zeigen, ni
 
 ## Fortlaufende Ideenliste aus Golriz' Stories
 Die geplante Aufgabe „Golriz-Story beobachten" ergänzt hier **täglich** neue Themen und Kniffe aus ihrer Story, übersetzt auf Anika. Neueste oben. Quelle je Eintrag: `context/golriz-rayal/stories/JJJJ-MM-TT.md`.
+
+### 12.12.2026
+- **„Heute bissl Privates" als Ansage (12.12.):** eine Zeile auf einem Selfie, danach Privates, das nebenbei Werte und Status zeigt. 🔗 Anika: „Heute gibt es Stallgeflüster" und in jede dritte Slide eine kleine Brücke zum Gelände legen.
+- **Offene Geschichte am Folgetag einlösen (12.12.):** Gestern „ich gehe mit einem 50er hin", heute „er hatte Tränen in den Augen". 🔗 Anika: einen echten Stallmoment abends offen lassen und am nächsten Tag zeigen, wie er ausging.
+- **Preisbeobachtung aus dem Alltag (12.12.):** Augenbrauen kosten doppelt, der Salon ist trotzdem voll → „Kommuniziere mit den Richtigen." 🔗 Anika: „Für den passenden Sattel ist Geld da. Und für das Können, mit dem ihr draußen sicher seid?" als freundliche Frage ohne Vorwurf.
+- **Tier als Humor-Figur (12.12.):** Hündin „Prinzessin Coco" über zwei Slides, „Coco ist 2." 🔗 Anika: ein Pferd oder Stalltier mit fester Rolle, das immer wieder mit einem Augenzwinkern auftaucht.
+- **Lebensmotto am Gegenstand (12.12.):** Frage zum Armband, daneben der Anhänger „I can I will" mit „Mein Lebensmotto btw 😉". 🔗 Anika: Nahaufnahme von einem echten Stück aus dem Stall und nebenbei ihr Satz zu Unabhängigkeit oder Kompetenz.
+- **Alltagsfrage ohne Sticker (12.12.):** „Any ideas?" lädt zum Antworten ein. 🔗 Anika: „Womit bekommt ihr euren Strick wieder sauber? Any ideas?" für DMs zwischen zwei Verkaufstagen.
+- **Willkommensgruß für die Kundinnen (12.12.):** Dank-Nachricht für Blumen an die Elite-Gruppe. 🔗 Anika: ein kleiner Willkommensgruß für neue Kundinnen im Gelände-Programm (z. B. Karte), die Reaktion nur mit echter Nachricht zeigen.
+
+### 11.12.2026
+- **Frage-Hook ohne Kontext (11.12.):** „Verstehst du es jetzt?" → „Warum ich wie eine Irre … launche?" → „Deswegen:" und dann antwortet eine Kundin. 🔗 Anika: „Warum ich so für das Gelände-Programm brenne?" auf zwei Slides, die Antwort gibt eine echte Kundinnen-Nachricht.
+- **Kundinnen-Wort aufgreifen für die eigene Herkunft (11.12.):** Kundin schreibt „was mir noch kein Businessmentor beigebracht hat", Golriz: „Ich bin kein Businessmentor. Ich bin eine ehemalige Universitätslektorin, die immer belächelt wurde." 🔗 Anika: auf „so hat mir das noch keine Trainerin erklärt" folgt „Ich bin keine klassische Reitlehrerin. Ich bin …" mit ihrem echten Weg (Videotraining/Traumteam).
+- **Kurzwort-Fazit über dem Screenshot (11.12., Design):** „BESTE!" oder „Unfassbares Programm" im weißen Kasten über der Nachricht, Schlüsselstelle gelb. 🔗 Anika: Workshop-Feedback mit einem Wort aus der Nachricht als Überschrift („ENDLICH!", „Entspannt!").
+- **Gefühl statt Zahl als Beweis (11.12.):** Kundin schreibt „trotz einer riesen Angst gekauft", „Funken wieder entfacht". 🔗 Anika: Gelände-Stimme, die die Angst vor dem Kauf selbst auflöst („Ich hatte Angst, dass ich es allein nicht schaffe, und jetzt …"), nur echte Nachrichten.
+- **„Wir haben noch nicht mal richtig angefangen" (11.12.):** nach der ersten Live-Session schon Begeisterung. 🔗 Anika: nach dem ersten Call einer neuen Runde Gelände-Programm eine Stimme zeigen plus diesen Satz.
+- **Geheimnis-Schleife (11.12.):** „Darf offiziell noch nicht darüber sprechen, aber wir stellen gerade die Weichen." 🔗 Anika: nur wenn es wirklich etwas Neues gibt (z. B. VIP-Einzelbetreuung), vorab neugierig machen und später einlösen.
+- **Alltagsgeschichte als Dialog mit Pointe (11.12.):** Supermarkt ohne Geld, Mitarbeiter zahlt 3,22 €, sie bringt morgen einen 50er; „Ich so / Er so", Pointe auf schwarzer Karte, dann „Ich bin anders" → eigener Beitrag. 🔗 Anika: ein echter Stallmoment in „Ich so / Sie so"-Form, Pointe = was Anika daraus macht, Schluss mit einem Satz zu ihren Werten.
 
 ### 10.12.2026
 - **Teaser am nächsten Tag einlösen (10.12.):** Gestern „morgen was ganz Besonderes", heute die Auflösung mit Überleitung „Und deswegen habe ich jetzt etwas für dich:". 🔗 Anika: nach dem Workshop „Morgen habe ich etwas für alle, die heute nicht dabei waren" und am Folgetag die echte Auflösung (Aufzeichnung, Warteliste, nächster Termin).
